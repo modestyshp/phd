@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
   {
    "title": "Scholarships programmes",
@@ -845,15 +845,6 @@
    }
   },
   {
-   "title": "2026.10.16 MITSUI & CO. SCHOLARSHIP PROGRAM FOR INDIA in 2027",
-   "link": "https://www.studyinjapan.go.jp/en/news/2610161600.html",
-   "country": "Japan",
-   "source": "MEXT / Study in Japan",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-29"
-  },
-  {
    "title": "Search for scholarships",
    "link": "https://www.educanada.ca/scholarships-bourses/search-scholarships-rechercher-bourses.aspx?lang=eng",
    "country": "Canada",
@@ -1095,15 +1086,6 @@
    "first_seen": "2026-11-16"
   },
   {
-   "title": "Students and doctoral students",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2021/students-and-doctoral-students/call-for-proposals",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-29"
-  },
-  {
    "title": "Promotional and informational materials",
    "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2020/promotional-and-informational-materials",
    "country": "Poland",
@@ -1167,33 +1149,6 @@
    "first_seen": "2026-11-16"
   },
   {
-   "title": "Various Scholarship Opportunities",
-   "link": "https://www.studyinkorea.go.kr/ko/why/diverseGovSpprt.do",
-   "country": "South Korea",
-   "source": "Study in Korea (GKS)",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "title": "Scholarships Notice",
-   "link": "https://www.studyinkorea.go.kr/ko/notice/scholarshipsList.do?boardSort=3",
-   "country": "South Korea",
-   "source": "Study in Korea (GKS)",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "title": "GKS Scholarship",
-   "link": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1",
-   "country": "South Korea",
-   "source": "Study in Korea (GKS)",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-29"
-  },
-  {
    "title": "Scholarship Guidelines",
    "link": "https://taiwanscholarship.moe.gov.tw/pages.aspx?p=7",
    "country": "Taiwan",
@@ -1245,67 +1200,35 @@
    }
   },
   {
-   "title": "Database: Grants & Scholarships",
-   "link": "https://grants.at/en/",
-   "country": "Austria",
-   "source": "OeAD",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "title": "Doctoral Grant for the European University Institute (EUI)",
-   "link": "https://grants.at/en/?=NDI2NzFfMF8w",
-   "country": "Austria",
-   "source": "OeAD",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-29"
-  },
-  {
-   "title": "OeAD Scholarship Programmes and Further Grants for Academic Stays in Austria 2027/2028",
-   "link": "https://oead.at/en/news/article/2026/09/oead-scholarship-programmes-and-further-grants-to-austria-for-2027-28",
-   "country": "Austria",
-   "source": "OeAD",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Scholarships and funding programmes from A to Z",
-   "link": "https://oead.at/en/the-oead/our-programmes-from-a-to-z",
-   "country": "Austria",
-   "source": "OeAD",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Overview: grants and scholarships",
-   "link": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships",
-   "country": "Austria",
-   "source": "OeAD",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Press photos Jakob Calice, PhD",
-   "link": "https://presse.oead.at/en/press-photos/press-photos-jakob-calice-phd",
-   "country": "Austria",
-   "source": "OeAD",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-28"
-  },
-  {
    "title": "Nov. 10, 2026 Studentships Fulbright Research and Doctoral Scholarships for 2027/2028, with support from FCT Applications are open until January 15, 2027",
    "link": "https://www.fct.pt/en/bolsas-fulbright-para-investigacao-e-doutoramento-para-2027-2028-com-o-apoio-da-fct/",
    "country": "Portugal",
    "source": "FCT",
    "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-16"
+   "deadline": "2027-01-15",
+   "first_seen": "2026-11-16",
+   "info": {
+    "deadline": "2027-01-15",
+    "requirements": [
+     "Proof of admission to a U.S. university in a Ph.D. program beginning in the 2027–2028 academic year",
+     "Online application complete by 11:59 p.m. (Lisbon time) on January 15, 2027"
+    ],
+    "funding_details": "Up to 40,000 U.S. dollars for the first year of study for the Fulbright Ph.D. Studentship.",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "United States",
+    "institution": "Fulbright Portugal and FCT / U.S. accredited universities",
+    "funding_type": "Scholarship",
+    "deadline_note": "The application deadline is January 15, 2027, with proof of admission submittable no later than April 15, 2027.",
+    "eligible_fields": "All fields of study",
+    "who_can_apply": "Portuguese nationals, in accordance with the eligibility requirements set forth by the Fulbright Program, with preference given to students whose academic career has been pursued at a Portuguese institution of higher education.",
+    "morocco_eligible": "no",
+    "fit_elt_dt": "low",
+    "fit_reason": "The scholarship is intended for Portuguese nationals and gives preference to those with an academic career at a Portuguese institution.",
+    "how_to_apply": "Applications are submitted online through the Fulbright Portugal program portal.",
+    "summary": "Fulbright Research and Doctoral Scholarships for 2027/2028 supported by FCT for Portuguese nationals to study or conduct research in the USA.",
+    "v": 2
+   }
   },
   {
    "title": "Oct 2026 Jan. 2027 Studentship Fulbright Research Fellowship with support from FCT – Fulbright Portugal Other Calls",
@@ -1480,9 +1403,9 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 0 matches (of 97 links)",
-  "OK    EURAXESS (language education): 0 matches (of 97 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 97 links)",
+  "OK    EURAXESS (applied linguistics): 0 matches (of 90 links)",
+  "OK    EURAXESS (language education): 0 matches (of 90 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 90 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 0 matches (of 43 links)",
@@ -1508,7 +1431,7 @@
   "OK    VLIR-UOS: 1 matches (of 51 links)",
   "OK    NAWA: 20 matches (of 950 links)",
   "FAIL  CSC / Campus China: 412 Client Error: Precondition Failed for url: https://www.campuschina.org/",
-  "OK    Study in Korea (GKS): 5 matches (of 135 links)",
+  "OK    Study in Korea (GKS): 5 matches (of 140 links)",
   "OK    Taiwan Scholarship: 6 matches (of 21 links)",
   "OK    OeAD: 6 matches (of 330 links)",
   "FAIL  AUF: 403 Client Error: Forbidden for url: https://www.auf.org/",
@@ -1519,8 +1442,7 @@
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "FAIL  ABG thesis offers: no discipline page could be opened",
   "MODELS gemini-flash-latest, gemini-flash-lite-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash",
-  "AIFAIL https://www.studyinjapan.go.jp/en/news/2610161600.html: 'list' object has no attribute 'items'",
-  "READ  12 pages read this run, 0 could not be opened, AI ON"
+  "READ  24 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
