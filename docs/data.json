@@ -11,18 +11,85 @@
    "first_seen": "2026-11-30"
   },
   {
+   "title": "Linguistics MPhil/PhD",
+   "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
+   "country": "UK",
+   "source": "jobs.ac.uk (linguistics PhD)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Applied Linguistics MPhil/PhD",
+   "link": "https://www.jobs.ac.uk/job/DTF907/applied-linguistics-mphil-phd",
+   "country": "UK",
+   "source": "jobs.ac.uk (linguistics PhD)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "PhD Studentship: Linguistics and Bilingualism: Fully funded PhD Scholarship in the ESRC Welsh Graduate School for the Social Sciences (WGSSS) Linguistics and Bi",
+   "link": "https://www.jobs.ac.uk/job/DTO516/phd-studentship-linguistics-and-bilingualism-fully-funded-phd-scholarship-in-the-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-linguistics-and-bilingualism",
+   "country": "UK",
+   "source": "jobs.ac.uk (linguistics PhD)",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Intercultural Communication MPhil/PhD",
+   "link": "https://www.jobs.ac.uk/job/DTI693/intercultural-communication-mphil-phd",
+   "country": "UK",
+   "source": "jobs.ac.uk (linguistics PhD)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Discourse Studies MPhil/PhD",
+   "link": "https://www.jobs.ac.uk/job/DTG046/discourse-studies-mphil-phd",
+   "country": "UK",
+   "source": "jobs.ac.uk (linguistics PhD)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "English Language Teaching MPhil/PhD",
+   "link": "https://www.jobs.ac.uk/job/DTH184/english-language-teaching-mphil-phd",
+   "country": "UK",
+   "source": "jobs.ac.uk (linguistics PhD)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Magdalen Vernon PhD Studentship in Psychology, Neuroscience, Psycholinguistics, or Clinical Language Science",
+   "link": "https://www.jobs.ac.uk/job/DTB024/magdalen-vernon-phd-studentship-in-psychology-neuroscience-psycholinguistics-or-clinical-language-science",
+   "country": "UK",
+   "source": "jobs.ac.uk (linguistics PhD)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
    "title": "Scholarships programmes",
    "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-22",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-11-29"
-   }
+   "first_seen": "2026-11-22"
+  },
+  {
+   "title": "Scholarships for French students or students living in France",
+   "link": "https://www.campusfrance.org/en/node/2280",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-11-30"
   },
   {
    "title": "Organising your stay as a scholarship holder",
@@ -31,12 +98,7 @@
    "source": "Campus France scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-19",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-11-26"
-   }
+   "first_seen": "2026-11-19"
   },
   {
    "title": "What is involved in a Doctorate in France? Discover",
@@ -45,44 +107,16 @@
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-23",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-11-30"
-   }
+   "first_seen": "2026-11-23"
   },
   {
    "title": "How to enrol in a Doctorate Discover",
    "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
    "country": "France",
    "source": "Campus France scholarships",
-   "fund": "Other",
-   "deadline": "2026-12-15",
-   "first_seen": "2026-11-16",
-   "info": {
-    "deadline": "2026-12-15",
-    "requirements": [
-     "Master's degree or equivalent",
-     "Thesis topic and thesis supervisor found",
-     "Acceptance by a Doctoral school",
-     "Funding approval (if required by the doctoral school)"
-    ],
-    "funding_details": "amount: generally greater than €1,000/month for grants/salary; duration: 3 years for doctoral fellowships; what_codes_covered: living expenses (grants, salary) or specific funding programs",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "France",
-    "institution": "Campus France (French higher education institutions)",
-    "funding_type": "Other",
-    "deadline_note": "Various general university procedures have deadlines like December 2026 or April/May 2027, but specific PhD application deadlines depend on the doctoral school or supervisor.",
-    "eligible_fields": "social sciences and humanities, natural and technological sciences",
-    "who_can_apply": "Moroccan citizens (Morocco is listed under the Etudes en France procedure countries), holders of a Master's degree or equivalent",
-    "morocco_eligible": "yes",
-    "fit_elt_dt": "high",
-    "fit_reason": "An ELT and digital technology master's graduate falls well within the social sciences, humanities, or educational research fields suitable for a French doctorate.",
-    "how_to_apply": "Find a thesis supervisor and subject, then apply through the Campus France platform and complete the Etudes en France procedure if applicable.",
-    "summary": "This page outlines the general steps, requirements, and funding landscape for enrolling in a PhD in France for international students, including Moroccans."
-   }
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-16"
   },
   {
    "title": "Doctoral Schools directory",
@@ -91,12 +125,7 @@
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-11-24"
-   }
+   "first_seen": "2026-11-16"
   },
   {
    "title": "Pre-Doctorate programmes",
@@ -105,12 +134,25 @@
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-18",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-11-25"
-   }
+   "first_seen": "2026-11-18"
+  },
+  {
+   "title": "How to finance your Doctorat (PhD)",
+   "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "FAQ – Doing my Doctorate in France",
+   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
   },
   {
    "title": "Post-Doctorate Discover",
@@ -119,12 +161,7 @@
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-18",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-11-25"
-   }
+   "first_seen": "2026-11-18"
   },
   {
    "title": "Social Security for doctoral students and researchers Discover",
@@ -133,12 +170,7 @@
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-18",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-11-25"
-   }
+   "first_seen": "2026-11-18"
   },
   {
    "title": "Reception programmes and doctoral student associations",
@@ -147,12 +179,7 @@
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-23",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-11-30"
-   }
+   "first_seen": "2026-11-23"
   },
   {
    "title": "Research scholarships",
@@ -161,37 +188,7 @@
    "source": "Swiss Excellence Scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "deadline": "",
-    "requirements": [
-     "Master's degree or equivalent completed by 31 July 2027 (for ETH Zurich: 30 June 2027)",
-     "Date of birth after 31 December 1991",
-     "Detailed research plan with a timeline specifying key milestones and activities",
-     "Letter of support from an academic supervisor in Switzerland including a short CV",
-     "Complete CV including educational background, degrees, awards, positions, publications, teaching and practical experience",
-     "Letter of motivation (max. 2 pages)",
-     "Research proposal on FCS/ESKAS form (max. 5 pages including summary for non-specialists)",
-     "Short CV (max. 2 pages) of the academic supervisor at the home university",
-     "E-mail addresses of two different professors in the relevant academic field for recommendation letters",
-     "Copies of certificates and transcripts from previous universities with certified translations if not in English, French, Italian, or German",
-     "Copy of passport",
-     "Copy of residence permit or registration confirmation if already residing in Switzerland"
-    ],
-    "funding_details": "amount: CHF 2,450 per month; duration: Maximum of 12 months (6 months at minimum); what_is_covered: Basic living expenses for one person",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Switzerland",
-    "institution": "Swiss higher education institutions or recognised research institutes",
-    "funding_type": "Scholarship",
-    "deadline_note": "No specific application deadline dates are stated in the text.",
-    "eligible_fields": "Any discipline / all academic fields",
-    "who_can_apply": "Highly qualified early-career researchers from all academic fields who are pursuing a PhD in a country other than Switzerland, date of birth after 31 December 1991, Master's degree or equivalent completed by 31 July 2027 (for ETH Zurich: 30 June 2027)",
-    "fit_elt_dt": "high",
-    "fit_reason": "The scholarship is open to all academic fields for researchers pursuing a PhD, which covers English Language Teaching and Digital Technology.",
-    "how_to_apply": "Find an academic supervisor in Switzerland to support the project and apply online via the Swiss Government scholarship system.",
-    "summary": "The Swiss Government Excellence Scholarships offer 12-month research fellowships for foreign PhD students across all academic fields to conduct research at Swiss higher education institutions."
-   }
+   "first_seen": "2026-11-16"
   },
   {
    "title": "Art scholarships",
@@ -200,41 +197,16 @@
    "source": "Swiss Excellence Scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "deadline": "",
-    "requirements": [
-     "Master's degree or equivalent completed by 31 July 2027 (30 June 2027 for ETH Zurich)",
-     "Date of birth after 31 December 1991",
-     "Must be pursuing a PhD in a country other than Switzerland",
-     "Endorsement and letter of support from an academic supervisor in Switzerland",
-     "Short CV (max. 2 pages) of the academic supervisor in Switzerland",
-     "Short CV of the academic supervisor at the home university",
-     "Complete CV (including educational background, degrees, awards, positions, publications, teaching and practical experience)",
-     "Letter of motivation (max. 2 pages)",
-     "Research proposal with timeline specifying key milestones on FCS/ESKAS form (max. 5 pages including non-specialist summary)",
-     "Email addresses of two professors in the relevant academic field for recommendation letters via FCS/ESKAS form",
-     "Copies of certificates and transcripts from previous universities (with certified translations if not in English, French, Italian, or German)",
-     "Copy of passport (both passports for dual citizens)",
-     "Copy of registration confirmation or residence permit if already residing in Switzerland (date of entry not earlier than 1 August 2026)",
-     "Must not have lived, studied, or worked in Switzerland for more than 13 months before the start date",
-     "Must not have previously received a Swiss Government Excellence Scholarship",
-     "No simultaneous multiple applications"
-    ],
-    "funding_details": "CHF 2,450 per month to cover basic living expenses for one person; duration of 6 to 12 months (no extensions possible); start date 1 September 2027",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Switzerland",
-    "institution": "Swiss cantonal universities, universities of applied sciences, ETHZ, EPFL, or ETH Domain research institutes (PSI, WSL, Empa, Eawag)",
-    "funding_type": "Scholarship",
-    "deadline_note": "No application deadline is stated; master's completion is required by 31 July 2027 (30 June 2027 for ETH Zurich) with a start date of 1 September 2027.",
-    "eligible_fields": "All academic fields / any discipline",
-    "who_can_apply": "Highly qualified early-career researchers pursuing a PhD in a country other than Switzerland; born after 31 December 1991; holding a master's degree or equivalent completed by 31 July 2027 (30 June 2027 for ETH Zurich); if already residing in Switzerland, entry not earlier than 1 August 2026",
-    "fit_elt_dt": "high",
-    "fit_reason": "The scholarship is open to postgraduate and doctoral researchers from all academic fields and any discipline.",
-    "how_to_apply": "Find a Swiss academic supervisor to obtain a letter of support and submit the application online with all required forms, documents, and reference contacts.",
-    "summary": "The Swiss Government Excellence Scholarships provide CHF 2,450 per month for 6 to 12 months for doctoral students from any academic discipline to conduct full-time research at a Swiss institution."
-   }
+   "first_seen": "2026-11-16"
+  },
+  {
+   "title": "E2-news: Scholarships as a career booster",
+   "link": "https://e2-news.ch/en/news/scholarships-as-a-career-booster",
+   "country": "Switzerland",
+   "source": "Swiss Excellence Scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-11-30"
   },
   {
    "title": "Research scholarships",
@@ -855,6 +827,42 @@
   },
   {
    "title": "Search for scholarships",
+   "link": "https://www.studyinjapan.go.jp/en/search-for-scholarships/tuition-reduction_search.php",
+   "country": "Japan",
+   "source": "MEXT / Study in Japan",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "2026.10.16 MITSUI & CO. SCHOLARSHIP PROGRAM FOR INDIA in 2027",
+   "link": "https://www.studyinjapan.go.jp/en/news/2610161600.html",
+   "country": "Japan",
+   "source": "MEXT / Study in Japan",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Ngozi Nigeria Studying in Japan as a PhD Researcher Read full story",
+   "link": "https://www.studyinjapan.go.jp/en/why/student-stories/ngozi.html",
+   "country": "Japan",
+   "source": "MEXT / Study in Japan",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "International scholarships",
+   "link": "https://www.educanada.ca/scholarships-bourses/index.aspx?lang=eng",
+   "country": "Canada",
+   "source": "EduCanada scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Search for scholarships",
    "link": "https://www.educanada.ca/scholarships-bourses/search-scholarships-rechercher-bourses.aspx?lang=eng",
    "country": "Canada",
    "source": "EduCanada scholarships",
@@ -1023,6 +1031,24 @@
    }
   },
   {
+   "title": "/get-funded/study-scholarships",
+   "link": "https://www.vliruos.be/get-funded/study-scholarships",
+   "country": "Belgium",
+   "source": "VLIR-UOS",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Applying for admission to doctoral schools",
+   "link": "https://nawa.gov.pl/en/recognition/recognition-for-academic-purposes/applying-for-admission-to-doctoral-studies",
+   "country": "Poland",
+   "source": "NAWA",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
    "title": "Promotional and informational materials",
    "link": "https://nawa.gov.pl/en/scientists/the-bekker-programme/promotional-and-informational-materials",
    "country": "Poland",
@@ -1093,6 +1119,33 @@
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-11-16"
+  },
+  {
+   "title": "The Lukasiewicz Scholarship Programme",
+   "link": "https://nawa.gov.pl/en/students/foreign-students/the-ignacy-lukasiewicz-scholarship-programme",
+   "country": "Poland",
+   "source": "NAWA",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Students and doctoral students",
+   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/nabor-2023/studenci-i-doktoranci/call-for-proposals",
+   "country": "Poland",
+   "source": "NAWA",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Students and doctoral students",
+   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2022/students-and-doctoral-students",
+   "country": "Poland",
+   "source": "NAWA",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-11-30"
   },
   {
    "title": "Students and doctoral students",
@@ -1502,12 +1555,12 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 1 matches (of 93 links)",
-  "OK    EURAXESS (language education): 0 matches (of 93 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 93 links)",
+  "OK    EURAXESS (applied linguistics): 1 matches (of 91 links)",
+  "OK    EURAXESS (language education): 0 matches (of 91 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 91 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
-  "OK    jobs.ac.uk (linguistics PhD): 0 matches (of 43 links)",
+  "OK    jobs.ac.uk (linguistics PhD): 7 matches (of 41 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
@@ -1532,16 +1585,19 @@
   "FAIL  CSC / Campus China: 412 Client Error: Precondition Failed for url: https://www.campuschina.org/",
   "OK    Study in Korea (GKS): 5 matches (of 139 links)",
   "OK    Taiwan Scholarship: 6 matches (of 21 links)",
-  "OK    OeAD: 6 matches (of 330 links)",
+  "OK    OeAD: 6 matches (of 331 links)",
   "FAIL  AUF: 403 Client Error: Forbidden for url: https://www.auf.org/",
   "OK    FCT: 3 matches (of 54 links)",
   "OK    Univ. of Luxembourg jobs: 0 matches (of 0 links)",
   "OK    Study Australia scholarships: 11 matches (of 115 links)",
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
-  "FAIL  ABG thesis offers: no discipline page could be opened",
-  "MODELS gemini-flash-latest, gemini-flash-lite-latest, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash",
-  "READ  13 pages read this run, 0 could not be opened, AI ON"
+  "MODEL gemini-flash-latest",
+  "AIFAIL https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.jobs.ac.uk/job/DTF907/applied-linguistics-mphil-: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.jobs.ac.uk/job/DTO516/phd-studentship-linguistic: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
+  "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
@@ -1552,7 +1608,14 @@
    "deadline": "2026-12-01",
    "verified": true,
    "link": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/",
-   "note": "400 awards, up to 3 yrs, all nationalities, max 2 programmes. Education/language depts: HKU, CUHK, EdUHK, CityU"
+   "note": "400 awards, up to 3 yrs, all nationalities, max 2 programmes. Education/language depts: HKU, CUHK, EdUHK, CityU",
+   "steps": [
+    "Open the HKPFS page (link on this card) and read the eligibility rules.",
+    "Choose up to two programmes at the participating universities (education and language departments: HKU, CUHK, EdUHK, CityU).",
+    "Submit the initial application on the HKPFS online system before 1 Dec 2026, 12:00 noon Hong Kong time.",
+    "Submit the full application on each university's own system before 1 Dec 2026, 23:59 Hong Kong time.",
+    "Check each university's page for its extra documents (usually CV, proposal, transcripts, references)."
+   ]
   },
   {
    "country": "Germany",
