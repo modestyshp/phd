@@ -1,0 +1,86 @@
+{
+ "kits": [
+  {
+   "id": "rgc",
+   "title": "Step 1 · HKPFS initial application (RGC)",
+   "deadline": "2026-12-01T12:00:00+08:00",
+   "link": "https://cerg1.ugc.edu.hk/hkpfs/InitApplication.jsp",
+   "verify": false,
+   "items": [
+    "Open the RGC initial application page and register",
+    "Research proposal, maximum 7,500 characters (draft is in proposal_draft.md)",
+    "Choose up to two programmes and rank them (EdUHK English Language Education first, HKU Faculty of Education second)",
+    "Submit, then save your HKPFS reference number (every university asks for it)"
+   ],
+   "notes": [
+    "Closes 12:00 noon Hong Kong time = 05:00 Morocco time. Do this one first.",
+    "Read the RGC form itself for any extra fields."
+   ]
+  },
+  {
+   "id": "eduhk",
+   "title": "Step 2 · EdUHK, Dept. of English Language Education (PhD)",
+   "deadline": "2026-12-01T23:59:00+08:00",
+   "link": "https://www.eduhk.hk/acadprog/online/",
+   "verify": false,
+   "contact": "rpg@eduhk.hk",
+   "items": [
+    "Academic transcripts (certified English translation if not in English or Chinese)",
+    "Certificate(s) of graduation",
+    "English proficiency report: IELTS Academic or TOEFL, valid for two years (ask rpg@eduhk.hk if proof of English-medium instruction can replace it)",
+    "Research proposal (full version if the department asks for it)",
+    "Research Plan and Vision Statement (HKPFS applicants only; template is inside the online form)",
+    "Publications, if any",
+    "Two referee reports on the HKPFS form: referees email them, signed, to rpg@eduhk.hk with your name, application number and programme",
+    "CV and proof of medium of instruction (optional but useful)",
+    "Pay the application fee online: HK$300 for non-local applicants (Visa, Mastercard or UnionPay)",
+    "Quote your HKPFS reference number and submit"
+   ],
+   "notes": [
+    "Closes 11:59 pm Hong Kong time = 16:59 Morocco time.",
+    "The department says to approach the Head or a staff member in your research area. Template below."
+   ]
+  },
+  {
+   "id": "hku",
+   "title": "Step 2 · HKU, Faculty of Education (PhD)",
+   "deadline": "2026-12-01T23:59:00+08:00",
+   "link": "https://gradsch.hku.hk/prospective_students/application/how_to_apply",
+   "verify": true,
+   "contact": "gradsch@hku.hk",
+   "items": [
+    "Certificates and complete transcripts",
+    "Research proposal as a PDF with background, objectives and methodology (a PhD application without it is not considered)",
+    "HKPFS applicants: research plan and vision statement",
+    "Two academic referee reports",
+    "English proficiency evidence, unless all your previous study was entirely in English (confirm with gradsch@hku.hk)",
+    "CV",
+    "Pay the application fee, quote your HKPFS reference number and submit"
+   ],
+   "notes": [
+    "Deadline for HKU not confirmed on a page I read. Assume 23:59 Hong Kong time on 1 Dec and check the HKU page.",
+    "Checklist taken from HKU Graduate School and faculty pages, not the Education faculty's own page. Confirm there.",
+    "HKU runs a plagiarism check on the proposal, research plan and vision statement.",
+    "Check that your chosen supervisor accepts PhD students."
+   ]
+  }
+ ],
+ "templates": [
+  {
+   "title": "Email to a supervisor (EdUHK)",
+   "text": "Subject: Prospective PhD applicant: [your topic, e.g. AI tools and informal digital learning of English]\n\nDear Dr [NAME],\n\nI am a Master's graduate in ELT and Digital Technology (ENS Meknes, Morocco) applying for a PhD in the Department of English Language Education at EdUHK under the Hong Kong PhD Fellowship Scheme (deadline 1 December 2026). My research interest is [1 sentence: e.g. how Moroccan university learners use AI tools and informal digital learning to develop English], which relates closely to your work on [their topic].\n\nI have attached my CV and a short research proposal. Would you be willing to consider supervising me, or tell me if another colleague would be a better fit?\n\nThank you for your time.\n\nBest regards,\n[YOUR NAME]\n[PHONE / WHATSAPP]"
+  },
+  {
+   "title": "Referee request (urgent)",
+   "text": "Subject: Urgent: reference for my PhD application (deadline 1 December)\n\nDear Professor [NAME],\n\nI am applying for a PhD at EdUHK and HKU under the Hong Kong PhD Fellowship Scheme. Could you complete a referee report for me? EdUHK asks referees to email the signed report directly to rpg@eduhk.hk and to include my full name, my application number and the programme. I will send you the form, my CV and my proposal today.\n\nThe deadline is 1 December 2026, 23:59 Hong Kong time (16:59 in Morocco), so I am sorry for the short notice. If you cannot do it in time, please tell me so I can ask someone else.\n\nThank you very much,\n[YOUR NAME]"
+  },
+  {
+   "title": "Email to the Graduate Schools (English proof, translations)",
+   "text": "Subject: Question about application requirements (HKPFS 2027/28)\n\nDear Admissions team,\n\nI am applying under the HKPFS for September 2027. My Bachelor's and Master's degrees were taught in [English / English and French] at ENS Meknes, Morocco. (1) Can a medium-of-instruction certificate from my university replace an IELTS/TOEFL report? (2) My transcripts are in French: is a certified English translation required at submission, or can I upload the originals now and provide the translation later?\n\nThank you for your help.\n\n[YOUR NAME]\n[Application number, if you have one]"
+  },
+  {
+   "title": "Research proposal skeleton (EdUHK asks for these four parts)",
+   "text": "1. Aims and objectives of the project\n2. Significance and/or impact of the proposed study\n3. Brief theoretical, empirical and/or conceptual basis, and background evidence\n4. Research design and methods\n(+ timeline, feasibility, references)\n\nHKPFS limit: 7,500 characters. A full draft is in proposal_draft.md."
+  }
+ ]
+}

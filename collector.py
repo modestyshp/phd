@@ -237,7 +237,8 @@ def main():
     keep = [o for o in items.values() if not o["deadline"] or o["deadline"] >= TODAY.isoformat()]
     os.makedirs("docs", exist_ok=True)
     data = {"updated": TODAY.isoformat(), "items": keep, "log": log,
-            "programmes": json.load(open("programmes.json", encoding="utf-8")), "watch": json.load(open("watch.json", encoding="utf-8"))}
+            "programmes": json.load(open("programmes.json", encoding="utf-8")), "watch": json.load(open("watch.json", encoding="utf-8")),
+            "kits": json.load(open("kits.json", encoding="utf-8")) if os.path.exists("kits.json") else {"kits": [], "templates": []}}
     json.dump(data, open("docs/data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     page = open("template.html", encoding="utf-8").read().replace("/*DATA*/null", json.dumps(data, ensure_ascii=False))
     open("docs/index.html", "w", encoding="utf-8").write(page)

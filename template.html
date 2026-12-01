@@ -13,6 +13,7 @@ nav{display:flex;gap:6px;flex-wrap:wrap}nav button{padding:7px 14px;border:1px s
 a{color:var(--ac);font-weight:600;text-decoration:none}.tag{font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid var(--bd);color:var(--mu)}
 .ok{background:var(--ac);color:#fff;border-color:var(--ac)}.red{color:var(--red)}.am{color:var(--am)}
 .u a{display:inline-block;margin:2px 10px 2px 0;font-weight:500}
+.bar{height:6px;background:var(--bd);border-radius:4px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:var(--ac)}.t{font-weight:600}.cb{padding:6px 12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;cursor:pointer;font:inherit}.pf{display:grid;grid-template-columns:1fr auto;gap:6px;margin:6px 0;align-items:end}.pf label{grid-column:1/3;font-size:13px;color:var(--mu)}
 </style></head><body><main>
 <h1>PhD Hunter 🎓</h1><div class="m" id="up"></div>
 <nav id="nav"></nav>
@@ -22,7 +23,7 @@ a{color:var(--ac);font-weight:600;text-decoration:none}.tag{font-size:12px;paddi
 </main><script>
 const D=/*DATA*/null;
 const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-let tab='prog';const now=new Date(new Date().toDateString());
+let tab='kit';const now=new Date(new Date().toDateString());
 $('up').textContent='Updated '+D.updated+' · '+D.items.length+' auto-found · '+D.programmes.length+' programmes';
 $('lg').textContent=D.log.join('\n');
 const days=d=>d?Math.ceil((new Date(d)-now)/864e5):null;
@@ -31,8 +32,8 @@ function fill(){const src=tab==='prog'?D.programmes:tab==='found'?D.items:[];
  const cs=tab==='uni'?Object.keys(D.watch):[...new Set(src.map(o=>o.country))].sort();
  $('c').innerHTML='<option value="">All countries</option>'+cs.map(x=>'<option>'+E(x)+'</option>').join('');
  const fs=[...new Set(src.map(o=>o.type||o.fund))];$('f').innerHTML='<option value="">All funding types</option>'+fs.map(x=>'<option>'+E(x)+'</option>').join('');
- $('f').style.display=tab==='uni'||tab==='links'?'none':'';$('c').style.display=tab==='links'?'none':''}
-function tabs(){$('nav').innerHTML=[['prog','Programmes by country'],['found','Auto-found'],['uni','Universities'],['links','Search links']].map(([k,v])=>`<button class="${k===tab?'on':''}" onclick="tab='${k}';fill();tabs();r()">${v}</button>`).join('')}
+ $('f').style.display=tab==='uni'||tab==='links'||tab==='kit'?'none':'';$('c').style.display=tab==='links'||tab==='kit'?'none':'';document.querySelector('.g').style.display=tab==='kit'?'none':''}
+function tabs(){$('nav').innerHTML=[['kit','Apply kit'],['prog','Programmes by country'],['found','Auto-found'],['uni','Universities'],['links','Search links']].map(([k,v])=>`<button class="${k===tab?'on':''}" onclick="tab='${k}';fill();tabs();r()">${v}</button>`).join('')}
 function r(){const q=$('q').value.toLowerCase(),c=$('c').value,f=$('f').value;let h='';
  if(tab==='prog'){const a=D.programmes.filter(o=>(!q||JSON.stringify(o).toLowerCase().includes(q))&&(!c||o.country===c)&&(!f||o.type===f))
   .sort((x,y)=>(x.deadline||'9')>(y.deadline||'9')?1:-1);
@@ -58,6 +59,28 @@ function r(){const q=$('q').value.toLowerCase(),c=$('c').value,f=$('f').value;le
  if(tab==='links'){const B=[['EURAXESS (Europe)','euraxess.ec.europa.eu'],['EURAXESS Belgium','euraxess.be'],['FindAPhD','findaphd.com'],['Academic Positions','academicpositions.com'],['PhDportal','phdportal.com'],['ScholarshipDB','scholarshipdb.net'],['Campus France','campusfrance.org'],['ABG (France)','abg.asso.fr'],['Jobbnorge (Nordics)','jobbnorge.no'],['MEXT Japan','studyinjapan.go.jp'],['AUF','auf.org'],['AcademicTransfer (NL)','academictransfer.com'],['academics.de (Germany)','academics.de']];
  const K=['applied linguistics','language education','educational technology','TESOL','CALL language learning','digital learning'];
  h='<div class="m">These sites block automatic search, so open each in your own browser. Each link searches that site for one keyword.</div>'+B.map(b=>'<h2>'+E(b[0])+'</h2><div class="c u">'+K.filter(k=>!q||k.toLowerCase().includes(q)||b[0].toLowerCase().includes(q)).map(k=>'<a href="https://www.google.com/search?q='+encodeURIComponent('site:'+b[1]+' '+k+' PhD (funded OR scholarship OR position)')+'" target="_blank" rel="noopener">'+E(k)+'</a>').join('')+'</div>').join('')}
- $('l').innerHTML=h||'<div class="c m">No matches.</div>'}
+ if(tab==='kit')h=kit();$('l').innerHTML=h||'<div class="c m">No matches.</div>'}
+
+const LS=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}};
+const SV=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const mor=iso=>new Date(iso).toLocaleString('en-GB',{timeZone:'Africa/Casablanca',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+function left(iso){const ms=new Date(iso)-new Date();if(ms<=0)return'<span class="red">closed</span>';const h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4);return`<span class="${h<24?'red':'am'}"><b>${h}h ${m}m left</b></span>`}
+function tk(id,i){const s=LS('kitchk'),k=id+':'+i;s[k]=!s[k];SV('kitchk',s);r()}
+function sp(k,v){const s=LS('kitprof');s[k]=v;SV('kitprof',s)}
+function cp(t){try{navigator.clipboard.writeText(t).then(()=>alert('Copied'),()=>prompt('Copy this:',t))}catch(e){prompt('Copy this:',t)}}
+function cpf(k){cp(LS('kitprof')[k]||'')}
+const PF=[['Full name (as in passport)','name'],['Date of birth','dob'],['Nationality','nat'],['Passport number','pass'],['Email','email'],['Phone / WhatsApp','phone'],['Home address','addr'],['Master’s: degree, university, years','master'],['Bachelor’s: degree, university, years','bach'],['Average / GPA (with scale)','gpa'],['IELTS / TOEFL score and date','eng'],['Master’s thesis title','thesis'],['Referee 1: name, title, email','ref1'],['Referee 2: name, title, email','ref2']];
+function kit(){const K=D.kits||{kits:[],templates:[]},chk=LS('kitchk'),P=LS('kitprof');
+ let h='<div class="c"><b>Application kit.</b> Tick items as you finish them. Your ticks and details are saved in this browser only.</div>';
+ h+=K.kits.map(k=>{const n=k.items.length,d=k.items.filter((_,i)=>chk[k.id+':'+i]).length;
+  return`<div class="c"><div class="t"><a href="${E(k.link)}" target="_blank" rel="noopener">${E(k.title)} ↗</a></div>
+  <div class="m">Closes ${E(mor(k.deadline))} Morocco time · ${left(k.deadline)}${k.verify?' · <b>confirm deadline</b>':''}</div>
+  <div class="bar"><i style="width:${Math.round(100*d/n)}%"></i></div>
+  ${k.items.map((x,i)=>`<label style="display:block;margin:4px 0"><input type="checkbox" style="width:auto" ${chk[k.id+':'+i]?'checked':''} onchange="tk('${k.id}',${i})"> ${E(x)}</label>`).join('')}
+  ${(k.notes||[]).map(x=>'<div class="m">• '+E(x)+'</div>').join('')}
+  ${k.contact?'<div class="m">Questions: <a href="mailto:'+E(k.contact)+'">'+E(k.contact)+'</a></div>':''}</div>`}).join('');
+ h+='<h2>Copy-paste templates</h2>'+K.templates.map((t,i)=>`<div class="c"><div class="t">${E(t.title)}</div><pre class="m" style="white-space:pre-wrap">${E(t.text)}</pre><button class="cb" onclick="cp(D.kits.templates[${i}].text)">Copy</button></div>`).join('');
+ h+='<h2>My details (copy into the forms)</h2><div class="c"><div class="m">Fill once, then press Copy next to each field. Stays in this browser only; do not use a shared computer.</div>'+PF.map(([l,k])=>`<div class="pf"><label>${E(l)}</label><input value="${E(P[k]||'')}" onchange="sp('${k}',this.value)"><button class="cb" onclick="cpf('${k}')">Copy</button></div>`).join('')+'</div>';
+ return h}
 fill();tabs();r();
 </script></body></html>
