@@ -7,8 +7,26 @@
    "country": "UK",
    "source": "jobs.ac.uk (linguistics PhD)",
    "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-30"
+   "deadline": "2027-01-20",
+   "first_seen": "2026-11-30",
+   "info": {
+    "deadline": "2027-01-20",
+    "requirements": [],
+    "funding_details": "",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "United Kingdom",
+    "institution": "University of Warwick",
+    "eligible_fields": "Linguistics, Applied Linguistics",
+    "fit_elt_dt": "high",
+    "fit_reason": "The programme is hosted by Warwick's Department of Applied Linguistics, directly aligning with an ELT background.",
+    "how_to_apply": "Click the 'Apply' button on the advert for more information and to apply.",
+    "apply_steps": [
+     "Procedure not described on this page, open the official page."
+    ],
+    "summary": "The University of Warwick is advertising an MPhil/PhD in Linguistics within its Department of Applied Linguistics.",
+    "v": 2
+   }
   },
   {
    "title": "Applied Linguistics MPhil/PhD",
@@ -1584,11 +1602,11 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.jobs.ac.uk/job/DTF907/applied-linguistics-mphil-: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.jobs.ac.uk/job/DTO516/phd-studentship-linguistic: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.jobs.ac.uk/job/DTO516/phd-studentship-linguistic: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.jobs.ac.uk/job/DTH184/english-language-teaching-: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  0 pages read this run, 0 could not be opened, AI ON"
+  "READ  1 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
