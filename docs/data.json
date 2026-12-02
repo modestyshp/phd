@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "items": [
   {
    "title": "Linguistics MPhil/PhD",
@@ -1546,12 +1546,12 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 0 matches (of 98 links)",
-  "OK    EURAXESS (language education): 0 matches (of 98 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 98 links)",
+  "OK    EURAXESS (applied linguistics): 0 matches (of 97 links)",
+  "OK    EURAXESS (language education): 0 matches (of 97 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 97 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
-  "OK    jobs.ac.uk (linguistics PhD): 7 matches (of 43 links)",
+  "OK    jobs.ac.uk (linguistics PhD): 7 matches (of 42 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
@@ -1574,7 +1574,7 @@
   "OK    VLIR-UOS: 1 matches (of 49 links)",
   "OK    NAWA: 20 matches (of 950 links)",
   "FAIL  CSC / Campus China: 412 Client Error: Precondition Failed for url: https://www.campuschina.org/",
-  "OK    Study in Korea (GKS): 5 matches (of 139 links)",
+  "OK    Study in Korea (GKS): 5 matches (of 140 links)",
   "OK    Taiwan Scholarship: 6 matches (of 21 links)",
   "OK    OeAD: 6 matches (of 325 links)",
   "FAIL  AUF: 403 Client Error: Forbidden for url: https://www.auf.org/",
