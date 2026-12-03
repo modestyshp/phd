@@ -2,6 +2,42 @@
  "updated": "2026-12-03",
  "items": [
   {
+   "title": "PhD Candidate in Computer Graphics for Digital Heritage Twins",
+   "link": "https://euraxess.ec.europa.eu/jobs/484967",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "title": "PhD Candidate in Material Appearance Capture",
+   "link": "https://euraxess.ec.europa.eu/jobs/484964",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "title": "PhD Candidate in Microbiome Gene Transfer",
+   "link": "https://euraxess.ec.europa.eu/jobs/484959",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "title": "PhD Candidate in Spectral Imaging for Conservation Science",
+   "link": "https://euraxess.ec.europa.eu/jobs/484957",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-03"
+  },
+  {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
    "country": "UK",
@@ -1564,9 +1600,9 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 0 matches (of 91 links)",
-  "OK    EURAXESS (language education): 0 matches (of 91 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 91 links)",
+  "OK    EURAXESS (applied linguistics): 4 matches (of 87 links)",
+  "OK    EURAXESS (language education): 0 matches (of 87 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 87 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 7 matches (of 43 links)",
