@@ -1397,37 +1397,6 @@
    "first_seen": "2026-11-30"
   },
   {
-   "title": "Nov. 10, 2026 Studentships Fulbright Research and Doctoral Scholarships for 2027/2028, with support from FCT Applications are open until January 15, 2027",
-   "link": "https://www.fct.pt/en/bolsas-fulbright-para-investigacao-e-doutoramento-para-2027-2028-com-o-apoio-da-fct/",
-   "country": "Portugal",
-   "source": "FCT",
-   "fund": "Scholarship",
-   "deadline": "2027-01-15",
-   "first_seen": "2026-11-16",
-   "info": {
-    "deadline": "2027-01-15",
-    "requirements": [
-     "Proof of admission to a U.S. university in a Ph.D. program beginning in the 2027–2028 academic year",
-     "Online application complete by 11:59 p.m. (Lisbon time) on January 15, 2027"
-    ],
-    "funding_details": "Up to 40,000 U.S. dollars for the first year of study for the Fulbright Ph.D. Studentship.",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "United States",
-    "institution": "Fulbright Portugal and FCT / U.S. accredited universities",
-    "funding_type": "Scholarship",
-    "deadline_note": "The application deadline is January 15, 2027, with proof of admission submittable no later than April 15, 2027.",
-    "eligible_fields": "All fields of study",
-    "who_can_apply": "Portuguese nationals, in accordance with the eligibility requirements set forth by the Fulbright Program, with preference given to students whose academic career has been pursued at a Portuguese institution of higher education.",
-    "morocco_eligible": "no",
-    "fit_elt_dt": "low",
-    "fit_reason": "The scholarship is intended for Portuguese nationals and gives preference to those with an academic career at a Portuguese institution.",
-    "how_to_apply": "Applications are submitted online through the Fulbright Portugal program portal.",
-    "summary": "Fulbright Research and Doctoral Scholarships for 2027/2028 supported by FCT for Portuguese nationals to study or conduct research in the USA.",
-    "v": 2
-   }
-  },
-  {
    "title": "Oct 2026 Jan. 2027 Studentship Fulbright Research Fellowship with support from FCT – Fulbright Portugal Other Calls",
    "link": "https://www.fulbright.pt/bolsas/bolsa-fulbright-para-investigacao-com-o-apoio-da-fundacao-para-a-ciencia-e-a-tecnologia-i-p-fct/",
    "country": "Portugal",
@@ -1606,7 +1575,7 @@
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 7 matches (of 43 links)",
-  "OK    AcademicTransfer: 0 matches (of 6 links)",
+  "FAIL  AcademicTransfer: 502 Server Error: Bad Gateway for url: https://www.academictransfer.com/en/jobs/?q=linguistics",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
   "OK    Campus France scholarships: 12 matches (of 154 links)",
@@ -1632,7 +1601,7 @@
   "OK    Taiwan Scholarship: 6 matches (of 21 links)",
   "OK    OeAD: 6 matches (of 323 links)",
   "FAIL  AUF: 403 Client Error: Forbidden for url: https://www.auf.org/",
-  "OK    FCT: 3 matches (of 54 links)",
+  "OK    FCT: 2 matches (of 54 links)",
   "OK    Univ. of Luxembourg jobs: 0 matches (of 0 links)",
   "OK    Study Australia scholarships: 11 matches (of 115 links)",
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
