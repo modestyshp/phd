@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": [
-  {
-   "title": "PhD Candidate in Computer Graphics for Digital Heritage Twins",
-   "link": "https://euraxess.ec.europa.eu/jobs/484967",
-   "country": "Europe",
-   "source": "EURAXESS (applied linguistics)",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "title": "PhD Candidate in Material Appearance Capture",
-   "link": "https://euraxess.ec.europa.eu/jobs/484964",
-   "country": "Europe",
-   "source": "EURAXESS (applied linguistics)",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "title": "PhD Candidate in Microbiome Gene Transfer",
-   "link": "https://euraxess.ec.europa.eu/jobs/484959",
-   "country": "Europe",
-   "source": "EURAXESS (applied linguistics)",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "title": "PhD Candidate in Spectral Imaging for Conservation Science",
-   "link": "https://euraxess.ec.europa.eu/jobs/484957",
-   "country": "Europe",
-   "source": "EURAXESS (applied linguistics)",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-03"
-  },
   {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
@@ -913,12 +877,7 @@
    "source": "EduCanada scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-27",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-12-04"
-   }
+   "first_seen": "2026-11-27"
   },
   {
    "title": "Study in Canada Scholarships",
@@ -999,12 +958,7 @@
    "source": "EduCanada scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-27",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-12-04"
-   }
+   "first_seen": "2026-11-27"
   },
   {
    "title": "Organization of American States Academic Scholarships Program",
@@ -1013,12 +967,7 @@
    "source": "EduCanada scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-27",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-12-04"
-   }
+   "first_seen": "2026-11-27"
   },
   {
    "title": "Scholarship Holders",
@@ -1569,13 +1518,13 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 4 matches (of 87 links)",
-  "OK    EURAXESS (language education): 0 matches (of 87 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 87 links)",
+  "OK    EURAXESS (applied linguistics): 0 matches (of 102 links)",
+  "OK    EURAXESS (language education): 0 matches (of 102 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 102 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 7 matches (of 43 links)",
-  "FAIL  AcademicTransfer: 502 Server Error: Bad Gateway for url: https://www.academictransfer.com/en/jobs/?q=linguistics",
+  "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
   "OK    Campus France scholarships: 12 matches (of 154 links)",
@@ -1607,7 +1556,7 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.jobs.ac.uk/job/DTF907/applied-linguistics-mphil-: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.jobs.ac.uk/job/DTF907/applied-linguistics-mphil-: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AIFAIL https://www.jobs.ac.uk/job/DTO516/phd-studentship-linguistic: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.jobs.ac.uk/job/DTH184/english-language-teaching-: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
