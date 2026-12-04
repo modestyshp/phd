@@ -2,6 +2,24 @@
  "updated": "2026-12-04",
  "items": [
   {
+   "title": "assistant professor (adjunkt) - research and teaching staff",
+   "link": "https://euraxess.ec.europa.eu/jobs/485276",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "Assistantship",
+   "deadline": "",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "assistant professor (adjunkt) - research staff",
+   "link": "https://euraxess.ec.europa.eu/jobs/485274",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "Assistantship",
+   "deadline": "",
+   "first_seen": "2026-12-04"
+  },
+  {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
    "country": "UK",
@@ -34,8 +52,26 @@
    "country": "UK",
    "source": "jobs.ac.uk (linguistics PhD)",
    "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-30"
+   "deadline": "2027-01-15",
+   "first_seen": "2026-11-30",
+   "info": {
+    "deadline": "2027-01-15",
+    "requirements": [],
+    "funding_details": "",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "United Kingdom",
+    "institution": "University of Warwick",
+    "eligible_fields": "Applied Linguistics",
+    "fit_elt_dt": "high",
+    "fit_reason": "The programme is an MPhil/PhD in Applied Linguistics, directly aligning with an ELT background.",
+    "how_to_apply": "Click the 'Apply' button on the official advert for more information and application procedures.",
+    "apply_steps": [
+     "Procedure not described on this page, open the official page."
+    ],
+    "summary": "The University of Warwick is advertising an MPhil/PhD in Applied Linguistics offering individual academic mentorship and weekly research seminars.",
+    "v": 2
+   }
   },
   {
    "title": "PhD Studentship: Linguistics and Bilingualism: Fully funded PhD Scholarship in the ESRC Welsh Graduate School for the Social Sciences (WGSSS) Linguistics and Bi",
@@ -70,17 +106,66 @@
    "country": "UK",
    "source": "jobs.ac.uk (linguistics PhD)",
    "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-30"
+   "deadline": "2027-01-15",
+   "first_seen": "2026-11-30",
+   "info": {
+    "deadline": "2027-01-15",
+    "requirements": [],
+    "funding_details": "",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "United Kingdom",
+    "institution": "University of Warwick",
+    "eligible_fields": "English Language Teaching, Applied Linguistics",
+    "fit_elt_dt": "high",
+    "fit_reason": "The doctoral programme directly focuses on research across all aspects of English Language Teaching and Applied Linguistics.",
+    "how_to_apply": "Click the apply button on the advert page for more information and to submit an application.",
+    "apply_steps": [
+     "Procedure not described on this page, open the official page."
+    ],
+    "summary": "The University of Warwick's Department of Applied Linguistics is accepting applications for its MPhil/PhD in English Language Teaching.",
+    "v": 2
+   }
   },
   {
    "title": "Magdalen Vernon PhD Studentship in Psychology, Neuroscience, Psycholinguistics, or Clinical Language Science",
    "link": "https://www.jobs.ac.uk/job/DTB024/magdalen-vernon-phd-studentship-in-psychology-neuroscience-psycholinguistics-or-clinical-language-science",
    "country": "UK",
    "source": "jobs.ac.uk (linguistics PhD)",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-30"
+   "fund": "Scholarship",
+   "deadline": "2026-12-04",
+   "first_seen": "2026-11-30",
+   "info": {
+    "deadline": "2026-12-04",
+    "requirements": [
+     "CV",
+     "Academic transcripts and certificates",
+     "Research proposal of 500-700 words (excluding references)",
+     "Completed Magdalen Vernon PhD Studentship Application Form"
+    ],
+    "funding_details": "Maintenance allowance/stipend at UKRI Minimum per year (£21,805 for 2026/27), Research Training Support Grant of £1,000 per year, and Home/UK/Republic of Ireland tuition fees for a 3-year award",
+    "contact_email": "pclsphdadmissions@reading.ac.uk",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "United Kingdom",
+    "institution": "University of Reading",
+    "funding_type": "Scholarship",
+    "eligible_fields": "Psychology, neuroscience, psycholinguistics, clinical language science, linguistics, language therapy or related subject",
+    "who_can_apply": "Candidates who qualify for Home fee status only, holding a good (1st or 2.1) first degree in psychology, neuroscience, linguistics, language therapy or related subject (master's in relevant discipline beneficial)",
+    "fit_elt_dt": "low",
+    "fit_reason": "The opportunity is restricted to applicants who qualify for UK Home fee status only, which excludes international Moroccan students.",
+    "how_to_apply": "Submit an online PhD application quoting reference DRC27-001 in the Scholarships applied for box and complete the Magdalen Vernon PhD Studentship Application Form.",
+    "apply_link": "https://risis.reading.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=P_ADM&code2=0001",
+    "apply_steps": [
+     "Discuss your research proposal with an appropriate member of Academic Staff in the School of Psychology and Clinical Language Sciences",
+     "Submit an online application for PhD study at the University of Reading including a CV, academic transcripts and certificates, and a research proposal of 500-700 words",
+     "Quote reference DRC27-001 in the 'Scholarships applied for' box within the Funding Section of your online application",
+     "Complete the Magdalen Vernon PhD Studentship Application Form",
+     "Submit before the deadline on Friday 4 December 2026"
+    ],
+    "summary": "A fully funded 3-year PhD studentship at the University of Reading in Psychology, Neuroscience, Psycholinguistics, or Clinical Language Science, strictly open to candidates with UK Home fee status.",
+    "v": 2
+   }
   },
   {
    "title": "Scholarships programmes",
@@ -1518,9 +1603,9 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 0 matches (of 102 links)",
-  "OK    EURAXESS (language education): 0 matches (of 102 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 102 links)",
+  "OK    EURAXESS (applied linguistics): 2 matches (of 93 links)",
+  "OK    EURAXESS (language education): 0 matches (of 93 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 93 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 7 matches (of 43 links)",
@@ -1528,7 +1613,7 @@
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
   "OK    Campus France scholarships: 12 matches (of 154 links)",
-  "OK    ABG offers: 0 matches (of 73 links)",
+  "OK    ABG offers: 0 matches (of 74 links)",
   "OK    Swiss Excellence Scholarships: 13 matches (of 23 links)",
   "OK    Turkiye Scholarships: 13 matches (of 53 links)",
   "OK    MEXT / Study in Japan: 3 matches (of 75 links)",
@@ -1556,11 +1641,12 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.jobs.ac.uk/job/DTF907/applied-linguistics-mphil-: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AIFAIL https://www.jobs.ac.uk/job/DTO516/phd-studentship-linguistic: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.jobs.ac.uk/job/DTH184/english-language-teaching-: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.jobs.ac.uk/job/DTI693/intercultural-communicatio: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.jobs.ac.uk/job/DTG046/discourse-studies-mphil-ph: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  0 pages read this run, 0 could not be opened, AI ON"
+  "READ  3 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
