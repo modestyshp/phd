@@ -2,20 +2,11 @@
  "updated": "2026-12-04",
  "items": [
   {
-   "title": "assistant professor (adjunkt) - research and teaching staff",
-   "link": "https://euraxess.ec.europa.eu/jobs/485276",
+   "title": "Call for Applications - Research Grant | BI/UTAD/78/2026 [1 position]",
+   "link": "https://euraxess.ec.europa.eu/jobs/485399",
    "country": "Europe",
    "source": "EURAXESS (applied linguistics)",
-   "fund": "Assistantship",
-   "deadline": "",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "title": "assistant professor (adjunkt) - research staff",
-   "link": "https://euraxess.ec.europa.eu/jobs/485274",
-   "country": "Europe",
-   "source": "EURAXESS (applied linguistics)",
-   "fund": "Assistantship",
+   "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-04"
   },
@@ -1603,9 +1594,9 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 2 matches (of 93 links)",
-  "OK    EURAXESS (language education): 0 matches (of 93 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 93 links)",
+  "OK    EURAXESS (applied linguistics): 1 matches (of 85 links)",
+  "OK    EURAXESS (language education): 0 matches (of 85 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 85 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 7 matches (of 43 links)",
@@ -1642,11 +1633,10 @@
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
   "AIFAIL https://www.jobs.ac.uk/job/DTO516/phd-studentship-linguistic: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.jobs.ac.uk/job/DTI693/intercultural-communicatio: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.jobs.ac.uk/job/DTG046/discourse-studies-mphil-ph: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/485399: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.jobs.ac.uk/job/DTI693/intercultural-communicatio: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  3 pages read this run, 0 could not be opened, AI ON"
+  "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
