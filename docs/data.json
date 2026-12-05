@@ -1,14 +1,37 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "items": [
   {
    "title": "Call for Applications - Research Grant | BI/UTAD/78/2026 [1 position]",
    "link": "https://euraxess.ec.europa.eu/jobs/485399",
    "country": "Europe",
    "source": "EURAXESS (applied linguistics)",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-04"
+   "fund": "Scholarship",
+   "deadline": "2026-12-31",
+   "first_seen": "2026-12-04",
+   "info": {
+    "deadline": "2026-12-31",
+    "requirements": "Master's degree in specified engineering fields, foundational knowledge of biomass conversion and valorisation technologies and processes, good command of written and spoken English, proof of enrolment or eligibility to enrol in a doctoral programme or non-degree course",
+    "funding_details": "1,359,64€ monthly maintenance allowance; 9 months duration (expected to start February 2027, renewable under FCT regulations)",
+    "contact_email": "bolsasinvestigacao@utad.pt",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "Portugal",
+    "institution": "University of Trás-os-Montes and Alto Douro",
+    "funding_type": "Scholarship",
+    "eligible_fields": "Engineering Sciences, Mechanical Engineering, Chemical Engineering, Environmental Engineering, Forestry Engineering or related fields",
+    "who_can_apply": "Applicants holding a Master's degree in Mechanical, Chemical, Environmental, Forestry Engineering or related fields, enrolled or eligible to enrol in a doctoral programme or a non-degree-awarding course",
+    "fit_elt_dt": "low",
+    "fit_reason": "The opportunity strictly requires a Master's degree in Mechanical, Chemical, Environmental, Forestry Engineering or related engineering fields, which excludes an ELT and digital technology background.",
+    "how_to_apply": "Submit your application online through the UTAD research grants portal.",
+    "apply_link": "http://www.campus.utad.pt/bolsasinvestigacao/candidaturas",
+    "apply_steps": [
+     "Go to the application link (http://www.campus.utad.pt/bolsasinvestigacao/candidaturas)",
+     "Submit your application before the deadline of 31 Dec 2026 - 23:59 (Europe/Lisbon)"
+    ],
+    "summary": "UTAD is offering a 9-month research grant of 1,359.64€ per month for doctoral or non-degree students in Engineering for the FIRE-RESIST biomass project.",
+    "v": 2
+   }
   },
   {
    "title": "Linguistics MPhil/PhD",
@@ -79,8 +102,26 @@
    "country": "UK",
    "source": "jobs.ac.uk (linguistics PhD)",
    "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-30"
+   "deadline": "2027-01-20",
+   "first_seen": "2026-11-30",
+   "info": {
+    "deadline": "2027-01-20",
+    "requirements": [],
+    "funding_details": "Not Specified",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "United Kingdom",
+    "institution": "University of Warwick",
+    "eligible_fields": "Intercultural Communication, culture, language and communication, Applied Linguistics",
+    "fit_elt_dt": "high",
+    "fit_reason": "The programme is based within the Department of Applied Linguistics and focuses on culture, language, and communication research.",
+    "how_to_apply": "Click the 'Apply' button on the official advert for more information and to apply.",
+    "apply_steps": [
+     "Procedure not described on this page, open the official page."
+    ],
+    "summary": "The University of Warwick is advertising an MPhil/PhD in Intercultural Communication within its Department of Applied Linguistics.",
+    "v": 2
+   }
   },
   {
    "title": "Discourse Studies MPhil/PhD",
@@ -88,8 +129,26 @@
    "country": "UK",
    "source": "jobs.ac.uk (linguistics PhD)",
    "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-30"
+   "deadline": "2027-01-15",
+   "first_seen": "2026-11-30",
+   "info": {
+    "deadline": "2027-01-15",
+    "requirements": [],
+    "funding_details": "",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "UK",
+    "institution": "University of Warwick",
+    "eligible_fields": "Discourse Studies, Applied Linguistics, language, communication and discourse",
+    "fit_elt_dt": "high",
+    "fit_reason": "The PhD is hosted within the Department of Applied Linguistics and focuses on discourse studies, which aligns closely with an ELT background.",
+    "how_to_apply": "Click the 'Apply' button on the advert page for more information and to apply.",
+    "apply_steps": [
+     "Procedure not described on this page, open the official page."
+    ],
+    "summary": "The University of Warwick's Department of Applied Linguistics offers an MPhil/PhD in Discourse Studies to research text and discourse across various contexts.",
+    "v": 2
+   }
   },
   {
    "title": "English Language Teaching MPhil/PhD",
@@ -119,55 +178,6 @@
    }
   },
   {
-   "title": "Magdalen Vernon PhD Studentship in Psychology, Neuroscience, Psycholinguistics, or Clinical Language Science",
-   "link": "https://www.jobs.ac.uk/job/DTB024/magdalen-vernon-phd-studentship-in-psychology-neuroscience-psycholinguistics-or-clinical-language-science",
-   "country": "UK",
-   "source": "jobs.ac.uk (linguistics PhD)",
-   "fund": "Scholarship",
-   "deadline": "2026-12-04",
-   "first_seen": "2026-11-30",
-   "info": {
-    "deadline": "2026-12-04",
-    "requirements": [
-     "CV",
-     "Academic transcripts and certificates",
-     "Research proposal of 500-700 words (excluding references)",
-     "Completed Magdalen Vernon PhD Studentship Application Form"
-    ],
-    "funding_details": "Maintenance allowance/stipend at UKRI Minimum per year (£21,805 for 2026/27), Research Training Support Grant of £1,000 per year, and Home/UK/Republic of Ireland tuition fees for a 3-year award",
-    "contact_email": "pclsphdadmissions@reading.ac.uk",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "United Kingdom",
-    "institution": "University of Reading",
-    "funding_type": "Scholarship",
-    "eligible_fields": "Psychology, neuroscience, psycholinguistics, clinical language science, linguistics, language therapy or related subject",
-    "who_can_apply": "Candidates who qualify for Home fee status only, holding a good (1st or 2.1) first degree in psychology, neuroscience, linguistics, language therapy or related subject (master's in relevant discipline beneficial)",
-    "fit_elt_dt": "low",
-    "fit_reason": "The opportunity is restricted to applicants who qualify for UK Home fee status only, which excludes international Moroccan students.",
-    "how_to_apply": "Submit an online PhD application quoting reference DRC27-001 in the Scholarships applied for box and complete the Magdalen Vernon PhD Studentship Application Form.",
-    "apply_link": "https://risis.reading.ac.uk/urd/sits.urd/run/siw_ipp_lgn.login?process=siw_ipp_app&code1=P_ADM&code2=0001",
-    "apply_steps": [
-     "Discuss your research proposal with an appropriate member of Academic Staff in the School of Psychology and Clinical Language Sciences",
-     "Submit an online application for PhD study at the University of Reading including a CV, academic transcripts and certificates, and a research proposal of 500-700 words",
-     "Quote reference DRC27-001 in the 'Scholarships applied for' box within the Funding Section of your online application",
-     "Complete the Magdalen Vernon PhD Studentship Application Form",
-     "Submit before the deadline on Friday 4 December 2026"
-    ],
-    "summary": "A fully funded 3-year PhD studentship at the University of Reading in Psychology, Neuroscience, Psycholinguistics, or Clinical Language Science, strictly open to candidates with UK Home fee status.",
-    "v": 2
-   }
-  },
-  {
-   "title": "Scholarships programmes",
-   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-22"
-  },
-  {
    "title": "Scholarships for French students or students living in France",
    "link": "https://www.campusfrance.org/en/node/2280",
    "country": "France",
@@ -175,15 +185,6 @@
    "fund": "Scholarship",
    "deadline": "",
    "first_seen": "2026-11-30"
-  },
-  {
-   "title": "Organising your stay as a scholarship holder",
-   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-19"
   },
   {
    "title": "What is involved in a Doctorate in France? Discover",
@@ -195,40 +196,18 @@
    "first_seen": "2026-11-23"
   },
   {
-   "title": "How to enrol in a Doctorate Discover",
-   "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
    "title": "Doctoral Schools directory",
    "link": "https://doctorat.campusfrance.org/phd/dschools/main",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Pre-Doctorate programmes",
-   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "title": "How to finance your Doctorat (PhD)",
-   "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-30"
+   "first_seen": "2026-11-16",
+   "info": {
+    "summary": "The script could not open this page. Open it and check.",
+    "ai": false,
+    "retry": "2026-12-12"
+   }
   },
   {
    "title": "FAQ – Doing my Doctorate in France",
@@ -242,15 +221,6 @@
   {
    "title": "Post-Doctorate Discover",
    "link": "https://www.campusfrance.org/en/post-doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "title": "Social Security for doctoral students and researchers Discover",
-   "link": "https://www.campusfrance.org/en/social-security-doctoral-students-researchers",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
@@ -1090,15 +1060,7 @@
    "source": "HKPFS (RGC)",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "deadline": "",
-    "requirements": [],
-    "funding_details": "",
-    "ai": false,
-    "summary": "Page needs JavaScript, so it could not be read automatically. Open it and check.",
-    "retry": "2026-12-05"
-   }
+   "first_seen": "2026-11-16"
   },
   {
    "title": "/get-funded/study-scholarships",
@@ -1599,7 +1561,7 @@
   "OK    EURAXESS (educational technology): 0 matches (of 85 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
-  "OK    jobs.ac.uk (linguistics PhD): 7 matches (of 43 links)",
+  "OK    jobs.ac.uk (linguistics PhD): 6 matches (of 43 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
@@ -1633,10 +1595,16 @@
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
   "AIFAIL https://www.jobs.ac.uk/job/DTO516/phd-studentship-linguistic: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://euraxess.ec.europa.eu/jobs/485399: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.jobs.ac.uk/job/DTI693/intercultural-communicatio: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "READFAIL https://doctorat.campusfrance.org/phd/dschools/main: 403 Client Error: Forbidden for url: https://doctorat.campusfrance.org",
+  "AIFAIL https://www.campusfrance.org/en/FAQ-Doctorate-France-questio: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/post-doctorate-France: rate limited (free quota used up for now)",
+  "AIFAIL https://www.campusfrance.org/en/reception-programmes-doctora: rate limited (free quota used up for now)",
+  "AIFAIL https://www.sbfi.admin.ch/en/swiss-government-excellence-sch: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.sbfi.admin.ch/en/swiss-government-excellence-sch: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  0 pages read this run, 0 could not be opened, AI ON"
+  "READ  9 pages read this run, 1 could not be opened, AI ON"
  ],
  "programmes": [
   {
