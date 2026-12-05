@@ -167,44 +167,8 @@
    }
   },
   {
-   "title": "Scholarships programmes",
-   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "Scholarships for French students or students living in France",
-   "link": "https://www.campusfrance.org/en/node/2280",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "title": "Organising your stay as a scholarship holder",
-   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
    "title": "What is involved in a Doctorate in France? Discover",
    "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "How to enrol in a Doctorate Discover",
-   "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
@@ -226,33 +190,6 @@
    }
   },
   {
-   "title": "Pre-Doctorate programmes",
-   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "How to finance your Doctorat (PhD)",
-   "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "FAQ – Doing my Doctorate in France",
-   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
    "title": "Post-Doctorate Discover",
    "link": "https://www.campusfrance.org/en/post-doctorate-France",
    "country": "France",
@@ -269,15 +206,6 @@
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-05"
-  },
-  {
-   "title": "Reception programmes and doctoral student associations",
-   "link": "https://www.campusfrance.org/en/reception-programmes-doctoral-student-associations",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-23"
   },
   {
    "title": "Research scholarships",
@@ -1654,7 +1582,7 @@
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
   "OK    Campus France scholarships: 12 matches (of 154 links)",
-  "OK    ABG offers: 0 matches (of 74 links)",
+  "FAIL  ABG offers: HTTPSConnectionPool(host='abg.asso.fr', port=443): Read timed out. (read timeout=30)",
   "OK    Swiss Excellence Scholarships: 13 matches (of 23 links)",
   "OK    Turkiye Scholarships: 13 matches (of 53 links)",
   "OK    MEXT / Study in Japan: 3 matches (of 75 links)",
@@ -1682,11 +1610,14 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/node/2280: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/post-doctorate-France: rate limited (free quota used up for now)",
+  "AIFAIL https://www.campusfrance.org/en/social-security-doctoral-stu: rate limited (free quota used up for now)",
+  "AIFAIL https://www.sbfi.admin.ch/en/swiss-government-excellence-sch: rate limited (free quota used up for now)",
+  "AIFAIL https://e2-news.ch/en/news/scholarships-as-a-career-booster: rate limited (free quota used up for now)",
+  "AIFAIL https://www.studyinjapan.go.jp/en/search-for-scholarships/tu: rate limited (free quota used up for now)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  0 pages read this run, 0 could not be opened, AI ON"
+  "READ  8 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
