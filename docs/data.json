@@ -2,6 +2,15 @@
  "updated": "2026-12-06",
  "items": [
   {
+   "title": "PhD position in Biochemistry",
+   "link": "https://euraxess.ec.europa.eu/jobs/485622",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-06"
+  },
+  {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
    "country": "UK",
@@ -1644,9 +1653,9 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 0 matches (of 105 links)",
-  "OK    EURAXESS (language education): 0 matches (of 105 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 105 links)",
+  "OK    EURAXESS (applied linguistics): 1 matches (of 106 links)",
+  "OK    EURAXESS (language education): 0 matches (of 106 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 106 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 6 matches (of 42 links)",
@@ -1654,7 +1663,7 @@
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
   "OK    Campus France scholarships: 12 matches (of 154 links)",
-  "OK    ABG offers: 0 matches (of 74 links)",
+  "FAIL  ABG offers: HTTPSConnectionPool(host='abg.asso.fr', port=443): Read timed out. (read timeout=30)",
   "OK    Swiss Excellence Scholarships: 13 matches (of 23 links)",
   "OK    Turkiye Scholarships: 13 matches (of 53 links)",
   "OK    MEXT / Study in Japan: 3 matches (of 75 links)",
@@ -1682,9 +1691,9 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: rate limited (free quota used up for now)",
-  "AIFAIL https://www.campusfrance.org/en/node/2280: rate limited (free quota used up for now)",
-  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/485622: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/node/2280: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
   "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
