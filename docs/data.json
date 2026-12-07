@@ -2,6 +2,15 @@
  "updated": "2026-12-07",
  "items": [
   {
+   "title": "Research Fellowship in GIScience, Historical Maps and Artificial Intelligence - Geomodlab_2026",
+   "link": "https://euraxess.ec.europa.eu/jobs/485716",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-07"
+  },
+  {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
    "country": "UK",
@@ -1557,19 +1566,73 @@
    "fund": "Scholarship",
    "deadline": "",
    "first_seen": "2026-11-16"
+  },
+  {
+   "title": "Résultats du concours d’accès au cycle doctoral du CEDoc LSHASE – Année universitaire 2026-2027",
+   "link": "https://www.umi.ac.ma/resultats-du-concours-dacces-au-cycle-doctoral-du-cedoc-lshase-annee-universitaire-2026-2027/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Résultats du concours d’accès au cycle doctoral – Année universitaire 2026-2027",
+   "link": "https://www.umi.ac.ma/%d8%a7%d9%84%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d8%a6%d9%8a%d8%a9-%d9%84%d9%85%d8%a8%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-%d8%aa%d9%88%d8%b8%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%b7-4/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "AVIS / Résultats du Concours du Cycle Doctoral FSM-UMI 2026-2027",
+   "link": "https://www.umi.ac.ma/avis-resultats-du-concours-du-cycle-doctoral-fsm-umi-2026-2027/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Centre d’Études Doctorales en Sciences Juridiques, Économiques, Sociales et de Gestion Calendrier du concours du cycle doctoral 2026-2027",
+   "link": "https://www.umi.ac.ma/centre-detudes-doctorales-en-sciences-juridiques-economiques-sociales-et-de-gestion-calendrier-du-concours-du-cycle-doctoral-2026-2027/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Journées d’Études Doctorales 2026 | CEDoc STSM",
+   "link": "https://www.umi.ac.ma/journees-detudes-doctorales-2026-cedoc-stsm/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Appel à candidature pour bourses de mobilité Erasmus+ (KA 171) à l’Université Degli Studi di Napoli Federico II Italie",
+   "link": "https://www.umi.ac.ma/appel-a-candidature-pour-bourses-de-mobilite-erasmus-ka-171-a-luniversite-degli-studi-di-napoli-federico-ii-italie/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-07"
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 0 matches (of 90 links)",
-  "OK    EURAXESS (language education): 0 matches (of 90 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 90 links)",
+  "OK    EURAXESS (applied linguistics): 1 matches (of 88 links)",
+  "OK    EURAXESS (language education): 0 matches (of 88 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 88 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 41 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
-  "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-  "OK    Campus France scholarships: 12 matches (of 154 links)",
+  "FAIL  DAAD scholarship database: HTTPSConnectionPool(host='www2.daad.de', port=443): Max retries exceeded with url: /deutschland/stipendium/datenbank/en/21148-scholarship-database/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www2.daad.de', port=443) at 0x7e411e6b9160>, 'Connection to www2.daad.de timed out. (connect timeout=30)'))",
+  "OK    Campus France scholarships: 12 matches (of 152 links)",
   "OK    ABG offers: 0 matches (of 74 links)",
   "OK    Swiss Excellence Scholarships: 13 matches (of 23 links)",
   "OK    Turkiye Scholarships: 13 matches (of 53 links)",
@@ -1596,11 +1659,11 @@
   "OK    Univ. of Luxembourg jobs: 0 matches (of 0 links)",
   "OK    Study Australia scholarships: 11 matches (of 115 links)",
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
-  "FAIL  UMI (Moulay Ismail): HTTPSConnectionPool(host='www.umi.ac.ma', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.umi.ac.ma', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))",
+  "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/485716: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
   "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
