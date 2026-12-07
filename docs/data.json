@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
   {
-   "title": "PhD position in Biochemistry",
-   "link": "https://euraxess.ec.europa.eu/jobs/485622",
+   "title": "Lecturer with Ph.D. (m/f/d) in Political Education and History Didactics",
+   "link": "https://euraxess.ec.europa.eu/jobs/485654",
    "country": "Europe",
    "source": "EURAXESS (applied linguistics)",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-07"
   },
   {
    "title": "Linguistics MPhil/PhD",
@@ -61,36 +61,6 @@
      "Procedure not described on this page, open the official page."
     ],
     "summary": "The University of Warwick is advertising an MPhil/PhD in Applied Linguistics offering individual academic mentorship and weekly research seminars.",
-    "v": 2
-   }
-  },
-  {
-   "title": "PhD Studentship: Linguistics and Bilingualism: Fully funded PhD Scholarship in the ESRC Welsh Graduate School for the Social Sciences (WGSSS) Linguistics and Bi",
-   "link": "https://www.jobs.ac.uk/job/DTO516/phd-studentship-linguistics-and-bilingualism-fully-funded-phd-scholarship-in-the-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-linguistics-and-bilingualism",
-   "country": "UK",
-   "source": "jobs.ac.uk (linguistics PhD)",
-   "fund": "Scholarship",
-   "deadline": "2026-12-06",
-   "first_seen": "2026-11-30",
-   "info": {
-    "deadline": "2026-12-06",
-    "requirements": [],
-    "funding_details": "Covers tuition fees and an annual tax-free living stipend of £21,805 for 2026/27",
-    "contact_email": "xuehong.he@swansea.ac.uk",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "United Kingdom",
-    "institution": "Swansea University",
-    "funding_type": "Scholarship",
-    "eligible_fields": "Applied Linguistics, Welsh, second language acquisition, bilingualism/multilingualism, linguistics, psycholinguistics, sociolinguistics, corpus linguistics, pragmatics, forensic linguistics, discourse analysis, language technology and education",
-    "who_can_apply": "UK Students, International Students",
-    "fit_elt_dt": "high",
-    "fit_reason": "The scholarship covers research in Applied Linguistics, second language acquisition, and language technology and education.",
-    "how_to_apply": "Propose a doctoral research project in the language-related areas of staff expertise and contact Dr Xuehong (Stella) He for general queries.",
-    "apply_steps": [
-     "Procedure not described on this page, open the official page."
-    ],
-    "summary": "Swansea University is offering a fully funded ESRC PhD scholarship in Linguistics and Bilingualism providing tuition fees and an annual living stipend of £21,805.",
     "v": 2
    }
   },
@@ -1658,7 +1628,7 @@
   "OK    EURAXESS (educational technology): 0 matches (of 106 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
-  "OK    jobs.ac.uk (linguistics PhD): 6 matches (of 42 links)",
+  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 41 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
@@ -1691,8 +1661,8 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://euraxess.ec.europa.eu/jobs/485622: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/485654: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
   "READ  0 pages read this run, 0 could not be opened, AI ON"
