@@ -1,14 +1,45 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
   {
-   "title": "PhD-position at the Department of Biomedicine",
-   "link": "https://euraxess.ec.europa.eu/jobs/485976",
+   "title": "PhD position in Biochemistry",
+   "link": "https://euraxess.ec.europa.eu/jobs/485998",
    "country": "Europe",
    "source": "EURAXESS (applied linguistics)",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-12-08"
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "PhD position in Biochemistry",
+   "link": "https://euraxess.ec.europa.eu/jobs/485999",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job (paid)",
+   "deadline": "2027-01-11",
+   "first_seen": "2026-12-09",
+   "info": {
+    "deadline": "2027-01-11",
+    "requirements": "Very good English proficiency in speech and writing",
+    "funding_details": "Full-time temporary employment (100% scope) funded by a Distinguished Professorship grant from the Swedish Research Council",
+    "contact_email": "sebastian.westenhoff@kemi.uu.se",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "Sweden",
+    "institution": "Uppsala universitet",
+    "funding_type": "PhD job (paid)",
+    "eligible_fields": "Biochemistry, Chemistry, Structural Biology, Biophysics",
+    "who_can_apply": "Applicants with higher education equivalent to at least 240 ECTS credits (with at least 60 ECTS at second-cycle level) and 120 ECTS credits in biochemistry or relevant courses, including at least 90 ECTS in chemistry courses (of which 45 ECTS are biochemistry with at least 15 ECTS degree project)",
+    "fit_elt_dt": "low",
+    "fit_reason": "The position requires extensive higher education and degree project credits in chemistry and biochemistry, which does not match a background in ELT or educational technology.",
+    "how_to_apply": "Submit your application online through the university's Varbi recruitment portal by the stated deadline.",
+    "apply_link": "https://uu.varbi.com/en/what:job/jobID:998425/type:job/where:39/apply:1",
+    "apply_steps": [
+     "Procedure not described on this page, open the official page."
+    ],
+    "summary": "Uppsala University is hiring a full-time PhD student in Biochemistry to study photochemical reactions and protein structural dynamics.",
+    "v": 2
+   }
   },
   {
    "title": "Linguistics MPhil/PhD",
@@ -1352,15 +1383,7 @@
    "source": "Taiwan Scholarship",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "deadline": "",
-    "requirements": [],
-    "funding_details": "",
-    "ai": false,
-    "summary": "Page needs JavaScript, so it could not be read automatically. Open it and check.",
-    "retry": "2026-12-09"
-   }
+   "first_seen": "2026-11-16"
   },
   {
    "title": "Scholarship Application Process",
@@ -1369,15 +1392,7 @@
    "source": "Taiwan Scholarship",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "deadline": "",
-    "requirements": [],
-    "funding_details": "",
-    "ai": false,
-    "summary": "Page needs JavaScript, so it could not be read automatically. Open it and check.",
-    "retry": "2026-12-09"
-   }
+   "first_seen": "2026-11-16"
   },
   {
    "title": "Links About Scholarships",
@@ -1386,15 +1401,7 @@
    "source": "Taiwan Scholarship",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "deadline": "",
-    "requirements": [],
-    "funding_details": "",
-    "ai": false,
-    "summary": "Page needs JavaScript, so it could not be read automatically. Open it and check.",
-    "retry": "2026-12-09"
-   }
+   "first_seen": "2026-11-16"
   },
   {
    "title": "Database: Grants & Scholarships",
@@ -1623,12 +1630,12 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 1 matches (of 93 links)",
-  "OK    EURAXESS (language education): 0 matches (of 93 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 93 links)",
+  "OK    EURAXESS (applied linguistics): 2 matches (of 91 links)",
+  "OK    EURAXESS (language education): 0 matches (of 91 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 91 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
-  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 41 links)",
+  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 39 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
@@ -1661,11 +1668,12 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://euraxess.ec.europa.eu/jobs/485976: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/485998: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.campusfrance.org/en/node/2280: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  0 pages read this run, 0 could not be opened, AI ON"
+  "READ  1 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
