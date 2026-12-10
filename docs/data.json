@@ -5,7 +5,7 @@
    "title": "Research Scholarship of Research Initiation for the scientific area of Electrical, electronic and information engineering Scientific - IST/2026/BL225",
    "link": "https://euraxess.ec.europa.eu/jobs/486632",
    "country": "Europe",
-   "source": "EURAXESS (language education)",
+   "source": "EURAXESS (applied linguistics)",
    "fund": "Scholarship",
    "deadline": "",
    "first_seen": "2026-12-10"
@@ -14,7 +14,7 @@
    "title": "ADAPTMIF Doctoral Fellow (iDTC-MIF26-3-10)",
    "link": "https://euraxess.ec.europa.eu/jobs/486630",
    "country": "Europe",
-   "source": "EURAXESS (language education)",
+   "source": "EURAXESS (applied linguistics)",
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-10"
@@ -23,7 +23,7 @@
    "title": "ADAPTMIF Doctoral Fellow (iDTC-MIF26-3-07)",
    "link": "https://euraxess.ec.europa.eu/jobs/486627",
    "country": "Europe",
-   "source": "EURAXESS (language education)",
+   "source": "EURAXESS (applied linguistics)",
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-10"
@@ -32,7 +32,7 @@
    "title": "ADAPTMIF Doctoral Fellow (iDTC-MIF26-3-04)",
    "link": "https://euraxess.ec.europa.eu/jobs/486625",
    "country": "Europe",
-   "source": "EURAXESS (language education)",
+   "source": "EURAXESS (applied linguistics)",
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-10"
@@ -1569,11 +1569,65 @@
    "fund": "Scholarship",
    "deadline": "",
    "first_seen": "2026-11-16"
+  },
+  {
+   "title": "Résultats du concours d’accès au cycle doctoral du CEDoc LSHASE – Année universitaire 2026-2027",
+   "link": "https://www.umi.ac.ma/resultats-du-concours-dacces-au-cycle-doctoral-du-cedoc-lshase-annee-universitaire-2026-2027/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Résultats du concours d’accès au cycle doctoral – Année universitaire 2026-2027",
+   "link": "https://www.umi.ac.ma/%d8%a7%d9%84%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d8%a6%d9%8a%d8%a9-%d9%84%d9%85%d8%a8%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-%d8%aa%d9%88%d8%b8%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%b7-4/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "AVIS / Résultats du Concours du Cycle Doctoral FSM-UMI 2026-2027",
+   "link": "https://www.umi.ac.ma/avis-resultats-du-concours-du-cycle-doctoral-fsm-umi-2026-2027/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Centre d’Études Doctorales en Sciences Juridiques, Économiques, Sociales et de Gestion Calendrier du concours du cycle doctoral 2026-2027",
+   "link": "https://www.umi.ac.ma/centre-detudes-doctorales-en-sciences-juridiques-economiques-sociales-et-de-gestion-calendrier-du-concours-du-cycle-doctoral-2026-2027/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Journées d’Études Doctorales 2026 | CEDoc STSM",
+   "link": "https://www.umi.ac.ma/journees-detudes-doctorales-2026-cedoc-stsm/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Appel à candidature pour bourses de mobilité Erasmus+ (KA 171) à l’Université Degli Studi di Napoli Federico II Italie",
+   "link": "https://www.umi.ac.ma/appel-a-candidature-pour-bourses-de-mobilite-erasmus-ka-171-a-luniversite-degli-studi-di-napoli-federico-ii-italie/",
+   "country": "Morocco",
+   "source": "UMI (Moulay Ismail)",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-10"
   }
  ],
  "log": [
-  "FAIL  EURAXESS (applied linguistics): HTTPSConnectionPool(host='euraxess.ec.europa.eu', port=443): Read timed out. (read timeout=30)",
-  "OK    EURAXESS (language education): 4 matches (of 87 links)",
+  "OK    EURAXESS (applied linguistics): 4 matches (of 87 links)",
+  "OK    EURAXESS (language education): 0 matches (of 87 links)",
   "OK    EURAXESS (educational technology): 0 matches (of 87 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
@@ -1608,11 +1662,11 @@
   "OK    Univ. of Luxembourg jobs: 0 matches (of 0 links)",
   "OK    Study Australia scholarships: 11 matches (of 115 links)",
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
-  "FAIL  UMI (Moulay Ismail): HTTPSConnectionPool(host='www.umi.ac.ma', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.umi.ac.ma', port=443): Failed to establish a new connection: [Errno 113] No route to host\"))",
+  "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://euraxess.ec.europa.eu/jobs/486632: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/486632: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AIFAIL https://euraxess.ec.europa.eu/jobs/486630: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://euraxess.ec.europa.eu/jobs/486627: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/486627: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
   "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
