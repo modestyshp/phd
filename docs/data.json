@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
-  {
-   "title": "Call for applications for the award of a research fellowship for a Master’s degree holder enrolled in a non-degree course, within the deCYPher project - Ref BI0",
-   "link": "https://euraxess.ec.europa.eu/jobs/486231",
-   "country": "Europe",
-   "source": "EURAXESS (applied linguistics)",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-09"
-  },
   {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
@@ -146,13 +137,13 @@
    }
   },
   {
-   "title": "Scholarships programmes",
-   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
+   "title": "Scholarships for French students or students living in France",
+   "link": "https://www.campusfrance.org/en/node/2280",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-10"
   },
   {
    "title": "Organising your stay as a scholarship holder",
@@ -1572,15 +1563,15 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 1 matches (of 90 links)",
-  "OK    EURAXESS (language education): 0 matches (of 90 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 90 links)",
+  "OK    EURAXESS (applied linguistics): 0 matches (of 101 links)",
+  "OK    EURAXESS (language education): 0 matches (of 101 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 101 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 39 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
-  "FAIL  DAAD scholarship database: HTTPSConnectionPool(host='www2.daad.de', port=443): Max retries exceeded with url: /deutschland/stipendium/datenbank/en/21148-scholarship-database/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www2.daad.de', port=443) at 0x7a7c3970e4b0>, 'Connection to www2.daad.de timed out. (connect timeout=30)'))",
+  "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
   "OK    Campus France scholarships: 12 matches (of 152 links)",
   "OK    ABG offers: 0 matches (of 74 links)",
   "OK    Swiss Excellence Scholarships: 13 matches (of 23 links)",
@@ -1610,14 +1601,13 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://euraxess.ec.europa.eu/jobs/486231: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/pre-Doctorate-programme-Fran: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/FAQ-Doctorate-France-questio: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/post-doctorate-France: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/social-security-doctoral-stu: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/pre-Doctorate-programme-Fran: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/FAQ-Doctorate-France-questio: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/post-doctorate-France: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/social-security-doctoral-stu: rate limited (free quota used up for now)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
   "READ  3 pages read this run, 0 could not be opened, AI ON"
  ],
