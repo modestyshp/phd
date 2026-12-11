@@ -2,6 +2,15 @@
  "updated": "2026-12-11",
  "items": [
   {
+   "title": "Two PhD Candidates in Machine Learning for Trustworthy Distributed Decision-Making",
+   "link": "https://euraxess.ec.europa.eu/jobs/486902",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-11"
+  },
+  {
    "title": "PhD student in integrated energy systems for electrified transport",
    "link": "https://euraxess.ec.europa.eu/jobs/486690",
    "country": "Europe",
@@ -146,6 +155,33 @@
    }
   },
   {
+   "title": "Scholarships programmes",
+   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "Scholarships for French students or students living in France",
+   "link": "https://www.campusfrance.org/en/node/2280",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "title": "Organising your stay as a scholarship holder",
+   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-11"
+  },
+  {
    "title": "What is involved in a Doctorate in France? Discover",
    "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
    "country": "France",
@@ -176,6 +212,15 @@
     "ai": false,
     "retry": "2026-12-12"
    }
+  },
+  {
+   "title": "Pre-Doctorate programmes",
+   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-11"
   },
   {
    "title": "How to finance your Doctorat (PhD)",
@@ -1563,12 +1608,12 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 1 matches (of 92 links)",
-  "OK    EURAXESS (language education): 0 matches (of 92 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 92 links)",
+  "OK    EURAXESS (applied linguistics): 2 matches (of 93 links)",
+  "OK    EURAXESS (language education): 0 matches (of 93 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 93 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
-  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 40 links)",
+  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 41 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
@@ -1583,7 +1628,7 @@
   "OK    Jobbnorge: 0 matches (of 8 links)",
   "FAIL  PhDportal: 403 Client Error: Forbidden for url: https://www.phdportal.com/",
   "FAIL  ScholarshipDB: 403 Client Error: Forbidden for url: https://scholarshipdb.net/scholarships-in-Europe",
-  "OK    Stipendium Hungaricum: 2 matches (of 17 links)",
+  "OK    Stipendium Hungaricum: 2 matches (of 18 links)",
   "FAIL  EURAXESS Belgium: 403 Client Error: Forbidden for url: https://www.euraxess.be/jobs",
   "FAIL  EURAXESS Switzerland: 403 Client Error: Forbidden for url: https://www.euraxess.ch/jobs",
   "OK    HKPFS (RGC): 1 matches (of 5 links)",
@@ -1593,7 +1638,7 @@
   "FAIL  CSC / Campus China: 412 Client Error: Precondition Failed for url: https://www.campuschina.org/",
   "OK    Study in Korea (GKS): 5 matches (of 135 links)",
   "OK    Taiwan Scholarship: 6 matches (of 21 links)",
-  "OK    OeAD: 6 matches (of 329 links)",
+  "OK    OeAD: 6 matches (of 331 links)",
   "FAIL  AUF: 403 Client Error: Forbidden for url: https://www.auf.org/",
   "OK    FCT: 2 matches (of 54 links)",
   "OK    Univ. of Luxembourg jobs: 0 matches (of 0 links)",
@@ -1601,14 +1646,11 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/486902: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://euraxess.ec.europa.eu/jobs/486690: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/how-to-finance-Doctorate-Fra: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/FAQ-Doctorate-France-questio: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/post-doctorate-France: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  4 pages read this run, 0 could not be opened, AI ON"
+  "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
