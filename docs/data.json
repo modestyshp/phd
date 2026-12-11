@@ -2,15 +2,6 @@
  "updated": "2026-12-11",
  "items": [
   {
-   "title": "Post-Doctoral Researcher - Department of Economics",
-   "link": "https://euraxess.ec.europa.eu/jobs/487013",
-   "country": "Europe",
-   "source": "EURAXESS (applied linguistics)",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-11"
-  },
-  {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
    "country": "UK",
@@ -146,26 +137,8 @@
    }
   },
   {
-   "title": "Scholarships programmes",
-   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-11"
-  },
-  {
    "title": "Scholarships for French students or students living in France",
    "link": "https://www.campusfrance.org/en/node/2280",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Organising your stay as a scholarship holder",
-   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "Scholarship",
@@ -205,67 +178,38 @@
    }
   },
   {
-   "title": "Pre-Doctorate programmes",
-   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "How to finance your Doctorat (PhD)",
-   "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "title": "FAQ – Doing my Doctorate in France",
-   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "title": "Post-Doctorate Discover",
-   "link": "https://www.campusfrance.org/en/post-doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "Social Security for doctoral students and researchers Discover",
-   "link": "https://www.campusfrance.org/en/social-security-doctoral-students-researchers",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "Reception programmes and doctoral student associations",
-   "link": "https://www.campusfrance.org/en/reception-programmes-doctoral-student-associations",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-06"
-  },
-  {
    "title": "Research scholarships",
    "link": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships-at-a-glance#Research-scholarships",
    "country": "Switzerland",
    "source": "Swiss Excellence Scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16"
+   "first_seen": "2026-11-16",
+   "info": {
+    "deadline": "",
+    "requirements": "Complete CV; letter of motivation (max. 2 pages); research proposal on FCS/ESKAS form (max. 5 pages); letter of support from Swiss supervisor; short CV of Swiss supervisor (max. 2 pages); short CV of home university supervisor; email addresses of two professors for recommendation letters; copies of degree certificates and transcripts (with certified translations if not in English, French, Italian, or German); copy of passport; copy of residence permit/registration confirmation if residing in Switzerland",
+    "funding_details": "CHF 2,450 per month to cover basic living expenses for one person; maximum 12 months (minimum 6 months) for research fellowships; start date 1 September 2027",
+    "contact_email": "sgs@sbfi.admin.ch",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "Switzerland",
+    "institution": "Swiss cantonal universities, universities of applied sciences, ETHZ, EPFL, or ETH Domain research institutes",
+    "funding_type": "Scholarship",
+    "eligible_fields": "Any discipline / all academic fields",
+    "who_can_apply": "Highly qualified researchers born after 31 December 1991 with a Master's degree completed by 31 July 2027 (ETH Zurich: 30 June 2027) and a letter of support from a Swiss academic supervisor; must not have resided in Switzerland earlier than 1 August 2026",
+    "fit_elt_dt": "high",
+    "fit_reason": "The scholarship is open to postgraduate researchers in all academic disciplines, including education and applied linguistics.",
+    "how_to_apply": "Secure a letter of support from a Swiss supervisor and submit the online application form along with all required documents and referee contact details.",
+    "apply_link": "https://www.go.eskas.ch/BewerbungServlet?identifier=SBFI&kz_bew_pers=S&kz_bew_art=IN&aust_prog=CHECK&sprache=en&onlyEligibilityCheck=ELIG_CHECK_SUCCESS",
+    "apply_steps": [
+     "Find and contact a suitable academic supervisor in Switzerland to obtain a letter of support and their short CV.",
+     "Prepare the complete CV, letter of motivation, and research proposal on the FCS/ESKAS form.",
+     "Gather degree certificates, transcripts, translations, and passport copies.",
+     "Access the online application system to submit the documents and provide email addresses for two recommending professors."
+    ],
+    "summary": "Swiss Government Excellence Scholarships provide CHF 2,450 per month for postgraduate and doctoral research in any academic discipline at Swiss institutions.",
+    "v": 2
+   }
   },
   {
    "title": "Art scholarships",
@@ -312,15 +256,6 @@
     "summary": "The Swiss Government Excellence Scholarships provide CHF 2,450 per month for international researchers across all disciplines to undertake doctoral or research fellowship projects in Switzerland.",
     "v": 2
    }
-  },
-  {
-   "title": "E2-news: Scholarships as a career booster",
-   "link": "https://e2-news.ch/en/news/scholarships-as-a-career-booster",
-   "country": "Switzerland",
-   "source": "Swiss Excellence Scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-05"
   },
   {
    "title": "Research scholarships",
@@ -940,15 +875,6 @@
    }
   },
   {
-   "title": "Search for scholarships",
-   "link": "https://www.studyinjapan.go.jp/en/search-for-scholarships/tuition-reduction_search.php",
-   "country": "Japan",
-   "source": "MEXT / Study in Japan",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
    "title": "2026.10.16 MITSUI & CO. SCHOLARSHIP PROGRAM FOR INDIA in 2027",
    "link": "https://www.studyinjapan.go.jp/en/news/2610161600.html",
    "country": "Japan",
@@ -963,15 +889,6 @@
    "country": "Japan",
    "source": "MEXT / Study in Japan",
    "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "International scholarships",
-   "link": "https://www.educanada.ca/scholarships-bourses/index.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
    "deadline": "",
    "first_seen": "2026-12-05"
   },
@@ -1055,15 +972,6 @@
     "summary": "The SEED-2 program provides short-term study or research exchange scholarships of up to $12,700 in Canada for post-secondary students from ASEAN, Pacific Island Countries, and Mongolia.",
     "v": 2
    }
-  },
-  {
-   "title": "Canadian International Development Scholarships 2030",
-   "link": "https://www.educanada.ca/scholarships-bourses/non_can/bcdi2030.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-05"
   },
   {
    "title": "Organization of American States Academic Scholarships Program",
@@ -1604,7 +1512,7 @@
   "OK    EURAXESS (educational technology): 0 matches (of 91 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
-  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 41 links)",
+  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 42 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
@@ -1637,11 +1545,17 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://euraxess.ec.europa.eu/jobs/487013: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.studyinjapan.go.jp/en/news/2610161600.html: rate limited (free quota used up for now)",
+  "AIFAIL https://www.studyinjapan.go.jp/en/why/student-stories/ngozi.: rate limited (free quota used up for now)",
+  "AIFAIL https://www.educanada.ca/scholarships-bourses/search-scholar: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.educanada.ca/scholarships-bourses/non_can/instit: rate limited (free quota used up for now)",
+  "AIFAIL https://www.vliruos.be/get-funded/study-scholarships: rate limited (free quota used up for now)",
+  "AIFAIL https://nawa.gov.pl/en/recognition/recognition-for-academic-: rate limited (free quota used up for now)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  0 pages read this run, 0 could not be opened, AI ON"
+  "READ  14 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
