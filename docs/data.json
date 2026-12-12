@@ -200,13 +200,22 @@
    }
   },
   {
-   "title": "How to enrol in a Doctorate Discover",
-   "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
+   "title": "Scholarships programmes",
+   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
    "country": "France",
    "source": "Campus France scholarships",
-   "fund": "PhD job / position",
+   "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Organising your stay as a scholarship holder",
+   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-12"
   },
   {
    "title": "Doctoral Schools directory",
@@ -1723,11 +1732,13 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: rate limited (free quota used up for now)",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: rate limited (free quota used up for now)",
   "AIFAIL https://www.campusfrance.org/en/pre-Doctorate-programme-Fran: rate limited (free quota used up for now)",
   "AIFAIL https://www.campusfrance.org/en/how-to-finance-Doctorate-Fra: rate limited (free quota used up for now)",
+  "AIFAIL https://www.campusfrance.org/en/FAQ-Doctorate-France-questio: rate limited (free quota used up for now)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  4 pages read this run, 0 could not be opened, AI ON"
+  "READ  3 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
