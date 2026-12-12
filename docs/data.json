@@ -2,6 +2,69 @@
  "updated": "2026-12-12",
  "items": [
   {
+   "title": "PhD student MSCA in chemistry with specialization in battery materials degradation during ultra-fast charging",
+   "link": "https://euraxess.ec.europa.eu/jobs/487077",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job (paid)",
+   "deadline": "2027-01-11",
+   "first_seen": "2026-12-12",
+   "info": {
+    "deadline": "2027-01-11",
+    "requirements": "Very good oral and written proficiency in English",
+    "funding_details": "Full-time temporary employment (100%), starting date 2027-03-01 or as agreed; governed by the Higher Education Ordinance",
+    "contact_email": "Maria.Hahlin@kemi.uu.se",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "Sweden",
+    "institution": "Uppsala universitet",
+    "funding_type": "PhD job (paid)",
+    "eligible_fields": "Chemistry, Structural chemistry, Physics, Materials science",
+    "who_can_apply": "Applicants holding a second-cycle degree in chemistry, physics, or materials science, or at least 240 credits in higher education (including at least 60 at Master's level with a 15-credit independent project); must comply with the MSCA mobility rule (no more than 12 months in Sweden in the 36 months prior to recruitment)",
+    "fit_elt_dt": "low",
+    "fit_reason": "The project requires an advanced degree and expertise in chemistry, physics, or materials science, which does not align with ELT or educational technology.",
+    "how_to_apply": "Submit your application through the Varbi application link by 11 January 2027 referencing UFV-PA 2026/3487.",
+    "apply_link": "https://uu.varbi.com/en/what:job/jobID:989655/type:job/where:39/apply:1",
+    "apply_steps": [
+     "Procedure not described on this page, open the official page."
+    ],
+    "summary": "Uppsala University is offering a fully funded MSCA PhD position in chemistry focused on battery materials degradation during ultra-fast charging.",
+    "v": 2
+   }
+  },
+  {
+   "title": "PhD student MSCA in chemistry with specialization in battery chemomechanical degradation during ultra-fast charging",
+   "link": "https://euraxess.ec.europa.eu/jobs/487078",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job (paid)",
+   "deadline": "2027-01-11",
+   "first_seen": "2026-12-12",
+   "info": {
+    "deadline": "2027-01-11",
+    "requirements": "Second-cycle degree in chemistry, physics, or materials science; very good oral and written proficiency in English",
+    "funding_details": "Full-time (100%) temporary employment position funded via EU Horizon Europe - MSCA; starting date 2027-03-01 or as agreed; amount unknown",
+    "contact_email": "Leiting.Zhang@kemi.uu.se",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "Sweden",
+    "institution": "Uppsala universitet",
+    "funding_type": "PhD job (paid)",
+    "eligible_fields": "Chemistry, Structural chemistry, Physics, Materials science",
+    "who_can_apply": "Applicants who hold a second-cycle degree in chemistry, physics, or materials science (or completed at least 240 credits in higher education with at least 60 credits at Master’s level including a 15-credit independent project, or equivalent) and satisfy the MSCA-DN mobility rule (not residing/carrying out main activity in Sweden for more than 12 months in the past 36 months)",
+    "fit_elt_dt": "low",
+    "fit_reason": "The position is strictly in chemistry, physics, and materials science focusing on battery chemomechanical degradation, making an ELT and digital technology background ineligible.",
+    "how_to_apply": "Submit your application online via the Varbi portal by 11 January 2027 quoting reference UFV-PA 2026/3552.",
+    "apply_link": "https://uu.varbi.com/en/what:job/jobID:990788/type:job/where:39/apply:1",
+    "apply_steps": [
+     "Go to the application link",
+     "Submit your application by 11 January 2027 referencing UFV-PA 2026/3552"
+    ],
+    "summary": "Uppsala University is recruiting a full-time MSCA PhD student in chemistry to conduct research on battery chemomechanical degradation during ultra-fast charging.",
+    "v": 2
+   }
+  },
+  {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
    "country": "UK",
@@ -137,24 +200,6 @@
    }
   },
   {
-   "title": "Organising your stay as a scholarship holder",
-   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "What is involved in a Doctorate in France? Discover",
-   "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-10"
-  },
-  {
    "title": "How to enrol in a Doctorate Discover",
    "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
    "country": "France",
@@ -170,61 +215,12 @@
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Pre-Doctorate programmes",
-   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "How to finance your Doctorat (PhD)",
-   "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "FAQ – Doing my Doctorate in France",
-   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Post-Doctorate Discover",
-   "link": "https://www.campusfrance.org/en/post-doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Social Security for doctoral students and researchers Discover",
-   "link": "https://www.campusfrance.org/en/social-security-doctoral-students-researchers",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Reception programmes and doctoral student associations",
-   "link": "https://www.campusfrance.org/en/reception-programmes-doctoral-student-associations",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-11-16",
+   "info": {
+    "summary": "The script could not open this page. Open it and check.",
+    "ai": false,
+    "retry": "2026-12-19"
+   }
   },
   {
    "title": "Research scholarships",
@@ -305,15 +301,6 @@
     "summary": "The Swiss Government Excellence Scholarships provide CHF 2,450 per month for international researchers across all disciplines to undertake doctoral or research fellowship projects in Switzerland.",
     "v": 2
    }
-  },
-  {
-   "title": "E2-news: Scholarships as a career booster",
-   "link": "https://e2-news.ch/en/news/scholarships-as-a-career-booster",
-   "country": "Switzerland",
-   "source": "Swiss Excellence Scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-12"
   },
   {
    "title": "Research scholarships",
@@ -933,51 +920,6 @@
    }
   },
   {
-   "title": "Search for scholarships",
-   "link": "https://www.studyinjapan.go.jp/en/search-for-scholarships/tuition-reduction_search.php",
-   "country": "Japan",
-   "source": "MEXT / Study in Japan",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "2026.10.16 MITSUI & CO. SCHOLARSHIP PROGRAM FOR INDIA in 2027",
-   "link": "https://www.studyinjapan.go.jp/en/news/2610161600.html",
-   "country": "Japan",
-   "source": "MEXT / Study in Japan",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "Ngozi Nigeria Studying in Japan as a PhD Researcher Read full story",
-   "link": "https://www.studyinjapan.go.jp/en/why/student-stories/ngozi.html",
-   "country": "Japan",
-   "source": "MEXT / Study in Japan",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "International scholarships",
-   "link": "https://www.educanada.ca/scholarships-bourses/index.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Search for scholarships",
-   "link": "https://www.educanada.ca/scholarships-bourses/search-scholarships-rechercher-bourses.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
    "title": "Study in Canada Scholarships",
    "link": "https://www.educanada.ca/scholarships-bourses/can/institutions/study-in-canada-sep-etudes-au-canada-pct.aspx?lang=eng",
    "country": "Canada",
@@ -1065,7 +1007,26 @@
    "source": "EduCanada scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-11-27",
+   "info": {
+    "deadline": "",
+    "requirements": [],
+    "funding_details": "",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "Canada",
+    "institution": "Organization of American States",
+    "funding_type": "Scholarship",
+    "who_can_apply": "Graduate students from OAS member states",
+    "fit_elt_dt": "low",
+    "fit_reason": "Eligibility is restricted to students from OAS member states, excluding Moroccan students, and specific fields are not mentioned.",
+    "how_to_apply": "Send your application directly to the National Liaison Agency (ONE) designated in your country for the OAS program.",
+    "apply_steps": [
+     "Send your application directly to the National Liaison Agency (ONE) designated in your country for the OAS program."
+    ],
+    "summary": "The OAS Academic Scholarships Program offers scholarships for graduate study or research in Canada to students from participating OAS member states.",
+    "v": 2
+   }
   },
   {
    "title": "Scholarship Holders",
@@ -1213,15 +1174,6 @@
    "first_seen": "2026-11-16"
   },
   {
-   "title": "The Lukasiewicz Scholarship Programme",
-   "link": "https://nawa.gov.pl/en/students/foreign-students/the-ignacy-lukasiewicz-scholarship-programme",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-30"
-  },
-  {
    "title": "Students and doctoral students",
    "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/nabor-2023/studenci-i-doktoranci/call-for-proposals",
    "country": "Poland",
@@ -1233,15 +1185,6 @@
   {
    "title": "Students and doctoral students",
    "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2022/students-and-doctoral-students",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "title": "Students and doctoral students",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2021/students-and-doctoral-students/call-for-proposals",
    "country": "Poland",
    "source": "NAWA",
    "fund": "PhD job / position",
@@ -1321,15 +1264,6 @@
    "first_seen": "2026-11-30"
   },
   {
-   "title": "Scholarships Notice",
-   "link": "https://www.studyinkorea.go.kr/ko/notice/scholarshipsList.do?boardSort=3",
-   "country": "South Korea",
-   "source": "Study in Korea (GKS)",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-30"
-  },
-  {
    "title": "GKS Scholarship",
    "link": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1",
    "country": "South Korea",
@@ -1345,7 +1279,15 @@
    "source": "Taiwan Scholarship",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16"
+   "first_seen": "2026-11-16",
+   "info": {
+    "deadline": "",
+    "requirements": [],
+    "funding_details": "",
+    "ai": false,
+    "summary": "Page needs JavaScript, so it could not be read automatically. Open it and check.",
+    "retry": "2026-12-26"
+   }
   },
   {
    "title": "Scholarship Application Process",
@@ -1354,7 +1296,15 @@
    "source": "Taiwan Scholarship",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16"
+   "first_seen": "2026-11-16",
+   "info": {
+    "deadline": "",
+    "requirements": [],
+    "funding_details": "",
+    "ai": false,
+    "summary": "Page needs JavaScript, so it could not be read automatically. Open it and check.",
+    "retry": "2026-12-26"
+   }
   },
   {
    "title": "Links About Scholarships",
@@ -1363,7 +1313,15 @@
    "source": "Taiwan Scholarship",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16"
+   "first_seen": "2026-11-16",
+   "info": {
+    "deadline": "",
+    "requirements": [],
+    "funding_details": "",
+    "ai": false,
+    "summary": "Page needs JavaScript, so it could not be read automatically. Open it and check.",
+    "retry": "2026-12-26"
+   }
   },
   {
    "title": "Database: Grants & Scholarships",
@@ -1592,15 +1550,15 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 1 matches (of 91 links)",
-  "OK    EURAXESS (language education): 0 matches (of 91 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 91 links)",
+  "OK    EURAXESS (applied linguistics): 2 matches (of 86 links)",
+  "OK    EURAXESS (language education): 0 matches (of 86 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 86 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 42 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
-  "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+  "FAIL  DAAD scholarship database: HTTPSConnectionPool(host='www2.daad.de', port=443): Max retries exceeded with url: /deutschland/stipendium/datenbank/en/21148-scholarship-database/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www2.daad.de', port=443) at 0x77a4fb538bc0>, 'Connection to www2.daad.de timed out. (connect timeout=30)'))",
   "OK    Campus France scholarships: 12 matches (of 152 links)",
   "OK    ABG offers: 0 matches (of 74 links)",
   "OK    Swiss Excellence Scholarships: 13 matches (of 23 links)",
@@ -1630,11 +1588,19 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "READFAIL https://doctorat.campusfrance.org/phd/dschools/main: 403 Client Error: Forbidden for url: https://doctorat.campusfrance.org",
+  "AIFAIL https://www.educanada.ca/scholarships-bourses/non_can/bcdi20: rate limited (free quota used up for now)",
+  "AIFAIL https://www.vliruos.be/get-funded/study-scholarships: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://nawa.gov.pl/en/recognition/recognition-for-academic-: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://nawa.gov.pl/en/the-polish-language/programme-for-stu: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://nawa.gov.pl/en/the-polish-language/programme-for-stu: rate limited (free quota used up for now)",
+  "AIFAIL https://www.studyinkorea.go.kr/ko/why/diverseGovSpprt.do: rate limited (free quota used up for now)",
+  "AIFAIL https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gk: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://grants.at/en/: rate limited (free quota used up for now)",
+  "AIFAIL https://grants.at/en/?=NDI2NzFfMF8w: rate limited (free quota used up for now)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  3 pages read this run, 0 could not be opened, AI ON"
+  "READ  25 pages read this run, 1 could not be opened, AI ON"
  ],
  "programmes": [
   {
