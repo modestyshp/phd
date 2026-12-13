@@ -2,6 +2,15 @@
  "updated": "2026-12-13",
  "items": [
   {
+   "title": "Postdoctoral scholarship (2 years) within Computer-Aided Cryptographic Design and Analysis.",
+   "link": "https://euraxess.ec.europa.eu/jobs/487206",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
    "country": "UK",
@@ -137,8 +146,44 @@
    }
   },
   {
+   "title": "Scholarships programmes",
+   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Scholarships for French students or students living in France",
+   "link": "https://www.campusfrance.org/en/node/2280",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Organising your stay as a scholarship holder",
+   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
    "title": "What is involved in a Doctorate in France? Discover",
    "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "How to enrol in a Doctorate Discover",
+   "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
@@ -160,6 +205,33 @@
    }
   },
   {
+   "title": "Pre-Doctorate programmes",
+   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "How to finance your Doctorat (PhD)",
+   "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "FAQ – Doing my Doctorate in France",
+   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
    "title": "Post-Doctorate Discover",
    "link": "https://www.campusfrance.org/en/post-doctorate-France",
    "country": "France",
@@ -176,6 +248,15 @@
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Reception programmes and doctoral student associations",
+   "link": "https://www.campusfrance.org/en/reception-programmes-doctoral-student-associations",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-13"
   },
   {
    "title": "Research scholarships",
@@ -256,6 +337,15 @@
     "summary": "The Swiss Government Excellence Scholarships provide CHF 2,450 per month for international researchers across all disciplines to undertake doctoral or research fellowship projects in Switzerland.",
     "v": 2
    }
+  },
+  {
+   "title": "E2-news: Scholarships as a career booster",
+   "link": "https://e2-news.ch/en/news/scholarships-as-a-career-booster",
+   "country": "Switzerland",
+   "source": "Swiss Excellence Scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
   },
   {
    "title": "Research scholarships",
@@ -884,6 +974,42 @@
    "first_seen": "2026-12-12"
   },
   {
+   "title": "2026.10.16 MITSUI & CO. SCHOLARSHIP PROGRAM FOR INDIA in 2027",
+   "link": "https://www.studyinjapan.go.jp/en/news/2610161600.html",
+   "country": "Japan",
+   "source": "MEXT / Study in Japan",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Ngozi Nigeria Studying in Japan as a PhD Researcher Read full story",
+   "link": "https://www.studyinjapan.go.jp/en/why/student-stories/ngozi.html",
+   "country": "Japan",
+   "source": "MEXT / Study in Japan",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "International scholarships",
+   "link": "https://www.educanada.ca/scholarships-bourses/index.aspx?lang=eng",
+   "country": "Canada",
+   "source": "EduCanada scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Search for scholarships",
+   "link": "https://www.educanada.ca/scholarships-bourses/search-scholarships-rechercher-bourses.aspx?lang=eng",
+   "country": "Canada",
+   "source": "EduCanada scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
    "title": "Study in Canada Scholarships",
    "link": "https://www.educanada.ca/scholarships-bourses/can/institutions/study-in-canada-sep-etudes-au-canada-pct.aspx?lang=eng",
    "country": "Canada",
@@ -954,6 +1080,15 @@
     "summary": "The SEED-2 program provides short-term study or research exchange scholarships of up to $12,700 in Canada for post-secondary students from ASEAN, Pacific Island Countries, and Mongolia.",
     "v": 2
    }
+  },
+  {
+   "title": "Canadian International Development Scholarships 2030",
+   "link": "https://www.educanada.ca/scholarships-bourses/non_can/bcdi2030.aspx?lang=eng",
+   "country": "Canada",
+   "source": "EduCanada scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
   },
   {
    "title": "Organization of American States Academic Scholarships Program",
@@ -1039,6 +1174,24 @@
    }
   },
   {
+   "title": "/get-funded/study-scholarships",
+   "link": "https://www.vliruos.be/get-funded/study-scholarships",
+   "country": "Belgium",
+   "source": "VLIR-UOS",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Applying for admission to doctoral schools",
+   "link": "https://nawa.gov.pl/en/recognition/recognition-for-academic-purposes/applying-for-admission-to-doctoral-studies",
+   "country": "Poland",
+   "source": "NAWA",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
    "title": "Promotional and informational materials",
    "link": "https://nawa.gov.pl/en/scientists/the-bekker-programme/promotional-and-informational-materials",
    "country": "Poland",
@@ -1111,6 +1264,42 @@
    "first_seen": "2026-11-16"
   },
   {
+   "title": "The Lukasiewicz Scholarship Programme",
+   "link": "https://nawa.gov.pl/en/students/foreign-students/the-ignacy-lukasiewicz-scholarship-programme",
+   "country": "Poland",
+   "source": "NAWA",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Students and doctoral students",
+   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/nabor-2023/studenci-i-doktoranci/call-for-proposals",
+   "country": "Poland",
+   "source": "NAWA",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Students and doctoral students",
+   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2022/students-and-doctoral-students",
+   "country": "Poland",
+   "source": "NAWA",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Students and doctoral students",
+   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2021/students-and-doctoral-students/call-for-proposals",
+   "country": "Poland",
+   "source": "NAWA",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
    "title": "Promotional and informational materials",
    "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2020/promotional-and-informational-materials",
    "country": "Poland",
@@ -1174,41 +1363,22 @@
    "first_seen": "2026-11-16"
   },
   {
-   "title": "Scholarship Application for Students",
-   "link": "https://studyinchina.csc.edu.cn/#/login",
-   "country": "China",
-   "source": "CSC / Campus China",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-13",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-12-20"
-   }
-  },
-  {
-   "title": "School Scholarships",
-   "link": "https://www.campuschina.org/scholarships/index.html?k=School%20Scholarships",
-   "country": "China",
-   "source": "CSC / Campus China",
+   "title": "Various Scholarship Opportunities",
+   "link": "https://www.studyinkorea.go.kr/ko/why/diverseGovSpprt.do",
+   "country": "South Korea",
+   "source": "Study in Korea (GKS)",
    "fund": "Scholarship",
    "deadline": "",
    "first_seen": "2026-12-13"
   },
   {
-   "title": "Scholarship Application for Students",
-   "link": "http://studyinchina.csc.edu.cn",
-   "country": "China",
-   "source": "CSC / Campus China",
+   "title": "Scholarships Notice",
+   "link": "https://www.studyinkorea.go.kr/ko/notice/scholarshipsList.do?boardSort=3",
+   "country": "South Korea",
+   "source": "Study in Korea (GKS)",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-12-13",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-12-20"
-   }
+   "first_seen": "2026-12-13"
   },
   {
    "title": "GKS Scholarship",
@@ -1293,6 +1463,15 @@
    }
   },
   {
+   "title": "Database: Grants & Scholarships",
+   "link": "https://grants.at/en/",
+   "country": "Austria",
+   "source": "OeAD",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
    "title": "Doctoral Grant for the European University Institute (EUI)",
    "link": "https://grants.at/en/?=NDI2NzFfMF8w",
    "country": "Austria",
@@ -1300,6 +1479,42 @@
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-11-30"
+  },
+  {
+   "title": "OeAD Scholarship Programmes and Further Grants for Academic Stays in Austria 2027/2028",
+   "link": "https://oead.at/en/news/article/2026/09/oead-scholarship-programmes-and-further-grants-to-austria-for-2027-28",
+   "country": "Austria",
+   "source": "OeAD",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Scholarships and funding programmes from A to Z",
+   "link": "https://oead.at/en/the-oead/our-programmes-from-a-to-z",
+   "country": "Austria",
+   "source": "OeAD",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Overview: grants and scholarships",
+   "link": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships",
+   "country": "Austria",
+   "source": "OeAD",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Press photos Jakob Calice, PhD",
+   "link": "https://presse.oead.at/en/press-photos/press-photos-jakob-calice-phd",
+   "country": "Austria",
+   "source": "OeAD",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-13"
   },
   {
    "title": "Oct 2026 Jan. 2027 Studentship Fulbright Research Fellowship with support from FCT – Fulbright Portugal Other Calls",
@@ -1548,7 +1763,7 @@
   "OK    Fulbright Foreign Student: 0 matches (of 30 links)",
   "OK    VLIR-UOS: 1 matches (of 49 links)",
   "OK    NAWA: 20 matches (of 946 links)",
-  "OK    CSC / Campus China: 9 matches (of 38 links)",
+  "FAIL  CSC / Campus China: 412 Client Error: Precondition Failed for url: https://www.campuschina.org/",
   "OK    Study in Korea (GKS): 5 matches (of 135 links)",
   "OK    Taiwan Scholarship: 6 matches (of 21 links)",
   "OK    OeAD: 6 matches (of 331 links)",
@@ -1559,21 +1774,11 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: rate limited (free quota used up for now)",
-  "AIFAIL https://www.campusfrance.org/en/post-doctorate-France: rate limited (free quota used up for now)",
-  "AIFAIL https://www.campusfrance.org/en/social-security-doctoral-stu: rate limited (free quota used up for now)",
-  "AIFAIL https://www.studyinjapan.go.jp/en/search-for-scholarships/tu: rate limited (free quota used up for now)",
-  "READFAIL https://studyinchina.csc.edu.cn/#/login: 412 Client Error: Precondition Failed for url: https://studyinchina.cs",
-  "AIFAIL https://www.campuschina.org/scholarships/index.html?k=School: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "READFAIL http://studyinchina.csc.edu.cn: 412 Client Error: Precondition Failed for url: https://studyinchina.cs",
-  "AIFAIL https://grants.at/en/?=NDI2NzFfMF8w: rate limited (free quota used up for now)",
-  "AIFAIL https://www.fulbright.pt/bolsas/bolsa-fulbright-para-doutora: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "READFAIL https://www.dfat.gov.au/people-to-people/australia-awards: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out.",
-  "READFAIL https://www.dfat.gov.au/people-to-people/australia-awards/australia-as: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out.",
-  "AIFAIL https://www.quadfellowship.org/: rate limited (free quota used up for now)",
-  "AIFAIL https://studynt.nt.gov.au/scholarships/study-in-australias-n: rate limited (free quota used up for now)",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/487206: rate limited (free quota used up for now)",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: rate limited (free quota used up for now)",
+  "AIFAIL https://www.campusfrance.org/en/node/2280: rate limited (free quota used up for now)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  36 pages read this run, 4 could not be opened, AI ON"
+  "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
