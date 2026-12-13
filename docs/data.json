@@ -1,69 +1,6 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
-  {
-   "title": "PhD student MSCA in chemistry with specialization in battery materials degradation during ultra-fast charging",
-   "link": "https://euraxess.ec.europa.eu/jobs/487077",
-   "country": "Europe",
-   "source": "EURAXESS (applied linguistics)",
-   "fund": "PhD job (paid)",
-   "deadline": "2027-01-11",
-   "first_seen": "2026-12-12",
-   "info": {
-    "deadline": "2027-01-11",
-    "requirements": "Very good oral and written proficiency in English",
-    "funding_details": "Full-time temporary employment (100%), starting date 2027-03-01 or as agreed; governed by the Higher Education Ordinance",
-    "contact_email": "Maria.Hahlin@kemi.uu.se",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Sweden",
-    "institution": "Uppsala universitet",
-    "funding_type": "PhD job (paid)",
-    "eligible_fields": "Chemistry, Structural chemistry, Physics, Materials science",
-    "who_can_apply": "Applicants holding a second-cycle degree in chemistry, physics, or materials science, or at least 240 credits in higher education (including at least 60 at Master's level with a 15-credit independent project); must comply with the MSCA mobility rule (no more than 12 months in Sweden in the 36 months prior to recruitment)",
-    "fit_elt_dt": "low",
-    "fit_reason": "The project requires an advanced degree and expertise in chemistry, physics, or materials science, which does not align with ELT or educational technology.",
-    "how_to_apply": "Submit your application through the Varbi application link by 11 January 2027 referencing UFV-PA 2026/3487.",
-    "apply_link": "https://uu.varbi.com/en/what:job/jobID:989655/type:job/where:39/apply:1",
-    "apply_steps": [
-     "Procedure not described on this page, open the official page."
-    ],
-    "summary": "Uppsala University is offering a fully funded MSCA PhD position in chemistry focused on battery materials degradation during ultra-fast charging.",
-    "v": 2
-   }
-  },
-  {
-   "title": "PhD student MSCA in chemistry with specialization in battery chemomechanical degradation during ultra-fast charging",
-   "link": "https://euraxess.ec.europa.eu/jobs/487078",
-   "country": "Europe",
-   "source": "EURAXESS (applied linguistics)",
-   "fund": "PhD job (paid)",
-   "deadline": "2027-01-11",
-   "first_seen": "2026-12-12",
-   "info": {
-    "deadline": "2027-01-11",
-    "requirements": "Second-cycle degree in chemistry, physics, or materials science; very good oral and written proficiency in English",
-    "funding_details": "Full-time (100%) temporary employment position funded via EU Horizon Europe - MSCA; starting date 2027-03-01 or as agreed; amount unknown",
-    "contact_email": "Leiting.Zhang@kemi.uu.se",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Sweden",
-    "institution": "Uppsala universitet",
-    "funding_type": "PhD job (paid)",
-    "eligible_fields": "Chemistry, Structural chemistry, Physics, Materials science",
-    "who_can_apply": "Applicants who hold a second-cycle degree in chemistry, physics, or materials science (or completed at least 240 credits in higher education with at least 60 credits at Master’s level including a 15-credit independent project, or equivalent) and satisfy the MSCA-DN mobility rule (not residing/carrying out main activity in Sweden for more than 12 months in the past 36 months)",
-    "fit_elt_dt": "low",
-    "fit_reason": "The position is strictly in chemistry, physics, and materials science focusing on battery chemomechanical degradation, making an ELT and digital technology background ineligible.",
-    "how_to_apply": "Submit your application online via the Varbi portal by 11 January 2027 quoting reference UFV-PA 2026/3552.",
-    "apply_link": "https://uu.varbi.com/en/what:job/jobID:990788/type:job/where:39/apply:1",
-    "apply_steps": [
-     "Go to the application link",
-     "Submit your application by 11 January 2027 referencing UFV-PA 2026/3552"
-    ],
-    "summary": "Uppsala University is recruiting a full-time MSCA PhD student in chemistry to conduct research on battery chemomechanical degradation during ultra-fast charging.",
-    "v": 2
-   }
-  },
   {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
@@ -200,22 +137,13 @@
    }
   },
   {
-   "title": "Scholarships programmes",
-   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
+   "title": "What is involved in a Doctorate in France? Discover",
+   "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
    "country": "France",
    "source": "Campus France scholarships",
-   "fund": "Scholarship",
+   "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Organising your stay as a scholarship holder",
-   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-13"
   },
   {
    "title": "Doctoral Schools directory",
@@ -232,33 +160,6 @@
    }
   },
   {
-   "title": "Pre-Doctorate programmes",
-   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "How to finance your Doctorat (PhD)",
-   "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "FAQ – Doing my Doctorate in France",
-   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
    "title": "Post-Doctorate Discover",
    "link": "https://www.campusfrance.org/en/post-doctorate-France",
    "country": "France",
@@ -270,15 +171,6 @@
   {
    "title": "Social Security for doctoral students and researchers Discover",
    "link": "https://www.campusfrance.org/en/social-security-doctoral-students-researchers",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Reception programmes and doctoral student associations",
-   "link": "https://www.campusfrance.org/en/reception-programmes-doctoral-student-associations",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
@@ -364,15 +256,6 @@
     "summary": "The Swiss Government Excellence Scholarships provide CHF 2,450 per month for international researchers across all disciplines to undertake doctoral or research fellowship projects in Switzerland.",
     "v": 2
    }
-  },
-  {
-   "title": "E2-news: Scholarships as a career booster",
-   "link": "https://e2-news.ch/en/news/scholarships-as-a-career-booster",
-   "country": "Switzerland",
-   "source": "Swiss Excellence Scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-12"
   },
   {
    "title": "Research scholarships",
@@ -1001,42 +884,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "title": "2026.10.16 MITSUI & CO. SCHOLARSHIP PROGRAM FOR INDIA in 2027",
-   "link": "https://www.studyinjapan.go.jp/en/news/2610161600.html",
-   "country": "Japan",
-   "source": "MEXT / Study in Japan",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Ngozi Nigeria Studying in Japan as a PhD Researcher Read full story",
-   "link": "https://www.studyinjapan.go.jp/en/why/student-stories/ngozi.html",
-   "country": "Japan",
-   "source": "MEXT / Study in Japan",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "International scholarships",
-   "link": "https://www.educanada.ca/scholarships-bourses/index.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Search for scholarships",
-   "link": "https://www.educanada.ca/scholarships-bourses/search-scholarships-rechercher-bourses.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
    "title": "Study in Canada Scholarships",
    "link": "https://www.educanada.ca/scholarships-bourses/can/institutions/study-in-canada-sep-etudes-au-canada-pct.aspx?lang=eng",
    "country": "Canada",
@@ -1107,15 +954,6 @@
     "summary": "The SEED-2 program provides short-term study or research exchange scholarships of up to $12,700 in Canada for post-secondary students from ASEAN, Pacific Island Countries, and Mongolia.",
     "v": 2
    }
-  },
-  {
-   "title": "Canadian International Development Scholarships 2030",
-   "link": "https://www.educanada.ca/scholarships-bourses/non_can/bcdi2030.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-12"
   },
   {
    "title": "Organization of American States Academic Scholarships Program",
@@ -1201,24 +1039,6 @@
    }
   },
   {
-   "title": "/get-funded/study-scholarships",
-   "link": "https://www.vliruos.be/get-funded/study-scholarships",
-   "country": "Belgium",
-   "source": "VLIR-UOS",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "Applying for admission to doctoral schools",
-   "link": "https://nawa.gov.pl/en/recognition/recognition-for-academic-purposes/applying-for-admission-to-doctoral-studies",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-05"
-  },
-  {
    "title": "Promotional and informational materials",
    "link": "https://nawa.gov.pl/en/scientists/the-bekker-programme/promotional-and-informational-materials",
    "country": "Poland",
@@ -1291,42 +1111,6 @@
    "first_seen": "2026-11-16"
   },
   {
-   "title": "The Lukasiewicz Scholarship Programme",
-   "link": "https://nawa.gov.pl/en/students/foreign-students/the-ignacy-lukasiewicz-scholarship-programme",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Students and doctoral students",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/nabor-2023/studenci-i-doktoranci/call-for-proposals",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "title": "Students and doctoral students",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2022/students-and-doctoral-students",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "title": "Students and doctoral students",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2021/students-and-doctoral-students/call-for-proposals",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-12"
-  },
-  {
    "title": "Promotional and informational materials",
    "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2020/promotional-and-informational-materials",
    "country": "Poland",
@@ -1390,22 +1174,41 @@
    "first_seen": "2026-11-16"
   },
   {
-   "title": "Various Scholarship Opportunities",
-   "link": "https://www.studyinkorea.go.kr/ko/why/diverseGovSpprt.do",
-   "country": "South Korea",
-   "source": "Study in Korea (GKS)",
+   "title": "Scholarship Application for Students",
+   "link": "https://studyinchina.csc.edu.cn/#/login",
+   "country": "China",
+   "source": "CSC / Campus China",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-30"
+   "first_seen": "2026-12-13",
+   "info": {
+    "summary": "The script could not open this page. Open it and check.",
+    "ai": false,
+    "retry": "2026-12-20"
+   }
   },
   {
-   "title": "Scholarships Notice",
-   "link": "https://www.studyinkorea.go.kr/ko/notice/scholarshipsList.do?boardSort=3",
-   "country": "South Korea",
-   "source": "Study in Korea (GKS)",
+   "title": "School Scholarships",
+   "link": "https://www.campuschina.org/scholarships/index.html?k=School%20Scholarships",
+   "country": "China",
+   "source": "CSC / Campus China",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Scholarship Application for Students",
+   "link": "http://studyinchina.csc.edu.cn",
+   "country": "China",
+   "source": "CSC / Campus China",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-13",
+   "info": {
+    "summary": "The script could not open this page. Open it and check.",
+    "ai": false,
+    "retry": "2026-12-20"
+   }
   },
   {
    "title": "GKS Scholarship",
@@ -1414,7 +1217,29 @@
    "source": "Study in Korea (GKS)",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-30"
+   "first_seen": "2026-11-30",
+   "info": {
+    "deadline": "",
+    "requirements": [],
+    "funding_details": "Covers airfare, Korean language training fees, tuition, and monthly allowances for 1 year of Korean language training plus 3 years of doctoral degree studies.",
+    "contact_email": "gksniied@korea.kr",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "South Korea",
+    "institution": "Over 80 GKS Universities nationwide",
+    "funding_type": "Scholarship",
+    "eligible_fields": "Various fields, such as humanities, social studies, natural sciences, and arts and physical education, etc.",
+    "who_can_apply": "Outstanding international students from around the world.",
+    "fit_elt_dt": "high",
+    "fit_reason": "The scholarship covers various fields including humanities and social studies across dozens of participating universities.",
+    "how_to_apply": "Apply through Korean embassies and consulates in your country of residence (Embassy Track) or via the online application portal.",
+    "apply_link": "https://www.studyinkorea.go.kr/ko/receipt/OnlineReceipt11.do",
+    "apply_steps": [
+     "Procedure not described on this page, open the official page."
+    ],
+    "summary": "The Global Korea Scholarship (GKS) covers airfare, language training, tuition, and living allowances for international students pursuing doctoral studies in South Korea.",
+    "v": 2
+   }
   },
   {
    "title": "Scholarship Guidelines",
@@ -1468,53 +1293,8 @@
    }
   },
   {
-   "title": "Database: Grants & Scholarships",
-   "link": "https://grants.at/en/",
-   "country": "Austria",
-   "source": "OeAD",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-01"
-  },
-  {
    "title": "Doctoral Grant for the European University Institute (EUI)",
    "link": "https://grants.at/en/?=NDI2NzFfMF8w",
-   "country": "Austria",
-   "source": "OeAD",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "title": "OeAD Scholarship Programmes and Further Grants for Academic Stays in Austria 2027/2028",
-   "link": "https://oead.at/en/news/article/2026/09/oead-scholarship-programmes-and-further-grants-to-austria-for-2027-28",
-   "country": "Austria",
-   "source": "OeAD",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "title": "Scholarships and funding programmes from A to Z",
-   "link": "https://oead.at/en/the-oead/our-programmes-from-a-to-z",
-   "country": "Austria",
-   "source": "OeAD",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "title": "Overview: grants and scholarships",
-   "link": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships",
-   "country": "Austria",
-   "source": "OeAD",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "title": "Press photos Jakob Calice, PhD",
-   "link": "https://presse.oead.at/en/press-photos/press-photos-jakob-calice-phd",
    "country": "Austria",
    "source": "OeAD",
    "fund": "PhD job / position",
@@ -1527,8 +1307,45 @@
    "country": "Portugal",
    "source": "FCT",
    "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-18"
+   "deadline": "2027-01-15",
+   "first_seen": "2026-11-18",
+   "info": {
+    "deadline": "2027-01-15",
+    "requirements": [
+     "Good knowledge of English",
+     "Completed application form in English",
+     "Two letters of recommendation (Letters of Reference)",
+     "Letter of acceptance from the US host institution (Affiliation Letter)",
+     "Proof of project agreement from the candidate's PhD academic supervisor",
+     "Diplomas of each academic degree obtained with candidate-translated English versions",
+     "Diploma Supplement or Transcript of Records for each degree obtained with English translations",
+     "Updated CV",
+     "Fulbright Regulations signed and initialed by the applicant",
+     "Express authorization for data sharing between Fulbright and FCT",
+     "Completed budget form"
+    ],
+    "funding_details": "Duration of 4 to 9 consecutive months; covers supplemental health and accident insurance (ASPE), J-1 visa document issuance and visa fee exemption, pre-departure orientation, monitoring during stay in the US, and opportunities to participate in cultural and scientific seminars, in addition to the monthly stipend already provided by FCT",
+    "contact_email": "program@fulbright.pt",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "Portugal",
+    "institution": "Fulbright Portugal / Fundação para a Ciência e a Tecnologia, I.P. (FCT)",
+    "funding_type": "Scholarship",
+    "eligible_fields": "All fields (research activities cannot involve direct contact with clinical patients)",
+    "who_can_apply": "Must hold an FCT-funded PhD scholarship; must have Portuguese nationality; cannot hold dual Portuguese-US nationality, a US green card, or a valid US visa between the application and the stay; cannot have previously received a Fulbright grant or resided in the US for 5 or more years in the 6 years prior to the call; preference for students enrolled in Portuguese higher education institutions",
+    "fit_elt_dt": "low",
+    "fit_reason": "The scholarship is strictly reserved for Portuguese citizens who already hold an FCT-funded doctoral scholarship, excluding Moroccan applicants.",
+    "how_to_apply": "Complete and submit the online application form in English via the online portal by 23:59 (Lisbon time) on January 15, 2027.",
+    "apply_link": "https://apply.iie.org/ffsp2027",
+    "apply_steps": [
+     "Obtain an Affiliation Letter from a host institution in the US and proof of project agreement from your PhD supervisor.",
+     "Access the online application form at https://apply.iie.org/ffsp2027.",
+     "Complete the application form in English and upload all required documents, including degree diplomas, transcripts, English translations, CV, two reference letters, signed Fulbright regulations, FCT data-sharing authorization, and the completed budget.",
+     "Submit the completed application online before 23:59 (Lisbon time) on January 15, 2027."
+    ],
+    "summary": "Fulbright Portugal and FCT offer 4 to 9 months of research fellowship funding in the US for Portuguese doctoral students holding an active FCT scholarship.",
+    "v": 2
+   }
   },
   {
    "title": "Oct 2026 Jan. 2027 Studentship Fulbright Ph.D. Fellowship with Support from FCT – Fulbright Portugal Other Calls",
@@ -1546,7 +1363,12 @@
    "source": "Study Australia scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16"
+   "first_seen": "2026-11-16",
+   "info": {
+    "summary": "The script could not open this page. Open it and check.",
+    "ai": false,
+    "retry": "2026-12-20"
+   }
   },
   {
    "title": "Australia for ASEAN scholarships",
@@ -1555,7 +1377,12 @@
    "source": "Study Australia scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16"
+   "first_seen": "2026-11-16",
+   "info": {
+    "summary": "The script could not open this page. Open it and check.",
+    "ai": false,
+    "retry": "2026-12-20"
+   }
   },
   {
    "title": "The Quad Fellowship",
@@ -1694,9 +1521,9 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 2 matches (of 86 links)",
-  "OK    EURAXESS (language education): 0 matches (of 86 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 86 links)",
+  "OK    EURAXESS (applied linguistics): 1 matches (of 94 links)",
+  "OK    EURAXESS (language education): 0 matches (of 94 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 94 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 42 links)",
@@ -1721,7 +1548,7 @@
   "OK    Fulbright Foreign Student: 0 matches (of 30 links)",
   "OK    VLIR-UOS: 1 matches (of 49 links)",
   "OK    NAWA: 20 matches (of 946 links)",
-  "FAIL  CSC / Campus China: 412 Client Error: Precondition Failed for url: https://www.campuschina.org/",
+  "OK    CSC / Campus China: 9 matches (of 38 links)",
   "OK    Study in Korea (GKS): 5 matches (of 135 links)",
   "OK    Taiwan Scholarship: 6 matches (of 21 links)",
   "OK    OeAD: 6 matches (of 331 links)",
@@ -1732,13 +1559,21 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: rate limited (free quota used up for now)",
-  "AIFAIL https://www.campusfrance.org/en/pre-Doctorate-programme-Fran: rate limited (free quota used up for now)",
-  "AIFAIL https://www.campusfrance.org/en/how-to-finance-Doctorate-Fra: rate limited (free quota used up for now)",
-  "AIFAIL https://www.campusfrance.org/en/FAQ-Doctorate-France-questio: rate limited (free quota used up for now)",
+  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: rate limited (free quota used up for now)",
+  "AIFAIL https://www.campusfrance.org/en/post-doctorate-France: rate limited (free quota used up for now)",
+  "AIFAIL https://www.campusfrance.org/en/social-security-doctoral-stu: rate limited (free quota used up for now)",
+  "AIFAIL https://www.studyinjapan.go.jp/en/search-for-scholarships/tu: rate limited (free quota used up for now)",
+  "READFAIL https://studyinchina.csc.edu.cn/#/login: 412 Client Error: Precondition Failed for url: https://studyinchina.cs",
+  "AIFAIL https://www.campuschina.org/scholarships/index.html?k=School: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "READFAIL http://studyinchina.csc.edu.cn: 412 Client Error: Precondition Failed for url: https://studyinchina.cs",
+  "AIFAIL https://grants.at/en/?=NDI2NzFfMF8w: rate limited (free quota used up for now)",
+  "AIFAIL https://www.fulbright.pt/bolsas/bolsa-fulbright-para-doutora: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "READFAIL https://www.dfat.gov.au/people-to-people/australia-awards: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out.",
+  "READFAIL https://www.dfat.gov.au/people-to-people/australia-awards/australia-as: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out.",
+  "AIFAIL https://www.quadfellowship.org/: rate limited (free quota used up for now)",
+  "AIFAIL https://studynt.nt.gov.au/scholarships/study-in-australias-n: rate limited (free quota used up for now)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  3 pages read this run, 0 could not be opened, AI ON"
+  "READ  36 pages read this run, 4 could not be opened, AI ON"
  ],
  "programmes": [
   {
