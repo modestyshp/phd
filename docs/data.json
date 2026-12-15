@@ -1,37 +1,6 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
-  {
-   "title": "Project Assistant (PhD, Prae-Doc) | Biomedical Electronics",
-   "link": "https://euraxess.ec.europa.eu/jobs/487359",
-   "country": "Europe",
-   "source": "EURAXESS (applied linguistics)",
-   "fund": "PhD job (paid)",
-   "deadline": "2027-01-31",
-   "first_seen": "2026-12-14",
-   "info": {
-    "deadline": "2027-01-31",
-    "requirements": "Single PDF file (max. 10MB) containing CV, motivation letter, and academic certificates; excellent command of English (German favorable)",
-    "funding_details": "Minimum gross salary of EUR 2,832.10/month (14 times/year) for 30 hours/week; duration of 36 months with the possibility of extension up to 4 years",
-    "contact_email": "paul.werginz@tuwien.ac.at",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Austria",
-    "institution": "TU Wien",
-    "funding_type": "PhD job (paid)",
-    "eligible_fields": "Biomedical Engineering, neural simulation, electrophysiology, or related fields",
-    "who_can_apply": "Holders of a Master's degree in a relevant field such as Biomedical Engineering with Python programming and neural simulation/electrophysiology experience",
-    "fit_elt_dt": "low",
-    "fit_reason": "The role requires advanced expertise in biomedical engineering, neural simulation, and electrophysiology, which does not align with an ELT and digital technology in education degree.",
-    "how_to_apply": "Submit your application as a single PDF file containing your CV, motivation letter, and academic certificates via email to paul.werginz@tuwien.ac.at.",
-    "apply_steps": [
-     "Prepare your application documents (CV, motivation letter, and academic certificates) merged into a single PDF file of maximum 10MB.",
-     "Email the PDF file to paul.werginz@tuwien.ac.at before the deadline on 31 January 2027."
-    ],
-    "summary": "TU Wien is offering a 3-year part-time paid PhD Project Assistant position in Biomedical Electronics focusing on retinal ganglion cell models.",
-    "v": 2
-   }
-  },
   {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
@@ -114,33 +83,6 @@
    }
   },
   {
-   "title": "Discourse Studies MPhil/PhD",
-   "link": "https://www.jobs.ac.uk/job/DTG046/discourse-studies-mphil-phd",
-   "country": "UK",
-   "source": "jobs.ac.uk (linguistics PhD)",
-   "fund": "PhD job / position",
-   "deadline": "2027-01-15",
-   "first_seen": "2026-11-30",
-   "info": {
-    "deadline": "2027-01-15",
-    "requirements": [],
-    "funding_details": "",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "UK",
-    "institution": "University of Warwick",
-    "eligible_fields": "Discourse Studies, Applied Linguistics, language, communication and discourse",
-    "fit_elt_dt": "high",
-    "fit_reason": "The PhD is hosted within the Department of Applied Linguistics and focuses on discourse studies, which aligns closely with an ELT background.",
-    "how_to_apply": "Click the 'Apply' button on the advert page for more information and to apply.",
-    "apply_steps": [
-     "Procedure not described on this page, open the official page."
-    ],
-    "summary": "The University of Warwick's Department of Applied Linguistics offers an MPhil/PhD in Discourse Studies to research text and discourse across various contexts.",
-    "v": 2
-   }
-  },
-  {
    "title": "English Language Teaching MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTH184/english-language-teaching-mphil-phd",
    "country": "UK",
@@ -168,6 +110,78 @@
    }
   },
   {
+   "title": "Discourse Studies MPhil/PhD",
+   "link": "https://www.jobs.ac.uk/job/DTG046/discourse-studies-mphil-phd",
+   "country": "UK",
+   "source": "jobs.ac.uk (linguistics PhD)",
+   "fund": "PhD job / position",
+   "deadline": "2027-01-15",
+   "first_seen": "2026-11-30",
+   "info": {
+    "deadline": "2027-01-15",
+    "requirements": [],
+    "funding_details": "",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "UK",
+    "institution": "University of Warwick",
+    "eligible_fields": "Discourse Studies, Applied Linguistics, language, communication and discourse",
+    "fit_elt_dt": "high",
+    "fit_reason": "The PhD is hosted within the Department of Applied Linguistics and focuses on discourse studies, which aligns closely with an ELT background.",
+    "how_to_apply": "Click the 'Apply' button on the advert page for more information and to apply.",
+    "apply_steps": [
+     "Procedure not described on this page, open the official page."
+    ],
+    "summary": "The University of Warwick's Department of Applied Linguistics offers an MPhil/PhD in Discourse Studies to research text and discourse across various contexts.",
+    "v": 2
+   }
+  },
+  {
+   "title": "Scholarships programmes",
+   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Scholarships for French students or students living in France",
+   "link": "https://www.campusfrance.org/en/node/2280",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "Organising your stay as a scholarship holder",
+   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "What is involved in a Doctorate in France? Discover",
+   "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "How to enrol in a Doctorate Discover",
+   "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-15"
+  },
+  {
    "title": "Doctoral Schools directory",
    "link": "https://doctorat.campusfrance.org/phd/dschools/main",
    "country": "France",
@@ -182,6 +196,24 @@
    }
   },
   {
+   "title": "Pre-Doctorate programmes",
+   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "title": "How to finance your Doctorat (PhD)",
+   "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-15"
+  },
+  {
    "title": "FAQ – Doing my Doctorate in France",
    "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
    "country": "France",
@@ -189,6 +221,15 @@
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Post-Doctorate Discover",
+   "link": "https://www.campusfrance.org/en/post-doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-15"
   },
   {
    "title": "Social Security for doctoral students and researchers Discover",
@@ -1677,12 +1718,12 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 2 matches (of 84 links)",
-  "OK    EURAXESS (language education): 0 matches (of 84 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 84 links)",
+  "OK    EURAXESS (applied linguistics): 0 matches (of 86 links)",
+  "OK    EURAXESS (language education): 0 matches (of 86 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 86 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
-  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 42 links)",
+  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 41 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
@@ -1715,12 +1756,11 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/FAQ-Doctorate-France-questio: rate limited (free quota used up for now)",
-  "AIFAIL https://www.campusfrance.org/en/social-security-doctoral-stu: rate limited (free quota used up for now)",
-  "AIFAIL https://www.campusfrance.org/en/reception-programmes-doctora: rate limited (free quota used up for now)",
-  "AIFAIL https://e2-news.ch/en/news/scholarships-as-a-career-booster: rate limited (free quota used up for now)",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/node/2280: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  10 pages read this run, 0 could not be opened, AI ON"
+  "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
