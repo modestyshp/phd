@@ -137,8 +137,8 @@
    }
   },
   {
-   "title": "Scholarships for French students or students living in France",
-   "link": "https://www.campusfrance.org/en/node/2280",
+   "title": "Scholarships programmes",
+   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "Scholarship",
@@ -234,6 +234,15 @@
   {
    "title": "Reception programmes and doctoral student associations",
    "link": "https://www.campusfrance.org/en/reception-programmes-doctoral-student-associations",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Starthèse Challenge 2026: Nine Alumni Set to Shape the Future The awards ceremony for the 4th edition of the Starthèse Challenge—a national program that enables",
+   "link": "https://www.campusfrance.org/en/starthese-challenge-2026-nine-alumni-set-to-shape-the-future",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
@@ -732,46 +741,6 @@
    }
   },
   {
-   "title": "YTB – Islamic Development Bank (ISDB) Joint Scholarship Program 2026 Applicaiton Period",
-   "link": "https://turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
-   "country": "Turkey",
-   "source": "Turkiye Scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "deadline": "",
-    "requirements": [
-     "Under 35 years of age for PhD programs",
-     "Minimum academic achievement of 75% for graduate candidates",
-     "Must be a graduate or graduating before August of the application year",
-     "Valid identity document, ID card, or passport",
-     "Candidate photograph taken within the last 1 year",
-     "National exam results (if any)",
-     "Diploma or temporary graduation certificate",
-     "Transcript",
-     "International exam results (GRE, GMAT, etc.) if required by the chosen program",
-     "International language test results (e.g., TOEFL) if required by the chosen program",
-     "Proposal for a research topic and a written example of research carried out (for PhD)",
-     "Must attend a 1-year Turkish Language Course to attain a C1 Level Certificate unless already certified"
-    ],
-    "funding_details": "Covers a monthly stipend, accommodation support, tuition fees, health insurance, a one-year Turkish language course, and a one-time round-trip airfare; duration is unknown.",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Türkiye",
-    "institution": "Presidency for Turks Abroad and Related Communities (YTB) and Islamic Development Bank (IsDB)",
-    "funding_type": "Scholarship",
-    "deadline_note": "Application period for 2026 ran from 10 January to 20 February 2026.",
-    "eligible_fields": "Fields aligned with the Sustainable Development Goals (specific field list unknown)",
-    "who_can_apply": "High-achieving students from IsDB member countries and Muslim communities worldwide; must be under 35 years of age for PhD programs; minimum 75% academic achievement for graduate applicants; Turkish citizens and those currently enrolled in Turkish universities at the same level are ineligible.",
-    "morocco_eligible": "yes",
-    "fit_reason": "The scholarship funds programs aligned with Sustainable Development Goals (which include education), but the specific list of accepted fields is not detailed.",
-    "how_to_apply": "Apply online through the Türkiye Scholarships Application System (TBBS) and select 'Yes' under the 'Joint Scholarship Programs' section.",
-    "summary": "The YTB–IsDB Joint Scholarship Program provides fully funded PhD scholarships in Türkiye covering stipend, tuition, housing, health insurance, language training, and travel for students from IsDB member countries and Muslim communities.",
-    "v": 2
-   }
-  },
-  {
    "title": "Türkiye Scholarships 2026 Applications",
    "link": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
    "country": "Turkey",
@@ -810,6 +779,15 @@
     "summary": "The YTB-IsDB Joint Scholarship Program offers full scholarships for PhD degrees in Science and Technology subjects for development at universities in Türkiye, with past application dates in March 2025.",
     "v": 2
    }
+  },
+  {
+   "title": "Türkiye Scholarships 2025 Applications Are Closed!",
+   "link": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2025-applications-are-closed-115",
+   "country": "Turkey",
+   "source": "Turkiye Scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-16"
   },
   {
    "title": "How do I apply for Türkiye Scholarships?",
@@ -1718,7 +1696,7 @@
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-  "OK    Campus France scholarships: 12 matches (of 152 links)",
+  "OK    Campus France scholarships: 13 matches (of 152 links)",
   "OK    ABG offers: 0 matches (of 74 links)",
   "OK    Swiss Excellence Scholarships: 13 matches (of 23 links)",
   "OK    Turkiye Scholarships: 13 matches (of 53 links)",
@@ -1747,9 +1725,10 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/node/2280: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
   "READ  1 pages read this run, 0 could not be opened, AI ON"
  ],
