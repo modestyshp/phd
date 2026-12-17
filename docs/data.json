@@ -137,24 +137,6 @@
    }
   },
   {
-   "title": "Scholarships programmes",
-   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "title": "Organising your stay as a scholarship holder",
-   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-16"
-  },
-  {
    "title": "What is involved in a Doctorate in France? Discover",
    "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
    "country": "France",
@@ -187,26 +169,8 @@
    }
   },
   {
-   "title": "Pre-Doctorate programmes",
-   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-16"
-  },
-  {
    "title": "How to finance your Doctorat (PhD)",
    "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "title": "FAQ – Doing my Doctorate in France",
-   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
@@ -225,15 +189,6 @@
   {
    "title": "Social Security for doctoral students and researchers Discover",
    "link": "https://www.campusfrance.org/en/social-security-doctoral-students-researchers",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "title": "Reception programmes and doctoral student associations",
-   "link": "https://www.campusfrance.org/en/reception-programmes-doctoral-student-associations",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
@@ -741,15 +696,6 @@
    }
   },
   {
-   "title": "Türkiye Scholarships 2026 Applications",
-   "link": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
-   "country": "Turkey",
-   "source": "Turkiye Scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-14"
-  },
-  {
    "title": "YTB-IsDB Joint Scholarship Program 2025 Applications",
    "link": "https://turkiyeburslari.gov.tr/announcements/ytbisdb-joint-scholarship-program-2025-applications-116",
    "country": "Turkey",
@@ -779,15 +725,6 @@
     "summary": "The YTB-IsDB Joint Scholarship Program offers full scholarships for PhD degrees in Science and Technology subjects for development at universities in Türkiye, with past application dates in March 2025.",
     "v": 2
    }
-  },
-  {
-   "title": "Türkiye Scholarships 2025 Applications Are Closed!",
-   "link": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2025-applications-are-closed-115",
-   "country": "Turkey",
-   "source": "Turkiye Scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-16"
   },
   {
    "title": "How do I apply for Türkiye Scholarships?",
@@ -1687,9 +1624,9 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 0 matches (of 95 links)",
-  "OK    EURAXESS (language education): 0 matches (of 95 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 95 links)",
+  "OK    EURAXESS (applied linguistics): 0 matches (of 96 links)",
+  "OK    EURAXESS (language education): 0 matches (of 96 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 96 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 40 links)",
@@ -1725,12 +1662,17 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/how-to-finance-Doctorate-Fra: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/post-doctorate-France: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/social-security-doctoral-stu: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://e2-news.ch/en/news/scholarships-as-a-career-booster: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.studyinjapan.go.jp/en/search-for-scholarships/tu: rate limited (free quota used up for now)",
+  "AIFAIL https://www.studyinjapan.go.jp/en/news/2610161600.html: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.studyinjapan.go.jp/en/why/student-stories/ngozi.: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  1 pages read this run, 0 could not be opened, AI ON"
+  "READ  8 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
