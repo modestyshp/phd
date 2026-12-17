@@ -137,6 +137,51 @@
    }
   },
   {
+   "title": "Scholarships programmes",
+   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Scholarships for French students or students living in France",
+   "link": "https://www.campusfrance.org/en/node/2280",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Organising your stay as a scholarship holder",
+   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "What is involved in a Doctorate in France? Discover",
+   "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "How to enrol in a Doctorate Discover",
+   "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
    "title": "Doctoral Schools directory",
    "link": "https://doctorat.campusfrance.org/phd/dschools/main",
    "country": "France",
@@ -151,6 +196,33 @@
    }
   },
   {
+   "title": "Pre-Doctorate programmes",
+   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "How to finance your Doctorat (PhD)",
+   "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "FAQ – Doing my Doctorate in France",
+   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
    "title": "Post-Doctorate Discover",
    "link": "https://www.campusfrance.org/en/post-doctorate-France",
    "country": "France",
@@ -158,6 +230,15 @@
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Social Security for doctoral students and researchers Discover",
+   "link": "https://www.campusfrance.org/en/social-security-doctoral-students-researchers",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-17"
   },
   {
    "title": "Reception programmes and doctoral student associations",
@@ -678,15 +759,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "title": "Türkiye Scholarships 2026 Applications",
-   "link": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
-   "country": "Turkey",
-   "source": "Turkiye Scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-17"
-  },
-  {
    "title": "YTB-IsDB Joint Scholarship Program 2025 Applications",
    "link": "https://turkiyeburslari.gov.tr/announcements/ytbisdb-joint-scholarship-program-2025-applications-116",
    "country": "Turkey",
@@ -716,6 +788,15 @@
     "summary": "The YTB-IsDB Joint Scholarship Program offers full scholarships for PhD degrees in Science and Technology subjects for development at universities in Türkiye, with past application dates in March 2025.",
     "v": 2
    }
+  },
+  {
+   "title": "Türkiye Scholarships 2025 Applications Are Closed!",
+   "link": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2025-applications-are-closed-115",
+   "country": "Turkey",
+   "source": "Turkiye Scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-17"
   },
   {
    "title": "How do I apply for Türkiye Scholarships?",
@@ -1280,59 +1361,58 @@
    }
   },
   {
-   "title": "Oct 2026 Jan. 2027 Studentship Fulbright Research Fellowship with support from FCT – Fulbright Portugal Other Calls",
-   "link": "https://www.fulbright.pt/bolsas/bolsa-fulbright-para-investigacao-com-o-apoio-da-fundacao-para-a-ciencia-e-a-tecnologia-i-p-fct/",
-   "country": "Portugal",
-   "source": "FCT",
-   "fund": "Scholarship",
-   "deadline": "2027-01-15",
-   "first_seen": "2026-11-18",
-   "info": {
-    "deadline": "2027-01-15",
-    "requirements": [
-     "Good knowledge of English",
-     "Completed application form in English",
-     "Two letters of recommendation (Letters of Reference)",
-     "Letter of acceptance from the US host institution (Affiliation Letter)",
-     "Proof of project agreement from the candidate's PhD academic supervisor",
-     "Diplomas of each academic degree obtained with candidate-translated English versions",
-     "Diploma Supplement or Transcript of Records for each degree obtained with English translations",
-     "Updated CV",
-     "Fulbright Regulations signed and initialed by the applicant",
-     "Express authorization for data sharing between Fulbright and FCT",
-     "Completed budget form"
-    ],
-    "funding_details": "Duration of 4 to 9 consecutive months; covers supplemental health and accident insurance (ASPE), J-1 visa document issuance and visa fee exemption, pre-departure orientation, monitoring during stay in the US, and opportunities to participate in cultural and scientific seminars, in addition to the monthly stipend already provided by FCT",
-    "contact_email": "program@fulbright.pt",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Portugal",
-    "institution": "Fulbright Portugal / Fundação para a Ciência e a Tecnologia, I.P. (FCT)",
-    "funding_type": "Scholarship",
-    "eligible_fields": "All fields (research activities cannot involve direct contact with clinical patients)",
-    "who_can_apply": "Must hold an FCT-funded PhD scholarship; must have Portuguese nationality; cannot hold dual Portuguese-US nationality, a US green card, or a valid US visa between the application and the stay; cannot have previously received a Fulbright grant or resided in the US for 5 or more years in the 6 years prior to the call; preference for students enrolled in Portuguese higher education institutions",
-    "fit_elt_dt": "low",
-    "fit_reason": "The scholarship is strictly reserved for Portuguese citizens who already hold an FCT-funded doctoral scholarship, excluding Moroccan applicants.",
-    "how_to_apply": "Complete and submit the online application form in English via the online portal by 23:59 (Lisbon time) on January 15, 2027.",
-    "apply_link": "https://apply.iie.org/ffsp2027",
-    "apply_steps": [
-     "Obtain an Affiliation Letter from a host institution in the US and proof of project agreement from your PhD supervisor.",
-     "Access the online application form at https://apply.iie.org/ffsp2027.",
-     "Complete the application form in English and upload all required documents, including degree diplomas, transcripts, English translations, CV, two reference letters, signed Fulbright regulations, FCT data-sharing authorization, and the completed budget.",
-     "Submit the completed application online before 23:59 (Lisbon time) on January 15, 2027."
-    ],
-    "summary": "Fulbright Portugal and FCT offer 4 to 9 months of research fellowship funding in the US for Portuguese doctoral students holding an active FCT scholarship.",
-    "v": 2
-   }
-  },
-  {
-   "title": "Oct 2026 Jan. 2027 Studentship Fulbright Ph.D. Fellowship with Support from FCT – Fulbright Portugal Other Calls",
-   "link": "https://www.fulbright.pt/bolsas/bolsa-fulbright-para-doutoramento-com-o-apoio-da-fundacao-para-a-ciencia-e-a-tecnologia-i-p-fct/",
-   "country": "Portugal",
-   "source": "FCT",
+   "title": "Database: Grants & Scholarships",
+   "link": "https://grants.at/en/",
+   "country": "Austria",
+   "source": "OeAD",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-19"
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Doctoral Grant for the European University Institute (EUI)",
+   "link": "https://grants.at/en/?=NDI2NzFfMF8w",
+   "country": "Austria",
+   "source": "OeAD",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "OeAD Scholarship Programmes and Further Grants for Academic Stays in Austria 2027/2028",
+   "link": "https://oead.at/en/news/article/2026/09/oead-scholarship-programmes-and-further-grants-to-austria-for-2027-28",
+   "country": "Austria",
+   "source": "OeAD",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Scholarships and funding programmes from A to Z",
+   "link": "https://oead.at/en/the-oead/our-programmes-from-a-to-z",
+   "country": "Austria",
+   "source": "OeAD",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Overview: grants and scholarships",
+   "link": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships",
+   "country": "Austria",
+   "source": "OeAD",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Press photos Jakob Calice, PhD",
+   "link": "https://presse.oead.at/en/press-photos/press-photos-jakob-calice-phd",
+   "country": "Austria",
+   "source": "OeAD",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-17"
   },
   {
    "title": "The Australia Awards Scholarships (AAS)",
@@ -1512,15 +1592,15 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 0 matches (of 88 links)",
-  "OK    EURAXESS (language education): 0 matches (of 88 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 88 links)",
+  "OK    EURAXESS (applied linguistics): 0 matches (of 87 links)",
+  "OK    EURAXESS (language education): 0 matches (of 87 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 87 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 39 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
-  "FAIL  DAAD scholarship database: HTTPSConnectionPool(host='www2.daad.de', port=443): Max retries exceeded with url: /deutschland/stipendium/datenbank/en/21148-scholarship-database/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www2.daad.de', port=443) at 0x794a6d2e9850>, 'Connection to www2.daad.de timed out. (connect timeout=30)'))",
+  "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
   "OK    Campus France scholarships: 13 matches (of 152 links)",
   "OK    ABG offers: 0 matches (of 74 links)",
   "OK    Swiss Excellence Scholarships: 13 matches (of 23 links)",
@@ -1540,22 +1620,21 @@
   "OK    VLIR-UOS: 1 matches (of 49 links)",
   "OK    NAWA: 20 matches (of 950 links)",
   "FAIL  CSC / Campus China: 412 Client Error: Precondition Failed for url: https://www.campuschina.org/",
-  "FAIL  Study in Korea (GKS): HTTPSConnectionPool(host='www.studyinkorea.go.kr', port=443): Max retries exceeded with url: /en/main.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.studyinkorea.go.kr', port=443) at 0x794a6cf05a90>, 'Connection to www.studyinkorea.go.kr timed out. (connect timeout=30)'))",
+  "FAIL  Study in Korea (GKS): HTTPSConnectionPool(host='www.studyinkorea.go.kr', port=443): Max retries exceeded with url: /en/main.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.studyinkorea.go.kr', port=443) at 0x7d6113484f80>, 'Connection to www.studyinkorea.go.kr timed out. (connect timeout=30)'))",
   "OK    Taiwan Scholarship: 6 matches (of 21 links)",
-  "FAIL  OeAD: 520 Server Error: <none> for url: https://oead.at/en",
+  "OK    OeAD: 6 matches (of 331 links)",
   "FAIL  AUF: 403 Client Error: Forbidden for url: https://www.auf.org/",
-  "OK    FCT: 2 matches (of 54 links)",
-  "FAIL  Univ. of Luxembourg jobs: HTTPSConnectionPool(host='recruitment.uni.lu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='recruitment.uni.lu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "FAIL  FCT: HTTPSConnectionPool(host='www.fct.pt', port=443): Read timed out. (read timeout=30)",
+  "OK    Univ. of Luxembourg jobs: 0 matches (of 0 links)",
   "OK    Study Australia scholarships: 11 matches (of 115 links)",
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/post-doctorate-France: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/reception-programmes-doctora: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://e2-news.ch/en/news/scholarships-as-a-career-booster: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://turkiyeburslari.gov.tr/announcements/ytb-islamic-dev: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  9 pages read this run, 0 could not be opened, AI ON"
+  "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
