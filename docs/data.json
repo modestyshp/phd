@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "title": "PhD position: Development of Anisotropic Polymer Scaffolds for Guided Cell Colonization",
+   "link": "https://euraxess.ec.europa.eu/jobs/488569",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job (paid)",
+   "deadline": "2027-01-25",
+   "first_seen": "2026-12-18",
+   "info": {
+    "deadline": "2027-01-25",
+    "requirements": [
+     "CV",
+     "Motivation letter",
+     "Master's transcripts",
+     "Contact details for two referees",
+     "Excellent written and spoken English"
+    ],
+    "funding_details": "4-year PhD position funded through a F.R.S.-FNRS PDR project, full-time (38 hours per week)",
+    "contact_email": "adebuigne@uliege.be",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "Belgium",
+    "institution": "University of Liege",
+    "funding_type": "PhD job (paid)",
+    "eligible_fields": "Chemistry, biomaterials engineering, polymer chemistry",
+    "who_can_apply": "Applicants holding a Master's degree in chemistry or biomaterials engineering with a strong background in polymer chemistry and excellent English",
+    "fit_elt_dt": "low",
+    "fit_reason": "The position strictly requires a Master's degree in chemistry or biomaterials engineering with a strong polymer chemistry background.",
+    "how_to_apply": "Send a CV, motivation letter, master's transcripts, and contact details for two referees via email to Prof. Antoine Debuigne with the subject 'PhD Application FNRS-PDR'.",
+    "apply_steps": [
+     "Prepare a CV, a motivation letter, master's transcripts, and contact details for two referees.",
+     "Email the application materials to Prof. Antoine Debuigne at adebuigne@uliege.be with the subject 'PhD Application FNRS-PDR' before 25 January 2027."
+    ],
+    "summary": "University of Liège offers a 4-year funded PhD position focused on developing anisotropic polymer scaffolds for guided cell colonization in tissue engineering.",
+    "v": 2
+   }
+  },
   {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
@@ -135,24 +172,6 @@
     "summary": "The University of Warwick's Department of Applied Linguistics is accepting applications for its MPhil/PhD in English Language Teaching.",
     "v": 2
    }
-  },
-  {
-   "title": "Scholarships programmes",
-   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "Scholarships for French students or students living in France",
-   "link": "https://www.campusfrance.org/en/node/2280",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-17"
   },
   {
    "title": "Organising your stay as a scholarship holder",
@@ -759,6 +778,15 @@
    "first_seen": "2026-12-17"
   },
   {
+   "title": "Türkiye Scholarships 2026 Applications",
+   "link": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+   "country": "Turkey",
+   "source": "Turkiye Scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-18"
+  },
+  {
    "title": "YTB-IsDB Joint Scholarship Program 2025 Applications",
    "link": "https://turkiyeburslari.gov.tr/announcements/ytbisdb-joint-scholarship-program-2025-applications-116",
    "country": "Turkey",
@@ -788,15 +816,6 @@
     "summary": "The YTB-IsDB Joint Scholarship Program offers full scholarships for PhD degrees in Science and Technology subjects for development at universities in Türkiye, with past application dates in March 2025.",
     "v": 2
    }
-  },
-  {
-   "title": "Türkiye Scholarships 2025 Applications Are Closed!",
-   "link": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2025-applications-are-closed-115",
-   "country": "Turkey",
-   "source": "Turkiye Scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-17"
   },
   {
    "title": "How do I apply for Türkiye Scholarships?",
@@ -1310,6 +1329,33 @@
    "first_seen": "2026-11-16"
   },
   {
+   "title": "Various Scholarship Opportunities",
+   "link": "https://www.studyinkorea.go.kr/ko/why/diverseGovSpprt.do",
+   "country": "South Korea",
+   "source": "Study in Korea (GKS)",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Scholarships Notice",
+   "link": "https://www.studyinkorea.go.kr/ko/notice/scholarshipsList.do?boardSort=3",
+   "country": "South Korea",
+   "source": "Study in Korea (GKS)",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "GKS Scholarship",
+   "link": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1",
+   "country": "South Korea",
+   "source": "Study in Korea (GKS)",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-18"
+  },
+  {
    "title": "Scholarship Guidelines",
    "link": "https://taiwanscholarship.moe.gov.tw/pages.aspx?p=7",
    "country": "Taiwan",
@@ -1413,6 +1459,24 @@
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Oct 2026 Jan. 2027 Studentship Fulbright Research Fellowship with support from FCT – Fulbright Portugal Other Calls",
+   "link": "https://www.fulbright.pt/bolsas/bolsa-fulbright-para-investigacao-com-o-apoio-da-fundacao-para-a-ciencia-e-a-tecnologia-i-p-fct/",
+   "country": "Portugal",
+   "source": "FCT",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Oct 2026 Jan. 2027 Studentship Fulbright Ph.D. Fellowship with Support from FCT – Fulbright Portugal Other Calls",
+   "link": "https://www.fulbright.pt/bolsas/bolsa-fulbright-para-doutoramento-com-o-apoio-da-fundacao-para-a-ciencia-e-a-tecnologia-i-p-fct/",
+   "country": "Portugal",
+   "source": "FCT",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-18"
   },
   {
    "title": "The Australia Awards Scholarships (AAS)",
@@ -1592,12 +1656,12 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 0 matches (of 87 links)",
-  "OK    EURAXESS (language education): 0 matches (of 87 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 87 links)",
+  "OK    EURAXESS (applied linguistics): 1 matches (of 89 links)",
+  "OK    EURAXESS (language education): 0 matches (of 89 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 89 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
-  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 39 links)",
+  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 37 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
@@ -1620,21 +1684,21 @@
   "OK    VLIR-UOS: 1 matches (of 49 links)",
   "OK    NAWA: 20 matches (of 950 links)",
   "FAIL  CSC / Campus China: 412 Client Error: Precondition Failed for url: https://www.campuschina.org/",
-  "FAIL  Study in Korea (GKS): HTTPSConnectionPool(host='www.studyinkorea.go.kr', port=443): Max retries exceeded with url: /en/main.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.studyinkorea.go.kr', port=443) at 0x7d6113484f80>, 'Connection to www.studyinkorea.go.kr timed out. (connect timeout=30)'))",
+  "OK    Study in Korea (GKS): 5 matches (of 138 links)",
   "OK    Taiwan Scholarship: 6 matches (of 21 links)",
   "OK    OeAD: 6 matches (of 331 links)",
   "FAIL  AUF: 403 Client Error: Forbidden for url: https://www.auf.org/",
-  "FAIL  FCT: HTTPSConnectionPool(host='www.fct.pt', port=443): Read timed out. (read timeout=30)",
+  "OK    FCT: 2 matches (of 54 links)",
   "OK    Univ. of Luxembourg jobs: 0 matches (of 0 links)",
   "OK    Study Australia scholarships: 11 matches (of 115 links)",
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  0 pages read this run, 0 could not be opened, AI ON"
+  "READ  3 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
