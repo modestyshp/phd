@@ -174,26 +174,17 @@
    }
   },
   {
-   "title": "Organising your stay as a scholarship holder",
-   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
+   "title": "Scholarships programmes",
+   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-12-17"
+   "first_seen": "2026-12-18"
   },
   {
    "title": "What is involved in a Doctorate in France? Discover",
    "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "How to enrol in a Doctorate Discover",
-   "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
@@ -215,26 +206,8 @@
    }
   },
   {
-   "title": "Pre-Doctorate programmes",
-   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-17"
-  },
-  {
    "title": "How to finance your Doctorat (PhD)",
    "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "title": "FAQ – Doing my Doctorate in France",
-   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
@@ -249,15 +222,6 @@
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-16"
-  },
-  {
-   "title": "Social Security for doctoral students and researchers Discover",
-   "link": "https://www.campusfrance.org/en/social-security-doctoral-students-researchers",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-17"
   },
   {
    "title": "Reception programmes and doctoral student associations",
@@ -1461,6 +1425,15 @@
    "first_seen": "2026-12-17"
   },
   {
+   "title": "Dec. 18, 2026 AI² presents a proposal for six measures to enhance the value of doctoral degrees and diversify scientific careers Measures for the 2027–2031 peri",
+   "link": "https://www.fct.pt/en/ai²-apresenta-proposta-de-seis-instrumentos-para-valorizar-doutorados-e-diversificar-carreiras-cientificas/",
+   "country": "Portugal",
+   "source": "FCT",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-18"
+  },
+  {
    "title": "Oct 2026 Jan. 2027 Studentship Fulbright Research Fellowship with support from FCT – Fulbright Portugal Other Calls",
    "link": "https://www.fulbright.pt/bolsas/bolsa-fulbright-para-investigacao-com-o-apoio-da-fundacao-para-a-ciencia-e-a-tecnologia-i-p-fct/",
    "country": "Portugal",
@@ -1688,17 +1661,21 @@
   "OK    Taiwan Scholarship: 6 matches (of 21 links)",
   "OK    OeAD: 6 matches (of 331 links)",
   "FAIL  AUF: 403 Client Error: Forbidden for url: https://www.auf.org/",
-  "OK    FCT: 2 matches (of 54 links)",
+  "OK    FCT: 3 matches (of 54 links)",
   "OK    Univ. of Luxembourg jobs: 0 matches (of 0 links)",
   "OK    Study Australia scholarships: 11 matches (of 115 links)",
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/how-to-finance-Doctorate-Fra: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/post-doctorate-France: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/reception-programmes-doctora: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://e2-news.ch/en/news/scholarships-as-a-career-booster: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://turkiyeburslari.gov.tr/announcements/ytb-islamic-dev: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  3 pages read this run, 0 could not be opened, AI ON"
+  "READ  6 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
