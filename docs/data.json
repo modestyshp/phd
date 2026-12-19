@@ -1,42 +1,14 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
   {
-   "title": "PhD position: Development of Anisotropic Polymer Scaffolds for Guided Cell Colonization",
-   "link": "https://euraxess.ec.europa.eu/jobs/488569",
+   "title": "Postdoctoral Researcher in Higher Education Policy and Governance",
+   "link": "https://euraxess.ec.europa.eu/jobs/488856",
    "country": "Europe",
    "source": "EURAXESS (applied linguistics)",
-   "fund": "PhD job (paid)",
-   "deadline": "2027-01-25",
-   "first_seen": "2026-12-18",
-   "info": {
-    "deadline": "2027-01-25",
-    "requirements": [
-     "CV",
-     "Motivation letter",
-     "Master's transcripts",
-     "Contact details for two referees",
-     "Excellent written and spoken English"
-    ],
-    "funding_details": "4-year PhD position funded through a F.R.S.-FNRS PDR project, full-time (38 hours per week)",
-    "contact_email": "adebuigne@uliege.be",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Belgium",
-    "institution": "University of Liege",
-    "funding_type": "PhD job (paid)",
-    "eligible_fields": "Chemistry, biomaterials engineering, polymer chemistry",
-    "who_can_apply": "Applicants holding a Master's degree in chemistry or biomaterials engineering with a strong background in polymer chemistry and excellent English",
-    "fit_elt_dt": "low",
-    "fit_reason": "The position strictly requires a Master's degree in chemistry or biomaterials engineering with a strong polymer chemistry background.",
-    "how_to_apply": "Send a CV, motivation letter, master's transcripts, and contact details for two referees via email to Prof. Antoine Debuigne with the subject 'PhD Application FNRS-PDR'.",
-    "apply_steps": [
-     "Prepare a CV, a motivation letter, master's transcripts, and contact details for two referees.",
-     "Email the application materials to Prof. Antoine Debuigne at adebuigne@uliege.be with the subject 'PhD Application FNRS-PDR' before 25 January 2027."
-    ],
-    "summary": "University of Liège offers a 4-year funded PhD position focused on developing anisotropic polymer scaffolds for guided cell colonization in tissue engineering.",
-    "v": 2
-   }
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-19"
   },
   {
    "title": "Linguistics MPhil/PhD",
@@ -183,6 +155,24 @@
    "first_seen": "2026-12-18"
   },
   {
+   "title": "Scholarships for French students or students living in France",
+   "link": "https://www.campusfrance.org/en/node/2280",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Organising your stay as a scholarship holder",
+   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-19"
+  },
+  {
    "title": "What is involved in a Doctorate in France? Discover",
    "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
    "country": "France",
@@ -192,18 +182,31 @@
    "first_seen": "2026-12-17"
   },
   {
+   "title": "How to enrol in a Doctorate Discover",
+   "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-19"
+  },
+  {
    "title": "Doctoral Schools directory",
    "link": "https://doctorat.campusfrance.org/phd/dschools/main",
    "country": "France",
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-12-19"
-   }
+   "first_seen": "2026-11-16"
+  },
+  {
+   "title": "Pre-Doctorate programmes",
+   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-19"
   },
   {
    "title": "How to finance your Doctorat (PhD)",
@@ -215,6 +218,15 @@
    "first_seen": "2026-12-17"
   },
   {
+   "title": "FAQ – Doing my Doctorate in France",
+   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-19"
+  },
+  {
    "title": "Post-Doctorate Discover",
    "link": "https://www.campusfrance.org/en/post-doctorate-France",
    "country": "France",
@@ -222,6 +234,15 @@
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Social Security for doctoral students and researchers Discover",
+   "link": "https://www.campusfrance.org/en/social-security-doctoral-students-researchers",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-19"
   },
   {
    "title": "Reception programmes and doctoral student associations",
@@ -1093,15 +1114,7 @@
    "source": "HKPFS (RGC)",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "deadline": "",
-    "requirements": [],
-    "funding_details": "",
-    "ai": false,
-    "summary": "Page needs JavaScript, so it could not be read automatically. Open it and check.",
-    "retry": "2026-12-19"
-   }
+   "first_seen": "2026-11-16"
   },
   {
    "title": "/get-funded/study-scholarships",
@@ -1629,9 +1642,9 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 1 matches (of 89 links)",
-  "OK    EURAXESS (language education): 0 matches (of 89 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 89 links)",
+  "OK    EURAXESS (applied linguistics): 1 matches (of 104 links)",
+  "OK    EURAXESS (language education): 0 matches (of 104 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 104 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 37 links)",
@@ -1654,7 +1667,7 @@
   "FAIL  EURAXESS Switzerland: 403 Client Error: Forbidden for url: https://www.euraxess.ch/jobs",
   "OK    HKPFS (RGC): 1 matches (of 5 links)",
   "OK    Fulbright Foreign Student: 0 matches (of 30 links)",
-  "OK    VLIR-UOS: 1 matches (of 49 links)",
+  "OK    VLIR-UOS: 1 matches (of 48 links)",
   "OK    NAWA: 20 matches (of 950 links)",
   "FAIL  CSC / Campus China: 412 Client Error: Precondition Failed for url: https://www.campuschina.org/",
   "OK    Study in Korea (GKS): 5 matches (of 138 links)",
@@ -1667,15 +1680,11 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/488856: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/how-to-finance-Doctorate-Fra: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://www.campusfrance.org/en/post-doctorate-France: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/reception-programmes-doctora: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://e2-news.ch/en/news/scholarships-as-a-career-booster: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://turkiyeburslari.gov.tr/announcements/ytb-islamic-dev: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/node/2280: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  6 pages read this run, 0 could not be opened, AI ON"
+  "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
