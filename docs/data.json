@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
   {
-   "title": "Postdoctoral Researcher in Higher Education Policy and Governance",
-   "link": "https://euraxess.ec.europa.eu/jobs/488856",
+   "title": "2-5 PhD-candidate positions in Social Work",
+   "link": "https://euraxess.ec.europa.eu/jobs/489029",
    "country": "Europe",
    "source": "EURAXESS (applied linguistics)",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-20"
   },
   {
    "title": "Linguistics MPhil/PhD",
@@ -144,6 +144,15 @@
     "summary": "The University of Warwick's Department of Applied Linguistics is accepting applications for its MPhil/PhD in English Language Teaching.",
     "v": 2
    }
+  },
+  {
+   "title": "Scholarships programmes",
+   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-20"
   },
   {
    "title": "Scholarships for French students or students living in France",
@@ -1462,12 +1471,7 @@
    "source": "Study Australia scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-12-20"
-   }
+   "first_seen": "2026-11-16"
   },
   {
    "title": "Australia for ASEAN scholarships",
@@ -1476,12 +1480,7 @@
    "source": "Study Australia scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-12-20"
-   }
+   "first_seen": "2026-11-16"
   },
   {
    "title": "The Quad Fellowship",
@@ -1535,12 +1534,7 @@
    "source": "Study Australia scholarships",
    "fund": "Scholarship",
    "deadline": "",
-   "first_seen": "2026-11-16",
-   "info": {
-    "summary": "The script could not open this page. Open it and check.",
-    "ai": false,
-    "retry": "2026-12-20"
-   }
+   "first_seen": "2026-11-16"
   },
   {
    "title": "The Northcote Postgraduate Scholarship",
@@ -1633,9 +1627,9 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 1 matches (of 104 links)",
-  "OK    EURAXESS (language education): 0 matches (of 104 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 104 links)",
+  "OK    EURAXESS (applied linguistics): 1 matches (of 90 links)",
+  "OK    EURAXESS (language education): 0 matches (of 90 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 90 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 37 links)",
@@ -1671,12 +1665,11 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://euraxess.ec.europa.eu/jobs/488856: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/489029: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/node/2280: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  1 pages read this run, 0 could not be opened, AI ON"
+  "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
