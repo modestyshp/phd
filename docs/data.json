@@ -1,46 +1,6 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
-  {
-   "title": "2-5 PhD-candidate positions in Social Work",
-   "link": "https://euraxess.ec.europa.eu/jobs/489029",
-   "country": "Europe",
-   "source": "EURAXESS (applied linguistics)",
-   "fund": "PhD job (paid)",
-   "deadline": "2027-02-08",
-   "first_seen": "2026-12-20",
-   "info": {
-    "deadline": "2027-02-08",
-    "requirements": [
-     "Dissertation research plan of 4-5 pages excluding references (uploaded under Other files)",
-     "Cover letter stating interest in the PhD program in Social Work and Lund University",
-     "CV demonstrating eligibility and qualifications",
-     "Degree certificates and transcripts",
-     "Master's thesis and other publications",
-     "Other optional documents (co-author certificates, contact information for references, letters of recommendation)"
-    ],
-    "funding_details": "Full-time employment for 4 years (up to a maximum of 5 years including up to 20 per cent departmental duties)",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Sweden",
-    "institution": "Lund University",
-    "funding_type": "PhD job (paid)",
-    "eligible_fields": "Social Work, Sociology",
-    "who_can_apply": "Applicants who hold a second-cycle degree (or at least 240 credits with at least 60 in the second cycle), including at least 30 second-cycle credits in Social Work (or equivalent) and an independent second-cycle project of 15 credits",
-    "fit_elt_dt": "low",
-    "fit_reason": "The position specifically requires at least 30 second-cycle credits in Social Work and a research proposal directly contributing to the field of social work.",
-    "how_to_apply": "Submit your complete application online with all required documents via the Lund University Varbi recruitment system.",
-    "apply_link": "https://lu.varbi.com/en/what:job/jobID:1001726/type:job/where:39/apply:1",
-    "apply_steps": [
-     "Go to the application link: https://lu.varbi.com/en/what:job/jobID:1001726/type:job/where:39/apply:1",
-     "Prepare the required documents including the 4-5 page dissertation research plan, cover letter, CV, degree certificates, transcripts, and Master's thesis",
-     "Upload the research plan under 'Other files' along with the other required documents",
-     "Submit your complete application online before the deadline of 8 February 2027 at 22:59 (UTC)"
-    ],
-    "summary": "Lund University is hiring 2 to 5 fully funded PhD candidates in Social Work on a fixed-term employment contract for up to five years.",
-    "v": 2
-   }
-  },
   {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
@@ -177,6 +137,15 @@
    }
   },
   {
+   "title": "Scholarships programmes",
+   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Scholarships for French students or students living in France",
    "link": "https://www.campusfrance.org/en/node/2280",
    "country": "France",
@@ -186,6 +155,15 @@
    "first_seen": "2026-12-19"
   },
   {
+   "title": "Organising your stay as a scholarship holder",
+   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "What is involved in a Doctorate in France? Discover",
    "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
    "country": "France",
@@ -193,6 +171,15 @@
    "fund": "PhD job / position",
    "deadline": "",
    "first_seen": "2026-12-17"
+  },
+  {
+   "title": "How to enrol in a Doctorate Discover",
+   "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Doctoral Schools directory",
@@ -207,6 +194,42 @@
     "ai": false,
     "retry": "2026-12-27"
    }
+  },
+  {
+   "title": "Pre-Doctorate programmes",
+   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "How to finance your Doctorat (PhD)",
+   "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "FAQ – Doing my Doctorate in France",
+   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Post-Doctorate Discover",
+   "link": "https://www.campusfrance.org/en/post-doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Social Security for doctoral students and researchers Discover",
@@ -314,6 +337,15 @@
     "summary": "The Swiss Government Excellence Scholarships provide CHF 2,450 per month for international researchers across all disciplines to undertake doctoral or research fellowship projects in Switzerland.",
     "v": 2
    }
+  },
+  {
+   "title": "E2-news: Scholarships as a career booster",
+   "link": "https://e2-news.ch/en/news/scholarships-as-a-career-booster",
+   "country": "Switzerland",
+   "source": "Swiss Excellence Scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Research scholarships",
@@ -718,6 +750,24 @@
    }
   },
   {
+   "title": "YTB – Islamic Development Bank (ISDB) Joint Scholarship Program 2026 Applicaiton Period",
+   "link": "https://turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+   "country": "Turkey",
+   "source": "Turkiye Scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Türkiye Scholarships 2026 Applications",
+   "link": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+   "country": "Turkey",
+   "source": "Turkiye Scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "YTB-IsDB Joint Scholarship Program 2025 Applications",
    "link": "https://turkiyeburslari.gov.tr/announcements/ytbisdb-joint-scholarship-program-2025-applications-116",
    "country": "Turkey",
@@ -860,6 +910,42 @@
     "summary": "Türkiye Scholarships offer government-funded scholarships for international students pursuing PhD degrees in Turkey, subject to age and academic criteria.",
     "v": 2
    }
+  },
+  {
+   "title": "Search for scholarships",
+   "link": "https://www.studyinjapan.go.jp/en/search-for-scholarships/tuition-reduction_search.php",
+   "country": "Japan",
+   "source": "MEXT / Study in Japan",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "2026.10.16 MITSUI & CO. SCHOLARSHIP PROGRAM FOR INDIA in 2027",
+   "link": "https://www.studyinjapan.go.jp/en/news/2610161600.html",
+   "country": "Japan",
+   "source": "MEXT / Study in Japan",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Ngozi Nigeria Studying in Japan as a PhD Researcher Read full story",
+   "link": "https://www.studyinjapan.go.jp/en/why/student-stories/ngozi.html",
+   "country": "Japan",
+   "source": "MEXT / Study in Japan",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "International scholarships",
+   "link": "https://www.educanada.ca/scholarships-bourses/index.aspx?lang=eng",
+   "country": "Canada",
+   "source": "EduCanada scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Search for scholarships",
@@ -1033,6 +1119,15 @@
     "summary": "Page needs JavaScript, so it could not be read automatically. Open it and check.",
     "retry": "2027-01-03"
    }
+  },
+  {
+   "title": "/get-funded/study-scholarships",
+   "link": "https://www.vliruos.be/get-funded/study-scholarships",
+   "country": "Belgium",
+   "source": "VLIR-UOS",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Applying for admission to doctoral schools",
@@ -1536,9 +1631,9 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 1 matches (of 90 links)",
-  "OK    EURAXESS (language education): 0 matches (of 90 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 90 links)",
+  "OK    EURAXESS (applied linguistics): 0 matches (of 89 links)",
+  "OK    EURAXESS (language education): 0 matches (of 89 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 89 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
   "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 37 links)",
@@ -1574,18 +1669,11 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/what-involved-Doctorate-Fran: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "READFAIL https://doctorat.campusfrance.org/phd/dschools/main: 403 Client Error: Forbidden for url: https://doctorat.campusfrance.org",
-  "AIFAIL https://www.campusfrance.org/en/social-security-doctoral-stu: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/reception-programmes-doctora: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.educanada.ca/scholarships-bourses/search-scholar: rate limited (free quota used up for now)",
-  "AIFAIL https://www.educanada.ca/scholarships-bourses/non_can/bcdi20: rate limited (free quota used up for now)",
-  "AIFAIL https://nawa.gov.pl/en/recognition/recognition-for-academic-: rate limited (free quota used up for now)",
-  "AIFAIL https://nawa.gov.pl/en/students/foreign-students/the-ignacy-: rate limited (free quota used up for now)",
-  "AIFAIL https://nawa.gov.pl/en/the-polish-language/programme-for-stu: rate limited (free quota used up for now)",
+  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  17 pages read this run, 1 could not be opened, AI ON"
+  "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
