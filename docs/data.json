@@ -2,6 +2,15 @@
  "updated": "2026-12-21",
  "items": [
   {
+   "title": "Call for Postdoctoral Research Assignment",
+   "link": "https://euraxess.ec.europa.eu/jobs/489297",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-21"
+  },
+  {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
    "country": "UK",
@@ -54,6 +63,15 @@
     "summary": "The University of Warwick is advertising an MPhil/PhD in Applied Linguistics offering individual academic mentorship and weekly research seminars.",
     "v": 2
    }
+  },
+  {
+   "title": "PhD Studentship - What Do You Call a Place That Isn’t There Anymore? Language and Landscape in the Context of Rapid Coastal Change",
+   "link": "https://www.jobs.ac.uk/job/DUA919/phd-studentship-what-do-you-call-a-place-that-isnt-there-anymore-language-and-landscape-in-the-context-of-rapid-coastal-change",
+   "country": "UK",
+   "source": "jobs.ac.uk (linguistics PhD)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-21"
   },
   {
    "title": "Intercultural Communication MPhil/PhD",
@@ -1631,12 +1649,12 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 0 matches (of 89 links)",
-  "OK    EURAXESS (language education): 0 matches (of 89 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 89 links)",
+  "OK    EURAXESS (applied linguistics): 1 matches (of 91 links)",
+  "OK    EURAXESS (language education): 0 matches (of 91 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 91 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
-  "OK    jobs.ac.uk (linguistics PhD): 5 matches (of 37 links)",
+  "OK    jobs.ac.uk (linguistics PhD): 6 matches (of 39 links)",
   "OK    AcademicTransfer: 0 matches (of 6 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
@@ -1669,9 +1687,9 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/489297: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.jobs.ac.uk/job/DUA919/phd-studentship-what-do-yo: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
   "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
