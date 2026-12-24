@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "title": "PhD student with specialization in chemistry in polymer-based solid-state batteries",
+   "link": "https://euraxess.ec.europa.eu/jobs/489996",
+   "country": "Europe",
+   "source": "EURAXESS (applied linguistics)",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-24"
+  },
   {
    "title": "Linguistics MPhil/PhD",
    "link": "https://www.jobs.ac.uk/job/DTI702/linguistics-mphil-phd",
@@ -56,6 +65,33 @@
    }
   },
   {
+   "title": "Intercultural Communication MPhil/PhD",
+   "link": "https://www.jobs.ac.uk/job/DTI693/intercultural-communication-mphil-phd",
+   "country": "UK",
+   "source": "jobs.ac.uk (linguistics PhD)",
+   "fund": "PhD job / position",
+   "deadline": "2027-01-20",
+   "first_seen": "2026-11-30",
+   "info": {
+    "deadline": "2027-01-20",
+    "requirements": [],
+    "funding_details": "Not Specified",
+    "ai": true,
+    "is_phd_funding": true,
+    "country": "United Kingdom",
+    "institution": "University of Warwick",
+    "eligible_fields": "Intercultural Communication, culture, language and communication, Applied Linguistics",
+    "fit_elt_dt": "high",
+    "fit_reason": "The programme is based within the Department of Applied Linguistics and focuses on culture, language, and communication research.",
+    "how_to_apply": "Click the 'Apply' button on the official advert for more information and to apply.",
+    "apply_steps": [
+     "Procedure not described on this page, open the official page."
+    ],
+    "summary": "The University of Warwick is advertising an MPhil/PhD in Intercultural Communication within its Department of Applied Linguistics.",
+    "v": 2
+   }
+  },
+  {
    "title": "PhD Studentship - What Do You Call a Place That Isn’t There Anymore? Language and Landscape in the Context of Rapid Coastal Change",
    "link": "https://www.jobs.ac.uk/job/DUA919/phd-studentship-what-do-you-call-a-place-that-isnt-there-anymore-language-and-landscape-in-the-context-of-rapid-coastal-change",
    "country": "UK",
@@ -88,29 +124,29 @@
    }
   },
   {
-   "title": "Intercultural Communication MPhil/PhD",
-   "link": "https://www.jobs.ac.uk/job/DTI693/intercultural-communication-mphil-phd",
+   "title": "Discourse Studies MPhil/PhD",
+   "link": "https://www.jobs.ac.uk/job/DTG046/discourse-studies-mphil-phd",
    "country": "UK",
    "source": "jobs.ac.uk (linguistics PhD)",
    "fund": "PhD job / position",
-   "deadline": "2027-01-20",
+   "deadline": "2027-01-15",
    "first_seen": "2026-11-30",
    "info": {
-    "deadline": "2027-01-20",
+    "deadline": "2027-01-15",
     "requirements": [],
-    "funding_details": "Not Specified",
+    "funding_details": "",
     "ai": true,
     "is_phd_funding": true,
-    "country": "United Kingdom",
+    "country": "UK",
     "institution": "University of Warwick",
-    "eligible_fields": "Intercultural Communication, culture, language and communication, Applied Linguistics",
+    "eligible_fields": "Discourse Studies, Applied Linguistics, language, communication and discourse",
     "fit_elt_dt": "high",
-    "fit_reason": "The programme is based within the Department of Applied Linguistics and focuses on culture, language, and communication research.",
-    "how_to_apply": "Click the 'Apply' button on the official advert for more information and to apply.",
+    "fit_reason": "The PhD is hosted within the Department of Applied Linguistics and focuses on discourse studies, which aligns closely with an ELT background.",
+    "how_to_apply": "Click the 'Apply' button on the advert page for more information and to apply.",
     "apply_steps": [
      "Procedure not described on this page, open the official page."
     ],
-    "summary": "The University of Warwick is advertising an MPhil/PhD in Intercultural Communication within its Department of Applied Linguistics.",
+    "summary": "The University of Warwick's Department of Applied Linguistics offers an MPhil/PhD in Discourse Studies to research text and discourse across various contexts.",
     "v": 2
    }
   },
@@ -142,31 +178,13 @@
    }
   },
   {
-   "title": "Discourse Studies MPhil/PhD",
-   "link": "https://www.jobs.ac.uk/job/DTG046/discourse-studies-mphil-phd",
-   "country": "UK",
-   "source": "jobs.ac.uk (linguistics PhD)",
-   "fund": "PhD job / position",
-   "deadline": "2027-01-15",
-   "first_seen": "2026-11-30",
-   "info": {
-    "deadline": "2027-01-15",
-    "requirements": [],
-    "funding_details": "",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "UK",
-    "institution": "University of Warwick",
-    "eligible_fields": "Discourse Studies, Applied Linguistics, language, communication and discourse",
-    "fit_elt_dt": "high",
-    "fit_reason": "The PhD is hosted within the Department of Applied Linguistics and focuses on discourse studies, which aligns closely with an ELT background.",
-    "how_to_apply": "Click the 'Apply' button on the advert page for more information and to apply.",
-    "apply_steps": [
-     "Procedure not described on this page, open the official page."
-    ],
-    "summary": "The University of Warwick's Department of Applied Linguistics offers an MPhil/PhD in Discourse Studies to research text and discourse across various contexts.",
-    "v": 2
-   }
+   "title": "Scholarships programmes",
+   "link": "https://www.campusfrance.org/en/bursaries-foreign-students",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-24"
   },
   {
    "title": "Scholarships for French students or students living in France",
@@ -176,6 +194,33 @@
    "fund": "Scholarship",
    "deadline": "",
    "first_seen": "2026-12-19"
+  },
+  {
+   "title": "Organising your stay as a scholarship holder",
+   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "What is involved in a Doctorate in France? Discover",
+   "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "How to enrol in a Doctorate Discover",
+   "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-24"
   },
   {
    "title": "Doctoral Schools directory",
@@ -190,6 +235,51 @@
     "ai": false,
     "retry": "2026-12-27"
    }
+  },
+  {
+   "title": "Pre-Doctorate programmes",
+   "link": "https://www.campusfrance.org/en/pre-Doctorate-programme-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "How to finance your Doctorat (PhD)",
+   "link": "https://www.campusfrance.org/en/how-to-finance-Doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "FAQ – Doing my Doctorate in France",
+   "link": "https://www.campusfrance.org/en/FAQ-Doctorate-France-questions",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Post-Doctorate Discover",
+   "link": "https://www.campusfrance.org/en/post-doctorate-France",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "title": "Social Security for doctoral students and researchers Discover",
+   "link": "https://www.campusfrance.org/en/social-security-doctoral-students-researchers",
+   "country": "France",
+   "source": "Campus France scholarships",
+   "fund": "PhD job / position",
+   "deadline": "",
+   "first_seen": "2026-12-24"
   },
   {
    "title": "Reception programmes and doctoral student associations",
@@ -662,6 +752,15 @@
    }
   },
   {
+   "title": "YTB – Islamic Development Bank (ISDB) Joint Scholarship Program 2027 Applicaiton Period",
+   "link": "https://turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2027-applicaiton-period-128",
+   "country": "Turkey",
+   "source": "Turkiye Scholarships",
+   "fund": "Scholarship",
+   "deadline": "",
+   "first_seen": "2026-12-24"
+  },
+  {
    "title": "YTB–IsDB Joint Scholarship Program Meeting",
    "link": "https://turkiyeburslari.gov.tr/news/ytbisdb-joint-scholarship-program-meeting-123",
    "country": "Turkey",
@@ -739,15 +838,6 @@
     "summary": "The YTB-IsDB Joint Scholarship Program offers full scholarships for PhD degrees in Science and Technology subjects for development at universities in Türkiye, with past application dates in March 2025.",
     "v": 2
    }
-  },
-  {
-   "title": "Türkiye Scholarships 2025 Applications Are Closed!",
-   "link": "https://turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2025-applications-are-closed-115",
-   "country": "Turkey",
-   "source": "Turkiye Scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-23"
   },
   {
    "title": "How do I apply for Türkiye Scholarships?",
@@ -1553,12 +1643,12 @@
   }
  ],
  "log": [
-  "OK    EURAXESS (applied linguistics): 0 matches (of 92 links)",
-  "OK    EURAXESS (language education): 0 matches (of 92 links)",
-  "OK    EURAXESS (educational technology): 0 matches (of 92 links)",
+  "OK    EURAXESS (applied linguistics): 1 matches (of 82 links)",
+  "OK    EURAXESS (language education): 0 matches (of 82 links)",
+  "OK    EURAXESS (educational technology): 0 matches (of 82 links)",
   "FAIL  FindAPhD (applied linguistics): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=applied+linguistics",
   "FAIL  FindAPhD (educational technology): 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=educational+technology",
-  "OK    jobs.ac.uk (linguistics PhD): 6 matches (of 38 links)",
+  "OK    jobs.ac.uk (linguistics PhD): 6 matches (of 37 links)",
   "OK    AcademicTransfer: 0 matches (of 5 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
   "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
@@ -1575,7 +1665,7 @@
   "FAIL  ScholarshipDB: 403 Client Error: Forbidden for url: https://scholarshipdb.net/scholarships-in-Europe",
   "OK    Stipendium Hungaricum: 1 matches (of 1 links)",
   "FAIL  EURAXESS Belgium: 403 Client Error: Forbidden for url: https://www.euraxess.be/jobs",
-  "FAIL  EURAXESS Switzerland: 403 Client Error: Forbidden for url: https://www.euraxess.ch/jobs",
+  "FAIL  EURAXESS Switzerland: HTTPSConnectionPool(host='www.euraxess.ch', port=443): Read timed out. (read timeout=30)",
   "OK    HKPFS (RGC): 1 matches (of 5 links)",
   "OK    Fulbright Foreign Student: 0 matches (of 30 links)",
   "OK    VLIR-UOS: 1 matches (of 48 links)",
@@ -1591,12 +1681,11 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "OK    UMI (Moulay Ismail): 6 matches (of 100 links)",
   "MODEL gemini-flash-latest",
+  "AIFAIL https://euraxess.ec.europa.eu/jobs/489996: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/reception-programmes-doctora: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
-  "AIFAIL https://e2-news.ch/en/news/scholarships-as-a-career-booster: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://turkiyeburslari.gov.tr/announcements/turkiye-scholar: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  9 pages read this run, 0 could not be opened, AI ON"
+  "READ  0 pages read this run, 0 could not be opened, AI ON"
  ],
  "programmes": [
   {
