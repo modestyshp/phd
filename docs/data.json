@@ -187,24 +187,6 @@
    "first_seen": "2026-12-26"
   },
   {
-   "title": "Organising your stay as a scholarship holder",
-   "link": "https://www.campusfrance.org/en/organising-your-stay-as-a-scholarship-holder",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-27"
-  },
-  {
-   "title": "What is involved in a Doctorate in France? Discover",
-   "link": "https://www.campusfrance.org/en/what-involved-Doctorate-France",
-   "country": "France",
-   "source": "Campus France scholarships",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-24"
-  },
-  {
    "title": "How to enrol in a Doctorate Discover",
    "link": "https://www.campusfrance.org/en/how-to-enrol-Doctorate-France",
    "country": "France",
@@ -220,7 +202,12 @@
    "source": "Campus France scholarships",
    "fund": "PhD job / position",
    "deadline": "",
-   "first_seen": "2026-11-16"
+   "first_seen": "2026-11-16",
+   "info": {
+    "summary": "The script could not open this page. Open it and check.",
+    "ai": false,
+    "retry": "2027-01-03"
+   }
   },
   {
    "title": "Pre-Doctorate programmes",
@@ -966,133 +953,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "title": "International scholarships",
-   "link": "https://www.educanada.ca/scholarships-bourses/index.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Search for scholarships",
-   "link": "https://www.educanada.ca/scholarships-bourses/search-scholarships-rechercher-bourses.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "title": "Study in Canada Scholarships",
-   "link": "https://www.educanada.ca/scholarships-bourses/can/institutions/study-in-canada-sep-etudes-au-canada-pct.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-22",
-   "info": {
-    "deadline": "",
-    "requirements": [
-     "Must be a citizen of an eligible country (includes Morocco)",
-     "Must be enrolled full-time at a post-secondary institution in an eligible country",
-     "Must be paying tuition fees to home institution at the time of application and during mobility",
-     "Must not hold or have a pending application for Canadian citizenship or permanent residency",
-     "Must not hold another grant or source of funding from GAC, DFATD, or Canadian federal granting agencies (NSERC, SSHRC, CIHR)",
-     "Must not be already enrolled in a degree, diploma or certificate program at a Canadian post-secondary institution"
-    ],
-    "funding_details": "$10,200 for 4 months or one academic term for graduate level (Masters and PhD); $14,000 for 5 to 6 months for graduate level (Masters and PhD). Tuition fees must be waived by the Canadian institution.",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Canada",
-    "institution": "Canadian post-secondary institutions (Designated Learning Institutions)",
-    "funding_type": "Scholarship",
-    "deadline_note": "The application period is now closed and no specific upcoming deadline date is stated.",
-    "who_can_apply": "Citizens of eligible countries including Morocco; enrolled full-time at a post-secondary institution in an eligible country/territory; paying tuition fees to that institution.",
-    "morocco_eligible": "yes",
-    "fit_elt_dt": "medium",
-    "fit_reason": "The scholarship supports graduate-level research exchanges (including PhD) for students from eligible countries, though specific eligible fields are not detailed in the text.",
-    "how_to_apply": "Direct applications from individuals are not accepted; eligible Canadian institutions apply on behalf of students through the My EduCanada Portal.",
-    "summary": "The Study in Canada Scholarships program provides short-term study or research exchange funding for graduate students from eligible countries, including Morocco, via Canadian post-secondary institutions.",
-    "v": 2
-   }
-  },
-  {
-   "title": "Scholarships and Educational Exchanges for Development – Phase 2 (SEED-2)",
-   "link": "https://www.educanada.ca/scholarships-bourses/can/institutions/seed-bpeed.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-18",
-   "info": {
-    "deadline": "",
-    "requirements": [
-     "Citizenship of an eligible ASEAN Member State, Pacific Island Country, or Mongolia",
-     "Full-time enrollment at a post-secondary institution in an eligible country",
-     "Paying tuition fees to home institution at application and during exchange",
-     "Must not hold or have a pending application for Canadian citizenship or permanent residency",
-     "Must not be participating in another Government of Canada-funded scholarship program",
-     "Must not be enrolled in a degree, diploma, or certificate program at a Canadian institution",
-     "Must not have previously received a Canada-ASEAN SEED scholarship",
-     "Application must be submitted by a Canadian Designated Learning Institution (DLI) on the student's behalf",
-     "Upload required supporting documents (under 5 MB in accepted formats)"
-    ],
-    "funding_details": "$10,200 for 4 months or $12,700 for 5-6 months for graduate students (Masters and PhD); covers visa/permit fees, airfare, health insurance, living expenses, ground transportation, and books/supplies, alongside mandatory tuition fee waiver by the Canadian institution.",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Canada",
-    "institution": "Global Affairs Canada",
-    "funding_type": "Scholarship",
-    "deadline_note": "The application deadline for 2026-27 was March 24, 2026 at 11:59 p.m. EDT, and the application period is closed.",
-    "eligible_fields": "Areas that contribute to the implementation of the 2030 Agenda for Sustainable Development (Sustainable Development Goals / SDGs)",
-    "who_can_apply": "Full-time enrolled students paying tuition at post-secondary institutions who are citizens of ASEAN Member States, Pacific Island Countries, or Mongolia; cannot hold/have pending Canadian citizenship or permanent residency, nor already be enrolled in Canada.",
-    "morocco_eligible": "no",
-    "fit_elt_dt": "low",
-    "fit_reason": "Morocco is not an eligible country, as the scholarship is strictly limited to citizens of ASEAN Member States, Pacific Island Countries, and Mongolia.",
-    "how_to_apply": "Canadian partner post-secondary institutions must apply on behalf of eligible candidates via the My EduCanada online portal.",
-    "summary": "The SEED-2 program provides short-term study or research exchange scholarships of up to $12,700 in Canada for post-secondary students from ASEAN, Pacific Island Countries, and Mongolia.",
-    "v": 2
-   }
-  },
-  {
-   "title": "Canadian International Development Scholarships 2030",
-   "link": "https://www.educanada.ca/scholarships-bourses/non_can/bcdi2030.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "title": "Organization of American States Academic Scholarships Program",
-   "link": "https://www.educanada.ca/scholarships-bourses/non_can/institutions/oas-oea.aspx?lang=eng",
-   "country": "Canada",
-   "source": "EduCanada scholarships",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-11-27",
-   "info": {
-    "deadline": "",
-    "requirements": [],
-    "funding_details": "",
-    "ai": true,
-    "is_phd_funding": true,
-    "country": "Canada",
-    "institution": "Organization of American States",
-    "funding_type": "Scholarship",
-    "who_can_apply": "Graduate students from OAS member states",
-    "fit_elt_dt": "low",
-    "fit_reason": "Eligibility is restricted to students from OAS member states, excluding Moroccan students, and specific fields are not mentioned.",
-    "how_to_apply": "Send your application directly to the National Liaison Agency (ONE) designated in your country for the OAS program.",
-    "apply_steps": [
-     "Send your application directly to the National Liaison Agency (ONE) designated in your country for the OAS program."
-    ],
-    "summary": "The OAS Academic Scholarships Program offers scholarships for graduate study or research in Canada to students from participating OAS member states.",
-    "v": 2
-   }
-  },
-  {
    "title": "https://apply.stipendiumhungaricum.hu",
    "link": "https://apply.stipendiumhungaricum.hu",
    "country": "Hungary",
@@ -1126,213 +986,6 @@
    "fund": "Scholarship",
    "deadline": "",
    "first_seen": "2026-12-21"
-  },
-  {
-   "title": "Applying for admission to doctoral schools",
-   "link": "https://nawa.gov.pl/en/recognition/recognition-for-academic-purposes/applying-for-admission-to-doctoral-studies",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "title": "Promotional and informational materials",
-   "link": "https://nawa.gov.pl/en/scientists/the-bekker-programme/promotional-and-informational-materials",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Promotional and informational materials",
-   "link": "https://nawa.gov.pl/en/scientists/the-ulam-programme/closed-calls/closed-call-2022/promotional-and-informational-materials",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Informational and promotional materials",
-   "link": "https://nawa.gov.pl/en/scientists/the-walczak-programme/informational-and-promotional-materials",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Promotional and informational materials",
-   "link": "https://nawa.gov.pl/en/scientists/the-walczak-programme/closed-calls/closed-call-2020/promotional-and-informational-materials",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Promotional and informational materials",
-   "link": "https://nawa.gov.pl/en/scientists/the-walczak-programme/closed-calls/closed-call-2022/promotional-and-informational-materials",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Promotional and informational materials",
-   "link": "https://nawa.gov.pl/en/scientists/the-iwanowska-programme/promotional-and-informational-materials",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Informational and promotional materials",
-   "link": "https://nawa.gov.pl/en/scientists/nawa-chair/informational-and-promotional-materials",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Promotional and informational materials",
-   "link": "https://nawa.gov.pl/en/scientists/nawa-chair/promotional-and-informational-materials",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "The Lukasiewicz Scholarship Programme",
-   "link": "https://nawa.gov.pl/en/students/foreign-students/the-ignacy-lukasiewicz-scholarship-programme",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "title": "Students and doctoral students",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/nabor-2023/studenci-i-doktoranci/call-for-proposals",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "title": "Students and doctoral students",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2022/students-and-doctoral-students",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "title": "Students and doctoral students",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2021/students-and-doctoral-students/call-for-proposals",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "title": "Promotional and informational materials",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/call-2020/promotional-and-informational-materials",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Student and Researcher Promotional Activities",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/student-researcher-promotional-activities",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "title": "Researchers Promotional Activities",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/promotional-materials/researchers-promotional-activities",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "title": "Student Promotional Activities",
-   "link": "https://nawa.gov.pl/en/the-polish-language/programme-for-students-of-polish-studies/student-researcher-promotional-activities/student-promotional-activities",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "title": "Promotion of the Polish language",
-   "link": "https://nawa.gov.pl/en/the-polish-language/promotion-of-the-polish-language",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "International Promotion",
-   "link": "https://nawa.gov.pl/en/?Itemid=1354",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Promotional materials",
-   "link": "https://nawa.gov.pl/en/international-promotion/promotional-materials",
-   "country": "Poland",
-   "source": "NAWA",
-   "fund": "PhD job / position",
-   "deadline": "",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "title": "Various Scholarship Opportunities",
-   "link": "https://www.studyinkorea.go.kr/ko/why/diverseGovSpprt.do",
-   "country": "South Korea",
-   "source": "Study in Korea (GKS)",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "title": "Scholarships Notice",
-   "link": "https://www.studyinkorea.go.kr/ko/notice/scholarshipsList.do?boardSort=3",
-   "country": "South Korea",
-   "source": "Study in Korea (GKS)",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "title": "GKS Scholarship",
-   "link": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1",
-   "country": "South Korea",
-   "source": "Study in Korea (GKS)",
-   "fund": "Scholarship",
-   "deadline": "",
-   "first_seen": "2026-12-18"
   },
   {
    "title": "Scholarship Guidelines",
@@ -1551,14 +1204,14 @@
   "OK    jobs.ac.uk (linguistics PhD): 6 matches (of 36 links)",
   "OK    AcademicTransfer: 0 matches (of 5 links)",
   "FAIL  Academic Positions (education): 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?keywords=education+phd",
-  "FAIL  DAAD scholarship database: 403 Client Error: Forbidden for url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+  "FAIL  DAAD scholarship database: HTTPSConnectionPool(host='www2.daad.de', port=443): Max retries exceeded with url: /deutschland/stipendium/datenbank/en/21148-scholarship-database/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www2.daad.de', port=443) at 0x7fcee2b19100>, 'Connection to www2.daad.de timed out. (connect timeout=30)'))",
   "OK    Campus France scholarships: 13 matches (of 152 links)",
   "OK    ABG offers: 0 matches (of 74 links)",
   "OK    Swiss Excellence Scholarships: 13 matches (of 23 links)",
   "OK    Turkiye Scholarships: 13 matches (of 53 links)",
   "OK    MEXT / Study in Japan: 3 matches (of 75 links)",
   "OK    EducationUSA: 0 matches (of 0 links)",
-  "OK    EduCanada scholarships: 6 matches (of 52 links)",
+  "FAIL  EduCanada scholarships: HTTPSConnectionPool(host='www.educanada.ca', port=443): Max retries exceeded with url: /scholarships-bourses/non_can/index.aspx?lang=eng (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.educanada.ca', port=443) at 0x7fcee2aa30e0>, 'Connection to www.educanada.ca timed out. (connect timeout=30)'))",
   "OK    academics.de: 0 matches (of 55 links)",
   "OK    Jobbnorge: 0 matches (of 8 links)",
   "FAIL  PhDportal: 403 Client Error: Forbidden for url: https://www.phdportal.com/",
@@ -1569,9 +1222,9 @@
   "OK    HKPFS (RGC): 1 matches (of 5 links)",
   "OK    Fulbright Foreign Student: 0 matches (of 30 links)",
   "OK    VLIR-UOS: 1 matches (of 48 links)",
-  "OK    NAWA: 20 matches (of 950 links)",
+  "FAIL  NAWA: HTTPSConnectionPool(host='nawa.gov.pl', port=443): Max retries exceeded with url: /en (Caused by ConnectTimeoutError(<HTTPSConnection(host='nawa.gov.pl', port=443) at 0x7fcee2775760>, 'Connection to nawa.gov.pl timed out. (connect timeout=30)'))",
   "FAIL  CSC / Campus China: 412 Client Error: Precondition Failed for url: https://www.campuschina.org/",
-  "OK    Study in Korea (GKS): 5 matches (of 139 links)",
+  "FAIL  Study in Korea (GKS): HTTPSConnectionPool(host='www.studyinkorea.go.kr', port=443): Max retries exceeded with url: /en/main.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.studyinkorea.go.kr', port=443) at 0x7fcee2818860>, 'Connection to www.studyinkorea.go.kr timed out. (connect timeout=30)'))",
   "OK    Taiwan Scholarship: 6 matches (of 21 links)",
   "OK    OeAD: 6 matches (of 321 links)",
   "FAIL  AUF: 403 Client Error: Forbidden for url: https://www.auf.org/",
@@ -1581,11 +1234,14 @@
   "FAIL  Study in New Zealand: 429 Client Error: Too Many Requests for url: https://www.studyinnewzealand.govt.nz/",
   "FAIL  UMI (Moulay Ismail): HTTPSConnectionPool(host='www.umi.ac.ma', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)')))",
   "MODEL gemini-flash-latest",
-  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/node/2280: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
-  "AIFAIL https://www.campusfrance.org/en/organising-your-stay-as-a-sc: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again l",
+  "AIFAIL https://www.campusfrance.org/en/bursaries-foreign-students: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/node/2280: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/how-to-enrol-Doctorate-Franc: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "READFAIL https://doctorat.campusfrance.org/phd/dschools/main: 403 Client Error: Forbidden for url: https://doctorat.campusfrance.org",
+  "AIFAIL https://www.campusfrance.org/en/pre-Doctorate-programme-Fran: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
+  "AIFAIL https://www.campusfrance.org/en/how-to-finance-Doctorate-Fra: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=90)",
   "AI STOPPED after 3 errors in a row, see AIFAIL lines above",
-  "READ  0 pages read this run, 0 could not be opened, AI ON"
+  "READ  2 pages read this run, 1 could not be opened, AI ON"
  ],
  "programmes": [
   {
